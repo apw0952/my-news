@@ -311,6 +311,7 @@
       background: var(--surface);
       display: none;
       flex-direction: column;
+      overscroll-behavior: contain;
     }
 
     .modal-backdrop.open {
@@ -318,8 +319,7 @@
     }
 
     .reader-bar {
-      position: sticky;
-      top: 0;
+      flex-shrink: 0;
       background: var(--surface);
       border-bottom: 1px solid var(--border);
       padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
@@ -333,7 +333,8 @@
       flex: 1;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
-      padding: 20px 18px calc(48px + env(safe-area-inset-bottom));
+      overscroll-behavior-y: contain;
+      padding: 20px 18px 36px;
     }
 
     .reader-inner {
@@ -395,7 +396,7 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      margin-top: 20px;
+      margin-top: 16px;
       padding: 10px 16px;
       border-radius: 10px;
       background: var(--accent-soft);
@@ -403,6 +404,108 @@
       text-decoration: none;
       font-weight: 600;
       font-size: 0.92rem;
+    }
+
+    /* 文末下一則預告卡片 */
+    .next-card {
+      margin-top: 28px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      cursor: pointer;
+      transition: transform 0.12s;
+    }
+
+    .next-card:active {
+      transform: scale(0.99);
+    }
+
+    .next-card-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .next-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .next-card-source {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* 閱讀頁底部拇指操作列 */
+    .reader-footer {
+      flex-shrink: 0;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 8px 14px calc(8px + env(safe-area-inset-bottom));
+    }
+
+    .reader-footer-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .nav-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 10px;
+      height: 40px;
+      padding: 0 14px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    .nav-btn:active:not(:disabled) {
+      transform: scale(0.96);
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+
+    .nav-btn-primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+      flex: 1;
+      max-width: 190px;
+    }
+
+    .reader-progress {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-align: center;
+      min-width: 60px;
+    }
+
+    .gesture-hint {
+      text-align: center;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 18px;
+      opacity: 0.8;
     }
   </style>
 </head>
@@ -447,6 +550,13 @@
     <div class="reader-scroll" id="readerScroll">
       <article class="reader-inner" id="readerContent"></article>
     </div>
+    <div class="reader-footer">
+      <div class="reader-footer-inner">
+        <button class="nav-btn" id="prevArticleBtn">‹ 上一則</button>
+        <span class="reader-progress" id="readerProgress"></span>
+        <button class="nav-btn nav-btn-primary" id="nextArticleBtn">下一則 ›</button>
+      </div>
+    </div>
   </div>
 
   <script>
@@ -461,6 +571,11 @@
     let allArticles = [];
     let currentCategory = "全部";
     let currentDisplayedIds = [];
+    let readerQueue = [];
+    let readerIndex = -1;
+    let isReaderOpen = false;
+    let pushedReaderState = false;
+
     let readIds = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
     let hiddenIds = new Set(JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"));
     let fontIdx = parseInt(localStorage.getItem(FONT_KEY) || "1", 10);
@@ -513,7 +628,6 @@
     }
 
     function isRotatable(article) {
-      // 國際頭條固定保留顯示，不隨「換一批」隱藏
       return article.category !== "國際頭條";
     }
 
@@ -562,7 +676,7 @@
         batchInfo.textContent = `國際頭條共 ${catArticles.length} 則（固定顯示各家最新 1 則）`;
         batchBtn.hidden = true;
         bottomWrap.hidden = true;
-        drawCards(listEl, catArticles);
+        drawCards(listEl, catArticles, catArticles);
         return;
       }
 
@@ -592,12 +706,12 @@
       bottomWrap.hidden = false;
       bottomBtn.textContent = remainingAfter > 0 ? `換下一批（還有 ${remainingAfter} 則）→` : "這一批看完了，重整本類";
 
-      drawCards(listEl, displayBatch);
+      drawCards(listEl, displayBatch, unhidden);
     }
 
-    function drawCards(listEl, articles) {
+    function drawCards(listEl, displayArticles, fullQueue) {
       listEl.innerHTML = "";
-      articles.forEach(article => {
+      displayArticles.forEach(article => {
         const card = document.createElement("article");
         card.className = "card" + (readIds.has(article.id) ? " read" : "");
 
@@ -614,7 +728,11 @@
           <h2 class="card-title">${escapeHtml(article.title)}</h2>
           <p class="card-preview">${escapeHtml(previewText)}</p>
         `;
-        card.onclick = () => openReader(article);
+        card.onclick = () => {
+          readerQueue = fullQueue.slice();
+          const idx = readerQueue.findIndex(item => item.id === article.id);
+          openReaderAt(idx >= 0 ? idx : 0);
+        };
         listEl.appendChild(card);
       });
     }
@@ -626,10 +744,8 @@
       const unhidden = catArticles.filter(a => !hiddenIds.has(a.id));
 
       if (!unhidden.length) {
-        // 重看本類：只清除目前分類的隱藏紀錄
         catArticles.forEach(a => hiddenIds.delete(a.id));
       } else {
-        // 換一批：只隱藏目前畫面上這批
         currentDisplayedIds.forEach(id => hiddenIds.add(id));
       }
 
@@ -638,7 +754,11 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function openReader(article) {
+    function openReaderAt(index) {
+      if (!readerQueue.length || index < 0 || index >= readerQueue.length) return;
+      readerIndex = index;
+      const article = readerQueue[readerIndex];
+
       readIds.add(article.id);
       if (readIds.size > 800) {
         readIds = new Set(Array.from(readIds).slice(-500));
@@ -663,6 +783,21 @@
         .map(p => `<p>${escapeHtml(p)}</p>`)
         .join("");
 
+      const hasPrev = readerIndex > 0;
+      const hasNext = readerIndex < readerQueue.length - 1;
+      const nextArticle = hasNext ? readerQueue[readerIndex + 1] : null;
+
+      const nextCardHtml = nextArticle
+        ? `<div class="next-card" id="nextArticleCard">
+             <div class="next-card-label">接著看下一則（${readerIndex + 2} / ${readerQueue.length}）→</div>
+             <div class="next-card-title">${escapeHtml(nextArticle.title)}</div>
+             <div class="next-card-source">${escapeHtml(nextArticle.source)}</div>
+           </div>`
+        : `<div class="next-card" id="finishCategoryCard">
+             <div class="next-card-label">已看完「${escapeHtml(currentCategory)}」最後一則</div>
+             <div class="next-card-title">點此返回新聞列表</div>
+           </div>`;
+
       document.getElementById("readerContent").innerHTML = `
         <div class="card-meta">
           <span class="badge">${escapeHtml(article.source)}</span>
@@ -677,18 +812,126 @@
         <a class="orig-link" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer">
           前往原文網頁 ↗
         </a>
+        ${nextCardHtml}
+        <div class="gesture-hint">小提示：向右滑返回列表・向左滑看下一則</div>
       `;
 
-      document.getElementById("readerModal").classList.add("open");
+      const nextCard = document.getElementById("nextArticleCard");
+      if (nextCard) {
+        nextCard.onclick = () => openReaderAt(readerIndex + 1);
+      }
+      const finishCard = document.getElementById("finishCategoryCard");
+      if (finishCard) {
+        finishCard.onclick = requestCloseReader;
+      }
+
+      const prevBtn = document.getElementById("prevArticleBtn");
+      const nextBtn = document.getElementById("nextArticleBtn");
+      const progressEl = document.getElementById("readerProgress");
+
+      prevBtn.disabled = !hasPrev;
+      progressEl.textContent = `${readerIndex + 1} / ${readerQueue.length}`;
+      nextBtn.textContent = hasNext ? "下一則 ›" : "回列表";
+
+      if (!isReaderOpen) {
+        isReaderOpen = true;
+        document.getElementById("readerModal").classList.add("open");
+        document.body.style.overflow = "hidden";
+        // 只在初次從列表進入閱讀器時寫入一筆歷史紀錄，讓 iPhone 左邊緣右滑直接回到列表
+        try {
+          history.pushState({ myNewsReader: true }, "", "#read");
+          pushedReaderState = true;
+        } catch (_) {
+          pushedReaderState = false;
+        }
+      }
+
       document.getElementById("readerScroll").scrollTop = 0;
-      document.body.style.overflow = "hidden";
+    }
+
+    function hideReaderDom() {
+      if (!isReaderOpen) return;
+      isReaderOpen = false;
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
       renderList();
     }
 
-    function closeReader() {
-      document.getElementById("readerModal").classList.remove("open");
-      document.body.style.overflow = "";
+    function requestCloseReader() {
+      hideReaderDom();
+      if (pushedReaderState) {
+        pushedReaderState = false;
+        history.back();
+      }
     }
+
+    // 支援 iPhone 左邊緣滑動返回、Android 返回鍵、瀏覽器上一頁
+    window.addEventListener("popstate", () => {
+      if (isReaderOpen) {
+        pushedReaderState = false;
+        hideReaderDom();
+      }
+    });
+
+    // 閱讀器內手指左右滑動手勢（右滑＝回列表，左滑＝下一則）
+    (function setupReaderSwipe() {
+      const scrollEl = document.getElementById("readerScroll");
+      let startX = 0;
+      let startY = 0;
+      let startTime = 0;
+      let tracking = false;
+
+      scrollEl.addEventListener("touchstart", (e) => {
+        if (!isReaderOpen || e.touches.length !== 1) return;
+        const t = e.touches[0];
+        // 最左側 24px 保留給 iOS 原生邊緣返回（會觸發 popstate），避免衝突
+        if (t.clientX < 24) {
+          tracking = false;
+          return;
+        }
+        startX = t.clientX;
+        startY = t.clientY;
+        startTime = Date.now();
+        tracking = true;
+      }, { passive: true });
+
+      scrollEl.addEventListener("touchend", (e) => {
+        if (!tracking || !isReaderOpen || e.changedTouches.length !== 1) return;
+        tracking = false;
+
+        const sel = window.getSelection && window.getSelection().toString();
+        if (sel && sel.length > 0) return;
+
+        const t = e.changedTouches[0];
+        const dx = t.clientX - startX;
+        const dy = t.clientY - startY;
+        const dt = Date.now() - startTime;
+
+        // 嚴格判斷為水平快速滑動，避免垂直滑動閱讀時誤觸
+        if (dt > 600 || Math.abs(dy) > 65) return;
+        if (Math.abs(dx) < 85 || Math.abs(dx) < Math.abs(dy) * 2.2) return;
+
+        if (dx > 0) {
+          // 向右滑：返回列表
+          requestCloseReader();
+        } else if (readerIndex < readerQueue.length - 1) {
+          // 向左滑：直接看下一則
+          openReaderAt(readerIndex + 1);
+        }
+      }, { passive: true });
+    })();
+
+    // 電腦版鍵盤快捷鍵（Esc 返回、左右鍵切換上下則）
+    window.addEventListener("keydown", (e) => {
+      if (!isReaderOpen) return;
+      if (e.key === "Escape") {
+        requestCloseReader();
+      } else if (e.key === "ArrowRight" && readerIndex < readerQueue.length - 1) {
+        openReaderAt(readerIndex + 1);
+      } else if (e.key === "ArrowLeft" && readerIndex > 0) {
+        openReaderAt(readerIndex - 1);
+      }
+    });
 
     async function loadNews() {
       const updatedEl = document.getElementById("updatedAt");
@@ -724,10 +967,21 @@
       }
     }
 
-    document.getElementById("closeReaderBtn").onclick = closeReader;
+    document.getElementById("closeReaderBtn").onclick = requestCloseReader;
     document.getElementById("refreshBtn").onclick = loadNews;
     document.getElementById("batchBtn").onclick = handleBatchAction;
     document.getElementById("bottomBatchBtn").onclick = handleBatchAction;
+
+    document.getElementById("prevArticleBtn").onclick = () => {
+      if (readerIndex > 0) openReaderAt(readerIndex - 1);
+    };
+    document.getElementById("nextArticleBtn").onclick = () => {
+      if (readerIndex < readerQueue.length - 1) {
+        openReaderAt(readerIndex + 1);
+      } else {
+        requestCloseReader();
+      }
+    };
 
     const toggleTheme = () => {
       const cur = document.documentElement.getAttribute("data-theme");
