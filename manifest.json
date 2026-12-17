@@ -1,0 +1,16 @@
+{
+  "name": "我的新聞｜無廣告閱讀器",
+  "short_name": "我的新聞",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
