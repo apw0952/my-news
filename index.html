@@ -473,8 +473,7 @@
 
         const previewText = (article.summary && article.summary.length)
           ? article.summary.join("・")
-          : (article.content || "").replace(/
-+/g, " ");
+          : (article.content || "").replace(/\n+/g, " ");
 
         card.innerHTML = `
           <div class="card-meta">
@@ -509,8 +508,7 @@
         : "";
 
       const paragraphs = (article.content || "")
-        .split(/
-+/)
+        .split(/\n+/)
         .map(p => p.trim())
         .filter(Boolean)
         .map(p => `<p>${escapeHtml(p)}</p>`)
