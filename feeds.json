@@ -1,0 +1,286 @@
+[
+  {
+    "name": "中央社・政治",
+    "category": "綜合即時",
+    "type": "rss",
+    "url": "https://feeds.feedburner.com/rsscna/politics",
+    "limit": 3,
+    "enabled": true
+  },
+  {
+    "name": "中央社・生活",
+    "category": "綜合即時",
+    "type": "rss",
+    "url": "https://feeds.feedburner.com/rsscna/lifehealth",
+    "limit": 3,
+    "enabled": true
+  },
+  {
+    "name": "自由時報",
+    "category": "綜合即時",
+    "type": "rss",
+    "url": "https://news.ltn.com.tw/rss/all.xml",
+    "limit": 3,
+    "enabled": true
+  },
+  {
+    "name": "聯合新聞網",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "udn.com/news",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "ETtoday 新聞雲",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "www.ettoday.net/news",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "TVBS 新聞網",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "news.tvbs.com.tw",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "三立新聞網",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "www.setn.com",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "鏡週刊",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "www.mirrormedia.mg",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "民視新聞",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "www.ftvnews.com.tw",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "華視新聞",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "news.cts.com.tw",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "台視新聞",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "news.ttv.com.tw",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "東森新聞",
+    "category": "綜合即時",
+    "type": "gnews_tw",
+    "domain": "news.ebc.net.tw",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "公視新聞網",
+    "category": "公共深度",
+    "type": "rss",
+    "url": "https://news.pts.org.tw/xml/newsfeed.xml",
+    "limit": 3,
+    "enabled": true
+  },
+  {
+    "name": "中央廣播電臺",
+    "category": "公共深度",
+    "type": "gnews_tw",
+    "domain": "www.rti.org.tw",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "科技新報",
+    "category": "財經科技",
+    "type": "rss",
+    "url": "https://technews.tw/feed/",
+    "limit": 3,
+    "enabled": true
+  },
+  {
+    "name": "iThome",
+    "category": "財經科技",
+    "type": "rss",
+    "url": "https://www.ithome.com.tw/rss",
+    "limit": 3,
+    "enabled": true
+  },
+  {
+    "name": "INSIDE",
+    "category": "財經科技",
+    "type": "rss",
+    "url": "https://www.inside.com.tw/feed/rss",
+    "limit": 3,
+    "enabled": true
+  },
+  {
+    "name": "經濟日報",
+    "category": "財經科技",
+    "type": "gnews_tw",
+    "domain": "money.udn.com",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "自由娛樂",
+    "category": "娛樂焦點",
+    "type": "rss",
+    "url": "https://news.ltn.com.tw/rss/entertainment.xml",
+    "limit": 3,
+    "enabled": true
+  },
+  {
+    "name": "ETtoday 星光雲",
+    "category": "娛樂焦點",
+    "type": "gnews_tw",
+    "domain": "star.ettoday.net",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "噓！星聞",
+    "category": "娛樂焦點",
+    "type": "gnews_tw",
+    "domain": "stars.udn.com",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "三立娛樂星聞",
+    "category": "娛樂焦點",
+    "type": "gnews_tw",
+    "domain": "star.setn.com",
+    "limit": 3,
+    "enabled": false
+  },
+  {
+    "name": "BBC News",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "limit": 1,
+    "translate": true,
+    "enabled": true
+  },
+  {
+    "name": "The Guardian",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://www.theguardian.com/world/rss",
+    "limit": 1,
+    "translate": true,
+    "enabled": true
+  },
+  {
+    "name": "Al Jazeera",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "limit": 1,
+    "translate": true,
+    "enabled": true
+  },
+  {
+    "name": "TechCrunch",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://techcrunch.com/feed/",
+    "limit": 1,
+    "translate": true,
+    "enabled": true
+  },
+  {
+    "name": "NHK World",
+    "category": "國際頭條",
+    "type": "gnews_en",
+    "domain": "www3.nhk.or.jp/nhkworld",
+    "limit": 1,
+    "translate": true,
+    "enabled": false
+  },
+  {
+    "name": "AP News",
+    "category": "國際頭條",
+    "type": "gnews_en",
+    "domain": "apnews.com",
+    "limit": 1,
+    "translate": true,
+    "enabled": false
+  },
+  {
+    "name": "CBS News",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://www.cbsnews.com/latest/rss/world",
+    "limit": 1,
+    "translate": true,
+    "enabled": false
+  },
+  {
+    "name": "NBC News",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://feeds.nbcnews.com/nbcnews/public/world",
+    "limit": 1,
+    "translate": true,
+    "enabled": false
+  },
+  {
+    "name": "CNN",
+    "category": "國際頭條",
+    "type": "gnews_en",
+    "domain": "edition.cnn.com",
+    "limit": 1,
+    "translate": true,
+    "enabled": false
+  },
+  {
+    "name": "DW 德國之聲",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://rss.dw.com/rdf/rss-en-world",
+    "limit": 1,
+    "translate": true,
+    "enabled": false
+  },
+  {
+    "name": "ABC News AU",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+    "limit": 1,
+    "translate": true,
+    "enabled": false
+  },
+  {
+    "name": "Yonhap 韓聯社",
+    "category": "國際頭條",
+    "type": "rss",
+    "url": "https://en.yna.co.kr/RSS/news.xml",
+    "limit": 1,
+    "translate": true,
+    "enabled": false
+  }
+]
