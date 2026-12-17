@@ -156,7 +156,39 @@
     .container {
       max-width: 780px;
       margin: 0 auto;
-      padding: 14px 14px 48px;
+      padding: 12px 14px 48px;
+    }
+
+    /* 換一批控制列 */
+    .batch-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding: 8px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .batch-btn {
+      border: none;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .batch-btn:active {
+      transform: scale(0.96);
     }
 
     .news-list {
@@ -228,6 +260,29 @@
       -webkit-box-orient: vertical;
       overflow: hidden;
       line-height: 1.5;
+    }
+
+    .bottom-batch-wrap {
+      margin-top: 16px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .bottom-batch-btn {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--accent);
+      font-size: 0.95rem;
+      font-weight: 700;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+    }
+
+    .bottom-batch-btn:active {
+      transform: scale(0.98);
     }
 
     .status-box {
@@ -361,15 +416,22 @@
       <div class="actions">
         <button class="icon-btn" id="fontBtn" title="切換字體大小">A</button>
         <button class="icon-btn" id="themeBtn" title="切換深淺色">🌙</button>
-        <button class="icon-btn" id="refreshBtn" title="重新載入">↻</button>
+        <button class="icon-btn" id="refreshBtn" title="重新讀取資料">↻</button>
       </div>
     </div>
     <nav class="tabs" id="tabs"></nav>
   </header>
 
   <main class="container">
+    <div id="batchBar" class="batch-bar" hidden>
+      <span id="batchInfo"></span>
+      <button class="batch-btn" id="batchBtn">換一批</button>
+    </div>
     <div id="newsList" class="news-list">
       <div class="status-box">正在讀取最新無廣告新聞...</div>
+    </div>
+    <div id="bottomBatchWrap" class="bottom-batch-wrap" hidden>
+      <button class="bottom-batch-btn" id="bottomBatchBtn">看夠了，換一批 →</button>
     </div>
     <div id="footerNote" class="footer-note" hidden></div>
   </main>
@@ -390,15 +452,26 @@
   <script>
     const CATEGORY_ORDER = ["全部", "綜合即時", "公共深度", "財經科技", "娛樂焦點", "國際頭條"];
     const FONT_SIZES = [16, 18, 21];
+    const BATCH_SIZE = 15;
     const READ_KEY = "my_news_read_ids_v1";
+    const HIDDEN_KEY = "my_news_hidden_ids_v1";
     const THEME_KEY = "my_news_theme_v1";
     const FONT_KEY = "my_news_font_idx_v1";
 
     let allArticles = [];
     let currentCategory = "全部";
+    let currentDisplayedIds = [];
     let readIds = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
+    let hiddenIds = new Set(JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"));
     let fontIdx = parseInt(localStorage.getItem(FONT_KEY) || "1", 10);
     if (isNaN(fontIdx) || fontIdx < 0 || fontIdx >= FONT_SIZES.length) fontIdx = 1;
+
+    function saveHiddenIds() {
+      if (hiddenIds.size > 1200) {
+        hiddenIds = new Set(Array.from(hiddenIds).slice(-800));
+      }
+      localStorage.setItem(HIDDEN_KEY, JSON.stringify(Array.from(hiddenIds)));
+    }
 
     function applyTheme(theme) {
       document.documentElement.setAttribute("data-theme", theme);
@@ -433,6 +506,17 @@
         .replace(/'/g, "&#39;");
     }
 
+    function getCategoryArticles(cat) {
+      return cat === "全部"
+        ? allArticles
+        : allArticles.filter(a => a.category === cat);
+    }
+
+    function isRotatable(article) {
+      // 國際頭條固定保留顯示，不隨「換一批」隱藏
+      return article.category !== "國際頭條";
+    }
+
     function renderTabs() {
       const tabsEl = document.getElementById("tabs");
       const present = new Set(allArticles.map(a => a.category));
@@ -457,17 +541,63 @@
 
     function renderList() {
       const listEl = document.getElementById("newsList");
-      const filtered = currentCategory === "全部"
-        ? allArticles
-        : allArticles.filter(a => a.category === currentCategory);
+      const batchBar = document.getElementById("batchBar");
+      const batchInfo = document.getElementById("batchInfo");
+      const batchBtn = document.getElementById("batchBtn");
+      const bottomWrap = document.getElementById("bottomBatchWrap");
+      const bottomBtn = document.getElementById("bottomBatchBtn");
 
-      if (!filtered.length) {
+      const catArticles = getCategoryArticles(currentCategory);
+      currentDisplayedIds = [];
+
+      if (!catArticles.length) {
+        batchBar.hidden = true;
+        bottomWrap.hidden = true;
         listEl.innerHTML = '<div class="status-box">這個分類目前沒有新聞。</div>';
         return;
       }
 
+      if (currentCategory === "國際頭條") {
+        batchBar.hidden = false;
+        batchInfo.textContent = `國際頭條共 ${catArticles.length} 則（固定顯示各家最新 1 則）`;
+        batchBtn.hidden = true;
+        bottomWrap.hidden = true;
+        drawCards(listEl, catArticles);
+        return;
+      }
+
+      batchBtn.hidden = false;
+      const rotatable = catArticles.filter(isRotatable);
+      const unhidden = rotatable.filter(a => !hiddenIds.has(a.id));
+
+      if (!unhidden.length) {
+        batchBar.hidden = false;
+        batchInfo.textContent = `「${currentCategory}」這 ${rotatable.length} 則都看過囉！`;
+        batchBtn.textContent = "重看本類";
+        bottomWrap.hidden = false;
+        bottomBtn.textContent = "重看本類新聞";
+        listEl.innerHTML = `<div class="status-box">「${escapeHtml(currentCategory)}」目前已全部換過一輪，點一下「重看本類」即可恢復顯示。</div>`;
+        return;
+      }
+
+      const displayBatch = unhidden.slice(0, BATCH_SIZE);
+      currentDisplayedIds = displayBatch.map(a => a.id);
+
+      const remainingAfter = unhidden.length - displayBatch.length;
+      batchBar.hidden = false;
+      batchInfo.textContent = remainingAfter > 0
+        ? `顯示 ${displayBatch.length} 則・本類還有 ${remainingAfter} 則未看`
+        : `顯示最後 ${displayBatch.length} 則（本類共 ${rotatable.length} 則）`;
+      batchBtn.textContent = remainingAfter > 0 ? "換一批" : "標記看過";
+      bottomWrap.hidden = false;
+      bottomBtn.textContent = remainingAfter > 0 ? `換下一批（還有 ${remainingAfter} 則）→` : "這一批看完了，重整本類";
+
+      drawCards(listEl, displayBatch);
+    }
+
+    function drawCards(listEl, articles) {
       listEl.innerHTML = "";
-      filtered.forEach(article => {
+      articles.forEach(article => {
         const card = document.createElement("article");
         card.className = "card" + (readIds.has(article.id) ? " read" : "");
 
@@ -489,10 +619,29 @@
       });
     }
 
+    function handleBatchAction() {
+      if (currentCategory === "國際頭條") return;
+
+      const catArticles = getCategoryArticles(currentCategory).filter(isRotatable);
+      const unhidden = catArticles.filter(a => !hiddenIds.has(a.id));
+
+      if (!unhidden.length) {
+        // 重看本類：只清除目前分類的隱藏紀錄
+        catArticles.forEach(a => hiddenIds.delete(a.id));
+      } else {
+        // 換一批：只隱藏目前畫面上這批
+        currentDisplayedIds.forEach(id => hiddenIds.add(id));
+      }
+
+      saveHiddenIds();
+      renderList();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
     function openReader(article) {
       readIds.add(article.id);
-      if (readIds.size > 500) {
-        readIds = new Set(Array.from(readIds).slice(-300));
+      if (readIds.size > 800) {
+        readIds = new Set(Array.from(readIds).slice(-500));
       }
       localStorage.setItem(READ_KEY, JSON.stringify(Array.from(readIds)));
 
@@ -577,6 +726,8 @@
 
     document.getElementById("closeReaderBtn").onclick = closeReader;
     document.getElementById("refreshBtn").onclick = loadNews;
+    document.getElementById("batchBtn").onclick = handleBatchAction;
+    document.getElementById("bottomBatchBtn").onclick = handleBatchAction;
 
     const toggleTheme = () => {
       const cur = document.documentElement.getAttribute("data-theme");
