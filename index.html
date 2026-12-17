@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="我的新聞" />
+  <title>我的新聞｜無廣告閱讀器</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Crect x='14' y='16' width='36' height='7' rx='3' fill='white'/%3E%3Crect x='14' y='29' width='22' height='5' rx='2.5' fill='white' opacity='.9'/%3E%3Crect x='14' y='39' width='36' height='5' rx='2.5' fill='white' opacity='.85'/%3E%3Crect x='14' y='49' width='28' height='5' rx='2.5' fill='white' opacity='.7'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-soft: #f0f4ff;
+      --text: #181c20;
+      --text-muted: #5c6672;
+      --border: #e4e8ee;
+      --accent: #1d4ed8;
+      --accent-soft: #e8eefc;
+      --read-opacity: 0.56;
+      --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --reader-size: 18px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0f1216;
+      --surface: #181d24;
+      --surface-soft: #1e2636;
+      --text: #e8edf2;
+      --text-muted: #9aa5b1;
+      --border: #2a323d;
+      --accent: #60a5fa;
+      --accent-soft: #1e2b42;
+      --read-opacity: 0.5;
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    /* 頂部列 */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding-top: env(safe-area-inset-top);
+    }
+
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 12px 16px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      min-width: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .updated-at {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 10px;
+      height: 36px;
+      min-width: 36px;
+      padding: 0 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* 分類頁籤 */
+    .tabs {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 4px 16px 10px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    /* 內容區 */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 14px 14px 48px;
+    }
+
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.12s, opacity 0.2s;
+    }
+
+    .card:active {
+      transform: scale(0.99);
+    }
+
+    .card.read {
+      opacity: var(--read-opacity);
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 8px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .badge-ai {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    [data-theme="dark"] .badge-ai {
+      background: #3b2f13;
+      color: #fcd34d;
+    }
+
+    .card-title {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    .card-preview {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      line-height: 1.5;
+    }
+
+    .status-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .footer-note {
+      margin-top: 22px;
+      padding: 12px 14px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      border-top: 1px dashed var(--border);
+      line-height: 1.6;
+    }
+
+    /* 閱讀視窗 */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: var(--surface);
+      display: none;
+      flex-direction: column;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .reader-bar {
+      position: sticky;
+      top: 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .reader-scroll {
+      flex: 1;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 20px 18px calc(48px + env(safe-area-inset-bottom));
+    }
+
+    .reader-inner {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .reader-title {
+      margin: 10px 0 8px;
+      font-size: calc(var(--reader-size) + 6px);
+      line-height: 1.38;
+      font-weight: 800;
+    }
+
+    .reader-orig-title {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .summary-box {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 14px 12px 16px;
+      margin: 16px 0 20px;
+    }
+
+    .summary-box h3 {
+      margin: 0 0 8px;
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+
+    .summary-box ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.95rem;
+    }
+
+    .summary-box li {
+      margin-bottom: 5px;
+    }
+
+    .reader-body {
+      font-size: var(--reader-size);
+      line-height: 1.82;
+      color: var(--text);
+      margin-top: 16px;
+    }
+
+    .reader-body p {
+      margin: 0 0 1.15em;
+      text-align: justify;
+    }
+
+    .orig-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 20px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>我的新聞</h1>
+        <div class="updated-at" id="updatedAt">載入中...</div>
+      </div>
+      <div class="actions">
+        <button class="icon-btn" id="fontBtn" title="切換字體大小">A</button>
+        <button class="icon-btn" id="themeBtn" title="切換深淺色">🌙</button>
+        <button class="icon-btn" id="refreshBtn" title="重新載入">↻</button>
+      </div>
+    </div>
+    <nav class="tabs" id="tabs"></nav>
+  </header>
+
+  <main class="container">
+    <div id="newsList" class="news-list">
+      <div class="status-box">正在讀取最新無廣告新聞...</div>
+    </div>
+    <div id="footerNote" class="footer-note" hidden></div>
+  </main>
+
+  <div class="modal-backdrop" id="readerModal" role="dialog" aria-modal="true">
+    <div class="reader-bar">
+      <button class="icon-btn" id="closeReaderBtn">← 返回列表</button>
+      <div class="actions">
+        <button class="icon-btn" id="readerFontBtn" title="切換字體大小">A</button>
+        <button class="icon-btn" id="readerThemeBtn" title="切換深淺色">🌙</button>
+      </div>
+    </div>
+    <div class="reader-scroll" id="readerScroll">
+      <article class="reader-inner" id="readerContent"></article>
+    </div>
+  </div>
+
+  <script>
+    const CATEGORY_ORDER = ["全部", "綜合即時", "公共深度", "財經科技", "娛樂焦點", "國際頭條"];
+    const FONT_SIZES = [16, 18, 21];
+    const READ_KEY = "my_news_read_ids_v1";
+    const THEME_KEY = "my_news_theme_v1";
+    const FONT_KEY = "my_news_font_idx_v1";
+
+    let allArticles = [];
+    let currentCategory = "全部";
+    let readIds = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
+    let fontIdx = parseInt(localStorage.getItem(FONT_KEY) || "1", 10);
+    if (isNaN(fontIdx) || fontIdx < 0 || fontIdx >= FONT_SIZES.length) fontIdx = 1;
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      const icon = theme === "dark" ? "☀️" : "🌙";
+      document.getElementById("themeBtn").textContent = icon;
+      document.getElementById("readerThemeBtn").textContent = icon;
+      localStorage.setItem(THEME_KEY, theme);
+    }
+
+    function applyFont() {
+      const size = FONT_SIZES[fontIdx];
+      document.documentElement.style.setProperty("--reader-size", size + "px");
+      const label = ["A-", "A", "A+"][fontIdx];
+      document.getElementById("fontBtn").textContent = label;
+      document.getElementById("readerFontBtn").textContent = label;
+      localStorage.setItem(FONT_KEY, String(fontIdx));
+    }
+
+    function initPrefs() {
+      const savedTheme = localStorage.getItem(THEME_KEY);
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      applyTheme(savedTheme || (prefersDark ? "dark" : "light"));
+      applyFont();
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function renderTabs() {
+      const tabsEl = document.getElementById("tabs");
+      const present = new Set(allArticles.map(a => a.category));
+      const cats = CATEGORY_ORDER.filter(c => c === "全部" || present.has(c));
+      for (const c of present) {
+        if (!cats.includes(c)) cats.push(c);
+      }
+      tabsEl.innerHTML = "";
+      cats.forEach(cat => {
+        const btn = document.createElement("button");
+        btn.className = "tab-btn" + (cat === currentCategory ? " active" : "");
+        btn.textContent = cat;
+        btn.onclick = () => {
+          currentCategory = cat;
+          renderTabs();
+          renderList();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    function renderList() {
+      const listEl = document.getElementById("newsList");
+      const filtered = currentCategory === "全部"
+        ? allArticles
+        : allArticles.filter(a => a.category === currentCategory);
+
+      if (!filtered.length) {
+        listEl.innerHTML = '<div class="status-box">這個分類目前沒有新聞。</div>';
+        return;
+      }
+
+      listEl.innerHTML = "";
+      filtered.forEach(article => {
+        const card = document.createElement("article");
+        card.className = "card" + (readIds.has(article.id) ? " read" : "");
+
+        const previewText = (article.summary && article.summary.length)
+          ? article.summary.join("・")
+          : (article.content || "").replace(/
++/g, " ");
+
+        card.innerHTML = `
+          <div class="card-meta">
+            <span class="badge">${escapeHtml(article.source)}</span>
+            ${article.translated ? '<span class="badge badge-ai">AI 繁中翻譯</span>' : ""}
+            <span>${escapeHtml(article.fetched_at || "")}</span>
+          </div>
+          <h2 class="card-title">${escapeHtml(article.title)}</h2>
+          <p class="card-preview">${escapeHtml(previewText)}</p>
+        `;
+        card.onclick = () => openReader(article);
+        listEl.appendChild(card);
+      });
+    }
+
+    function openReader(article) {
+      readIds.add(article.id);
+      if (readIds.size > 500) {
+        readIds = new Set(Array.from(readIds).slice(-300));
+      }
+      localStorage.setItem(READ_KEY, JSON.stringify(Array.from(readIds)));
+
+      const summaryHtml = (article.summary && article.summary.length)
+        ? `<div class="summary-box">
+             <h3>重點摘要</h3>
+             <ul>${article.summary.map(s => `<li>${escapeHtml(s)}</li>`).join("")}</ul>
+           </div>`
+        : "";
+
+      const origTitleHtml = (article.translated && article.original_title)
+        ? `<div class="reader-orig-title">原文：${escapeHtml(article.original_title)}</div>`
+        : "";
+
+      const paragraphs = (article.content || "")
+        .split(/
++/)
+        .map(p => p.trim())
+        .filter(Boolean)
+        .map(p => `<p>${escapeHtml(p)}</p>`)
+        .join("");
+
+      document.getElementById("readerContent").innerHTML = `
+        <div class="card-meta">
+          <span class="badge">${escapeHtml(article.source)}</span>
+          <span>${escapeHtml(article.category)}</span>
+          ${article.translated ? '<span class="badge badge-ai">AI 繁中翻譯</span>' : ""}
+          <span>${escapeHtml(article.fetched_at || "")}</span>
+        </div>
+        <h2 class="reader-title">${escapeHtml(article.title)}</h2>
+        ${origTitleHtml}
+        ${summaryHtml}
+        <div class="reader-body">${paragraphs || "<p>（無內文）</p>"}</div>
+        <a class="orig-link" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer">
+          前往原文網頁 ↗
+        </a>
+      `;
+
+      document.getElementById("readerModal").classList.add("open");
+      document.getElementById("readerScroll").scrollTop = 0;
+      document.body.style.overflow = "hidden";
+      renderList();
+    }
+
+    function closeReader() {
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    async function loadNews() {
+      const updatedEl = document.getElementById("updatedAt");
+      const listEl = document.getElementById("newsList");
+      const footerEl = document.getElementById("footerNote");
+      updatedEl.textContent = "更新中...";
+
+      try {
+        const res = await fetch("./news.json?t=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        allArticles = data.articles || [];
+        updatedEl.textContent = `共 ${allArticles.length} 則・${data.updated_at || ""}`;
+        renderTabs();
+        renderList();
+
+        const notes = [];
+        if (data.models_used && data.models_used.length) {
+          notes.push("翻譯模型：" + data.models_used.join(", "));
+        }
+        if (data.failed_sources && data.failed_sources.length) {
+          notes.push("本次暫時連線異常（已保留舊快取）：" + data.failed_sources.join("、"));
+        }
+        if (notes.length) {
+          footerEl.textContent = notes.join(" ｜ ");
+          footerEl.hidden = false;
+        } else {
+          footerEl.hidden = true;
+        }
+      } catch (err) {
+        updatedEl.textContent = "載入失敗";
+        listEl.innerHTML = `<div class="status-box">暫時讀不到新聞資料（${escapeHtml(err.message)}），請稍後再按右上角 ↻ 重試。</div>`;
+      }
+    }
+
+    document.getElementById("closeReaderBtn").onclick = closeReader;
+    document.getElementById("refreshBtn").onclick = loadNews;
+
+    const toggleTheme = () => {
+      const cur = document.documentElement.getAttribute("data-theme");
+      applyTheme(cur === "dark" ? "light" : "dark");
+    };
+    document.getElementById("themeBtn").onclick = toggleTheme;
+    document.getElementById("readerThemeBtn").onclick = toggleTheme;
+
+    const cycleFont = () => {
+      fontIdx = (fontIdx + 1) % FONT_SIZES.length;
+      applyFont();
+    };
+    document.getElementById("fontBtn").onclick = cycleFont;
+    document.getElementById("readerFontBtn").onclick = cycleFont;
+
+    initPrefs();
+    loadNews();
+  </script>
+</body>
+</html>
