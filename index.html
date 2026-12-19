@@ -509,6 +509,122 @@
       margin-top: 18px;
       opacity: 0.8;
     }
+
+    /* 貼上網址剪藏視窗 */
+    .clip-del-btn {
+      margin-left: auto;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      padding: 2px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .clip-del-btn:active {
+      transform: scale(0.95);
+    }
+
+    .clip-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0, 0, 0, 0.52);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .clip-backdrop.open {
+      display: flex;
+    }
+
+    .clip-dialog {
+      width: 100%;
+      max-width: 460px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px 18px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    }
+
+    .clip-dialog-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .clip-dialog-top h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .clip-hint {
+      margin: 8px 0 12px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .clip-textarea {
+      width: 100%;
+      min-height: 108px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 16px;
+      line-height: 1.48;
+      resize: vertical;
+    }
+
+    .clip-textarea:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+
+    .clip-status {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 0.84rem;
+      line-height: 1.5;
+      word-break: break-word;
+    }
+
+    .clip-status.error {
+      background: #fef2f2;
+      color: #b91c1c;
+    }
+
+    [data-theme="dark"] .clip-status.error {
+      background: #3b1818;
+      color: #fca5a5;
+    }
+
+    .clip-status a {
+      display: inline-block;
+      margin-top: 6px;
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .clip-actions {
+      margin-top: 14px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
   </style>
 </head>
 <body>
@@ -519,6 +635,7 @@
         <div class="updated-at" id="updatedAt">載入中...</div>
       </div>
       <div class="actions">
+        <button class="icon-btn" id="addClipBtn" title="貼上網址或留言閱讀">＋</button>
         <button class="icon-btn" id="fontBtn" title="切換字體大小">A</button>
         <button class="icon-btn" id="themeBtn" title="切換深淺色">🌙</button>
         <button class="icon-btn" id="refreshBtn" title="重新讀取資料">↻</button>
@@ -561,14 +678,31 @@
     </div>
   </div>
 
+  <div class="clip-backdrop" id="clipModal" role="dialog" aria-modal="true">
+    <div class="clip-dialog">
+      <div class="clip-dialog-top">
+        <h2>貼上網址無廣告閱讀</h2>
+        <button class="icon-btn" id="closeClipBtn" type="button" title="關閉">✕</button>
+      </div>
+      <p class="clip-hint">可直接貼上整段 FB 留言或新聞連結，會自動挑出網址、去除追蹤碼並存入「剪藏」。</p>
+      <textarea class="clip-textarea" id="clipInput" placeholder="在此長按選「貼上」..."></textarea>
+      <div class="clip-status" id="clipStatus" hidden></div>
+      <div class="clip-actions">
+        <button class="nav-btn" id="clearClipInputBtn" type="button">清空</button>
+        <button class="nav-btn nav-btn-primary" id="submitClipBtn" type="button">開始閱讀</button>
+      </div>
+    </div>
+  </div>
+
   <script>
-    const CATEGORY_ORDER = ["全部", "綜合即時", "公共深度", "財經科技", "娛樂焦點", "國際頭條"];
+    const CATEGORY_ORDER = ["全部", "綜合即時", "公共深度", "財經科技", "娛樂焦點", "國際頭條", "剪藏"];
     const FONT_SIZES = [16, 18, 21];
     const BATCH_SIZE = 15;
     const READ_KEY = "my_news_read_ids_v1";
     const HIDDEN_KEY = "my_news_hidden_ids_v1";
     const THEME_KEY = "my_news_theme_v1";
     const FONT_KEY = "my_news_font_idx_v1";
+    const CLIP_KEY = "my_news_clips_v1";
 
     let allArticles = [];
     let currentCategory = "全部";
@@ -577,6 +711,16 @@
     let readerIndex = -1;
     let isReaderOpen = false;
     let pushedReaderState = false;
+
+    let clippedArticles = (() => {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(CLIP_KEY) || "[]");
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (_) {
+        return [];
+      }
+    })();
+    let clipAbortCtrl = null;
 
     let readIds = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
     let hiddenIds = new Set(JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"));
@@ -588,6 +732,13 @@
         hiddenIds = new Set(Array.from(hiddenIds).slice(-800));
       }
       localStorage.setItem(HIDDEN_KEY, JSON.stringify(Array.from(hiddenIds)));
+    }
+
+    function saveClips() {
+      if (clippedArticles.length > 50) {
+        clippedArticles = clippedArticles.slice(0, 50);
+      }
+      localStorage.setItem(CLIP_KEY, JSON.stringify(clippedArticles));
     }
 
     function applyTheme(theme) {
@@ -624,6 +775,7 @@
     }
 
     function getCategoryArticles(cat) {
+      if (cat === "剪藏") return clippedArticles;
       return cat === "全部"
         ? allArticles
         : allArticles.filter(a => a.category === cat);
@@ -636,6 +788,7 @@
     function renderTabs() {
       const tabsEl = document.getElementById("tabs");
       const present = new Set(allArticles.map(a => a.category));
+      present.add("剪藏");
       const cats = CATEGORY_ORDER.filter(c => c === "全部" || present.has(c));
       for (const c of present) {
         if (!cats.includes(c)) cats.push(c);
@@ -644,7 +797,9 @@
       cats.forEach(cat => {
         const btn = document.createElement("button");
         btn.className = "tab-btn" + (cat === currentCategory ? " active" : "");
-        btn.textContent = cat;
+        btn.textContent = (cat === "剪藏" && clippedArticles.length)
+          ? `剪藏 (${clippedArticles.length})`
+          : cat;
         btn.onclick = () => {
           currentCategory = cat;
           renderTabs();
@@ -665,6 +820,21 @@
 
       const catArticles = getCategoryArticles(currentCategory);
       currentDisplayedIds = [];
+
+      if (currentCategory === "剪藏") {
+        bottomWrap.hidden = true;
+        if (!catArticles.length) {
+          batchBar.hidden = true;
+          listEl.innerHTML = '<div class="status-box">目前還沒有剪藏文章。<br>點右上角「＋」貼上 FB 留言或新聞網址，即可無廣告閱讀。</div>';
+          return;
+        }
+        batchBar.hidden = false;
+        batchInfo.textContent = `本機共剪藏 ${catArticles.length} 則`;
+        batchBtn.hidden = false;
+        batchBtn.textContent = "清空剪藏";
+        drawCards(listEl, catArticles, catArticles);
+        return;
+      }
 
       if (!catArticles.length) {
         batchBar.hidden = true;
@@ -726,10 +896,23 @@
             <span class="badge">${escapeHtml(article.source)}</span>
             ${article.translated ? '<span class="badge badge-ai">AI 繁中翻譯</span>' : ""}
             <span>${escapeHtml(article.fetched_at || "")}</span>
+            ${article.clipped ? '<button class="clip-del-btn" type="button">刪除</button>' : ""}
           </div>
           <h2 class="card-title">${escapeHtml(article.title)}</h2>
           <p class="card-preview">${escapeHtml(previewText)}</p>
         `;
+        if (article.clipped) {
+          const delBtn = card.querySelector(".clip-del-btn");
+          if (delBtn) {
+            delBtn.onclick = (e) => {
+              e.stopPropagation();
+              clippedArticles = clippedArticles.filter(item => item.id !== article.id);
+              saveClips();
+              renderTabs();
+              renderList();
+            };
+          }
+        }
         card.onclick = () => {
           readerQueue = fullQueue.slice();
           const idx = readerQueue.findIndex(item => item.id === article.id);
@@ -740,6 +923,16 @@
     }
 
     function handleBatchAction() {
+      if (currentCategory === "剪藏") {
+        if (!clippedArticles.length) return;
+        if (confirm("確定要清空所有剪藏文章嗎？")) {
+          clippedArticles = [];
+          saveClips();
+          renderTabs();
+          renderList();
+        }
+        return;
+      }
       if (currentCategory === "國際頭條") return;
 
       const catArticles = getCategoryArticles(currentCategory).filter(isRotatable);
@@ -925,6 +1118,10 @@
 
     // 電腦版鍵盤快捷鍵（Esc 返回、左右鍵切換上下則）
     window.addEventListener("keydown", (e) => {
+      if (document.getElementById("clipModal").classList.contains("open")) {
+        if (e.key === "Escape") closeClipModal();
+        return;
+      }
       if (!isReaderOpen) return;
       if (e.key === "Escape") {
         requestCloseReader();
@@ -965,9 +1162,404 @@
         }
       } catch (err) {
         updatedEl.textContent = "載入失敗";
+        renderTabs();
         listEl.innerHTML = `<div class="status-box">暫時讀不到新聞資料（${escapeHtml(err.message)}），請稍後再按右上角 ↻ 重試。</div>`;
       }
     }
+
+    const TRACKING_PARAMS = new Set([
+      "fbclid", "gclid", "dclid", "msclkid", "twclid", "igshid", "yclid",
+      "_ga", "_gl", "mc_cid", "mc_eid", "from",
+      "fb_action_ids", "fb_action_types", "fb_source", "fb_ref",
+      "chdtv", "spm"
+    ]);
+
+    const DOMAIN_NAMES = [
+      ["star.ettoday.net", "ETtoday 星光雲"],
+      ["ettoday.net", "ETtoday 新聞雲"],
+      ["money.udn.com", "經濟日報"],
+      ["stars.udn.com", "噓！星聞"],
+      ["udn.com", "聯合新聞網"],
+      ["ltn.com.tw", "自由時報"],
+      ["cna.com.tw", "中央社"],
+      ["tvbs.com.tw", "TVBS 新聞網"],
+      ["star.setn.com", "三立娛樂星聞"],
+      ["setn.com", "三立新聞網"],
+      ["mirrormedia.mg", "鏡週刊"],
+      ["ftvnews.com.tw", "民視新聞"],
+      ["cts.com.tw", "華視新聞"],
+      ["ttv.com.tw", "台視新聞"],
+      ["ebc.net.tw", "東森新聞"],
+      ["pts.org.tw", "公視新聞網"],
+      ["rti.org.tw", "中央廣播電臺"],
+      ["chinatimes.com", "中時新聞網"],
+      ["storm.mg", "風傳媒"],
+      ["twreporter.org", "報導者"],
+      ["cnyes.com", "鉅亨網"],
+      ["bnext.com.tw", "數位時代"],
+      ["technews.tw", "科技新報"],
+      ["ithome.com.tw", "iThome"],
+      ["inside.com.tw", "INSIDE"],
+      ["nownews.com", "NOWnews"],
+      ["newtalk.tw", "Newtalk 新頭殼"],
+      ["yahoo.com", "Yahoo 新聞"],
+      ["bbc.com", "BBC News"],
+      ["bbc.co.uk", "BBC News"],
+      ["theguardian.com", "The Guardian"],
+      ["cnn.com", "CNN"],
+      ["apnews.com", "AP News"]
+    ];
+
+    function getSourceLabel(urlStr) {
+      try {
+        const host = new URL(urlStr).hostname.toLowerCase();
+        for (const [domain, label] of DOMAIN_NAMES) {
+          if (host === domain || host.endsWith("." + domain)) return label;
+        }
+        return host.replace(/^www\./, "");
+      } catch (_) {
+        return "外部剪藏";
+      }
+    }
+
+    function formatNowTw() {
+      const d = new Date();
+      const pad = n => String(n).padStart(2, "0");
+      return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    }
+
+    function purifyUrlObject(u) {
+      const keys = Array.from(u.searchParams.keys());
+      for (const k of keys) {
+        const kl = k.toLowerCase();
+        if (TRACKING_PARAMS.has(kl) || kl.startsWith("utm_")) {
+          u.searchParams.delete(k);
+        }
+      }
+      u.hash = "";
+      return u.toString();
+    }
+
+    function extractAndCleanUrl(rawText) {
+      const text = String(rawText || "").trim();
+      if (!text) {
+        return { error: "請先貼上新聞網址或 FB 留言內容。" };
+      }
+
+      const match = text.match(/https?:\/\/[^\s<>"'\u3000-\u303F\uFF00-\uFFEF\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]+/u);
+      let candidate = match ? match[0] : "";
+
+      if (!candidate) {
+        const bare = text.match(/(?:www\.|[a-z0-9-]+\.(?:com|net|org|tw|mg|io|cc|is|co))(?:\/[^\s<>"'\u3000-\u303F\uFF00-\uFFEF]*)?/i);
+        if (bare) candidate = "https://" + bare[0];
+      }
+
+      if (!candidate) {
+        return { error: "在貼上的內容裡找不到網址（需包含 http:// 或 https://）。" };
+      }
+
+      candidate = candidate.replace(/[.,;:!?)\]'>]+$/, "");
+
+      let u;
+      try {
+        u = new URL(candidate);
+      } catch (_) {
+        return { error: "網址格式無法辨識，請確認貼上的連結是否完整。" };
+      }
+
+      let host = u.hostname.toLowerCase();
+
+      // 解開 Facebook 轉址 l.facebook.com/l.php?u=...
+      if ((host === "facebook.com" || host.endsWith(".facebook.com")) && u.searchParams.get("u")) {
+        try {
+          u = new URL(u.searchParams.get("u"));
+          host = u.hostname.toLowerCase();
+        } catch (_) {}
+      }
+
+      // 解開 Google 轉址
+      if ((host === "google.com" || host.endsWith(".google.com")) && u.pathname === "/url") {
+        const target = u.searchParams.get("q") || u.searchParams.get("url");
+        if (target) {
+          try {
+            u = new URL(target);
+            host = u.hostname.toLowerCase();
+          } catch (_) {}
+        }
+      }
+
+      const blocked = ["facebook.com", "fb.com", "fb.watch", "instagram.com", "threads.net", "threads.com"];
+      if (blocked.some(b => host === b || host.endsWith("." + b))) {
+        return {
+          error: "這是社群貼文本身的網址（平台會阻擋外部讀取）。請長按貼文底下含有新聞網站連結的留言選「複製」再貼上喔！"
+        };
+      }
+
+      return { url: purifyUrlObject(u) };
+    }
+
+    function cleanTitleText(rawTitle) {
+      const t = String(rawTitle || "").replace(/\s+/g, " ").trim();
+      if (!t) return "";
+      const parts = t.split(/\s+[|｜]\s+/);
+      if (parts.length > 1 && parts[0].trim().length >= 8) {
+        return parts[0].trim();
+      }
+      return t;
+    }
+
+    function cleanMarkdownToParagraphs(md, title) {
+      let s = String(md || "").replace(/\r\n/g, "\n");
+      s = s.replace(/\[!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\([^)\n]+\)\]\([^)\n]+\)/g, "");
+      s = s.replace(/!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\([^)\n]+\)/g, "");
+      s = s.replace(/<br\s*\/?>/gi, "\n");
+      s = s.replace(/<[^>]+>/g, "");
+
+      const cleanT = String(title || "").replace(/\s+/g, "").toLowerCase();
+      const out = [];
+
+      for (const rawLine of s.split("\n")) {
+        let line = rawLine.trim();
+        if (!line) continue;
+        if (/^[-*_=\s]{3,}$/.test(line)) continue;
+
+        const linkMatches = line.match(/\[[^\]]+\]\([^)]+\)/g) || [];
+        if (linkMatches.length >= 3) {
+          const rest = line.replace(/\[[^\]]+\]\([^)]+\)/g, "").replace(/[\s|｜\/・•*\-]/g, "");
+          if (rest.length < 5) continue;
+        }
+
+        line = line.replace(/\[([^\[\]]+)\]\((?:https?:\/\/|\/|#)[^)\s]*(?:\s+"[^"]*")?\)/g, "$1");
+        line = line.replace(/\[\s*\]\([^)]*\)/g, "");
+        line = line.replace(/^#{1,6}\s+/, "");
+        line = line.replace(/^>\s*/, "");
+        line = line.replace(/\*\*([^*]+)\*\*/g, "$1");
+        line = line.replace(/__([^_]+)__/g, "$1");
+        line = line.trim();
+        if (!line) continue;
+        if (/^https?:\/\/\S+$/i.test(line)) continue;
+        if (/^[-*+•►▸]\s*$/.test(line)) continue;
+        if (/^(分享|分享至|複製連結|字級設定|列印|推薦閱讀|延伸閱讀|相關新聞|更多新聞)[:：]?$/.test(line)) continue;
+
+        if (!out.length && cleanT) {
+          const norm = line.replace(/\s+/g, "").toLowerCase();
+          if (norm === cleanT || (cleanT.length >= 10 && norm.startsWith(cleanT))) {
+            continue;
+          }
+        }
+        out.push(line);
+      }
+
+      return out.join("\n\n");
+    }
+
+    function isChallengeOrBlocked(text) {
+      const sample = String(text || "").slice(0, 600);
+      return /Just a moment\.\.\.|Enable JavaScript and cookies to continue|cf-challenge|Verify you are human|Access Denied/i.test(sample);
+    }
+
+    async function fetchViaJina(targetUrl, signal) {
+      const endpoint = "https://r.jina.ai/" + targetUrl;
+      let res;
+      try {
+        res = await fetch(endpoint, {
+          headers: { "Accept": "application/json" },
+          signal
+        });
+      } catch (e) {
+        if (signal && signal.aborted) throw e;
+        res = await fetch(endpoint, { signal });
+      }
+
+      if (!res.ok) {
+        throw new Error("解析服務回應 HTTP " + res.status);
+      }
+
+      const ctype = (res.headers.get("content-type") || "").toLowerCase();
+      let rawTitle = "";
+      let rawMd = "";
+      let finalUrl = targetUrl;
+
+      if (ctype.includes("application/json")) {
+        const json = await res.json();
+        const d = json && json.data ? json.data : json;
+        rawTitle = (d && d.title) || "";
+        rawMd = (d && d.content) || "";
+        if (d && d.url && /^https?:\/\//i.test(d.url)) {
+          try { finalUrl = purifyUrlObject(new URL(d.url)); } catch (_) {}
+        }
+      } else {
+        const txt = await res.text();
+        const tMatch = txt.match(/^Title:\s*(.+)$/m);
+        const uMatch = txt.match(/^URL Source:\s*(https?:\/\/\S+)$/m);
+        if (tMatch) rawTitle = tMatch[1].trim();
+        if (uMatch) {
+          try { finalUrl = purifyUrlObject(new URL(uMatch[1].trim())); } catch (_) {}
+        }
+        const markerIdx = txt.indexOf("Markdown Content:");
+        rawMd = markerIdx >= 0 ? txt.slice(markerIdx + "Markdown Content:".length).trim() : txt;
+      }
+
+      const title = cleanTitleText(rawTitle);
+      const content = cleanMarkdownToParagraphs(rawMd, title);
+
+      if (!content || content.length < 40 || isChallengeOrBlocked(content)) {
+        throw new Error("未能取得有效正文");
+      }
+
+      return { title: title || getSourceLabel(finalUrl) + " 新聞", content, url: finalUrl };
+    }
+
+    async function fetchViaHtmlFallback(targetUrl, signal) {
+      const proxyUrl = "https://api.allorigins.win/get?url=" + encodeURIComponent(targetUrl);
+      const res = await fetch(proxyUrl, { signal });
+      if (!res.ok) throw new Error("備援代理回應 HTTP " + res.status);
+      const data = await res.json();
+      const html = data && data.contents ? data.contents : "";
+      if (!html || isChallengeOrBlocked(html)) throw new Error("網站阻擋外部擷取");
+
+      const doc = new DOMParser().parseFromString(html, "text/html");
+      doc.querySelectorAll("script, style, noscript, iframe, nav, header, footer, aside, form, svg, button").forEach(el => el.remove());
+
+      const ogTitle = doc.querySelector('meta[property="og:title"]');
+      const h1 = doc.querySelector("h1");
+      const rawTitle = (ogTitle && ogTitle.getAttribute("content")) || (h1 && h1.textContent) || doc.title || "";
+      const title = cleanTitleText(rawTitle);
+
+      const root = doc.querySelector("article, [itemprop='articleBody'], main") || doc.body;
+      const paras = [];
+      root.querySelectorAll("p").forEach(p => {
+        const txt = (p.textContent || "").replace(/\s+/g, " ").trim();
+        if (txt.length >= 12 && !/^(延伸閱讀|相關新聞|更多新聞|推薦閱讀)/.test(txt)) {
+          paras.push(txt);
+        }
+      });
+
+      const content = paras.join("\n\n");
+      if (!content || content.length < 40) {
+        throw new Error("未能解析出正文段落");
+      }
+
+      return { title: title || getSourceLabel(targetUrl) + " 新聞", content, url: targetUrl };
+    }
+
+    function setClipStatus(msg, isError, fallbackUrl) {
+      const el = document.getElementById("clipStatus");
+      if (!msg) {
+        el.hidden = true;
+        el.className = "clip-status";
+        el.innerHTML = "";
+        return;
+      }
+      el.hidden = false;
+      el.className = "clip-status" + (isError ? " error" : "");
+      let html = escapeHtml(msg);
+      if (fallbackUrl) {
+        html += `<br><a href="${escapeHtml(fallbackUrl)}" target="_blank" rel="noopener noreferrer">直接前往原文網頁 ↗</a>`;
+      }
+      el.innerHTML = html;
+    }
+
+    function openClipModal() {
+      setClipStatus("", false);
+      document.getElementById("clipModal").classList.add("open");
+      const input = document.getElementById("clipInput");
+      setTimeout(() => input.focus(), 60);
+    }
+
+    function closeClipModal() {
+      if (clipAbortCtrl) {
+        clipAbortCtrl.abort();
+        clipAbortCtrl = null;
+      }
+      document.getElementById("submitClipBtn").disabled = false;
+      document.getElementById("submitClipBtn").textContent = "開始閱讀";
+      document.getElementById("clipModal").classList.remove("open");
+    }
+
+    async function handleClipSubmit() {
+      const inputEl = document.getElementById("clipInput");
+      const submitBtn = document.getElementById("submitClipBtn");
+      const parsed = extractAndCleanUrl(inputEl.value);
+
+      if (parsed.error) {
+        setClipStatus(parsed.error, true);
+        return;
+      }
+
+      const targetUrl = parsed.url;
+      if (clipAbortCtrl) clipAbortCtrl.abort();
+      clipAbortCtrl = new AbortController();
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "擷取中...";
+      setClipStatus("正在抓取內文並去除廣告（約 2～5 秒）...", false);
+
+      const timer = setTimeout(() => {
+        if (clipAbortCtrl) clipAbortCtrl.abort();
+      }, 18000);
+
+      try {
+        let extracted;
+        try {
+          extracted = await fetchViaJina(targetUrl, clipAbortCtrl.signal);
+        } catch (firstErr) {
+          if (clipAbortCtrl.signal.aborted) throw firstErr;
+          extracted = await fetchViaHtmlFallback(targetUrl, clipAbortCtrl.signal);
+        }
+
+        clearTimeout(timer);
+        const finalUrl = extracted.url || targetUrl;
+        const article = {
+          id: "clip_" + finalUrl,
+          title: extracted.title,
+          source: getSourceLabel(finalUrl),
+          category: "剪藏",
+          url: finalUrl,
+          content: extracted.content,
+          summary: [],
+          fetched_at: formatNowTw(),
+          clipped: true
+        };
+
+        clippedArticles = [article, ...clippedArticles.filter(a => a.id !== article.id && a.url !== finalUrl)];
+        saveClips();
+
+        inputEl.value = "";
+        closeClipModal();
+
+        currentCategory = "剪藏";
+        renderTabs();
+        renderList();
+
+        readerQueue = clippedArticles.slice();
+        openReaderAt(0);
+      } catch (err) {
+        clearTimeout(timer);
+        const aborted = err && err.name === "AbortError";
+        const msg = aborted
+          ? "連線逾時，該網站可能回應較慢或阻擋外部抓取。"
+          : "這個網站可能有防爬蟲或付費牆限制，暫時無法直接擷取內文。";
+        setClipStatus(msg, true, targetUrl);
+      } finally {
+        clipAbortCtrl = null;
+        submitBtn.disabled = false;
+        submitBtn.textContent = "開始閱讀";
+      }
+    }
+
+    document.getElementById("addClipBtn").onclick = openClipModal;
+    document.getElementById("closeClipBtn").onclick = closeClipModal;
+    document.getElementById("clearClipInputBtn").onclick = () => {
+      const input = document.getElementById("clipInput");
+      input.value = "";
+      setClipStatus("", false);
+      input.focus();
+    };
+    document.getElementById("submitClipBtn").onclick = handleClipSubmit;
+    document.getElementById("clipModal").onclick = (e) => {
+      if (e.target.id === "clipModal") closeClipModal();
+    };
 
     document.getElementById("closeReaderBtn").onclick = requestCloseReader;
     document.getElementById("refreshBtn").onclick = loadNews;
