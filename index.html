@@ -12,6 +12,7 @@
   <link rel="icon" type="image/png" href="./icon.png" />
   <link rel="apple-touch-icon" href="./icon.png" />
   <link rel="manifest" href="./manifest.json" />
+  <script src="https://cdn.jsdelivr.net/npm/@mozilla/readability@0.6.0/Readability.js" defer></script>
   <style>
     :root {
       --bg: #f4f6f9;
@@ -625,6 +626,41 @@
       justify-content: flex-end;
       gap: 8px;
     }
+
+    /* 一鍵剪藏進度條（避開閱讀頁底部工具列） */
+    .clip-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(68px + env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      z-index: 70;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: calc(100vw - 32px);
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--text);
+      color: var(--surface);
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .clip-toast[hidden] {
+      display: none;
+    }
+
+    .clip-toast-cancel {
+      border: none;
+      background: rgba(255, 255, 255, 0.2);
+      color: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
@@ -662,6 +698,7 @@
     <div class="reader-bar">
       <button class="icon-btn" id="closeReaderBtn">← 返回列表</button>
       <div class="actions">
+        <button class="icon-btn" id="readerAddClipBtn" title="貼上網址或留言接著讀">＋</button>
         <button class="icon-btn" id="readerFontBtn" title="切換字體大小">A</button>
         <button class="icon-btn" id="readerThemeBtn" title="切換深淺色">🌙</button>
       </div>
@@ -694,6 +731,11 @@
     </div>
   </div>
 
+  <div class="clip-toast" id="clipToast" role="status" hidden>
+    <span id="clipToastText">正在抓取內文並去廣告...</span>
+    <button class="clip-toast-cancel" id="cancelClipToastBtn" type="button">取消</button>
+  </div>
+
   <script>
     const CATEGORY_ORDER = ["全部", "綜合即時", "公共深度", "財經科技", "娛樂焦點", "國際頭條", "剪藏"];
     const FONT_SIZES = [16, 18, 21];
@@ -721,6 +763,7 @@
       }
     })();
     let clipAbortCtrl = null;
+    let jinaCustomHeadersOk = true;
 
     let readIds = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
     let hiddenIds = new Set(JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"));
@@ -732,13 +775,6 @@
         hiddenIds = new Set(Array.from(hiddenIds).slice(-800));
       }
       localStorage.setItem(HIDDEN_KEY, JSON.stringify(Array.from(hiddenIds)));
-    }
-
-    function saveClips() {
-      if (clippedArticles.length > 50) {
-        clippedArticles = clippedArticles.slice(0, 50);
-      }
-      localStorage.setItem(CLIP_KEY, JSON.stringify(clippedArticles));
     }
 
     function applyTheme(theme) {
@@ -772,6 +808,13 @@
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
+    }
+
+    function saveClips() {
+      if (clippedArticles.length > 50) {
+        clippedArticles = clippedArticles.slice(0, 50);
+      }
+      localStorage.setItem(CLIP_KEY, JSON.stringify(clippedArticles));
     }
 
     function getCategoryArticles(cat) {
@@ -1177,6 +1220,7 @@
     const DOMAIN_NAMES = [
       ["star.ettoday.net", "ETtoday 星光雲"],
       ["ettoday.net", "ETtoday 新聞雲"],
+      ["cava.tw", "造咖"],
       ["money.udn.com", "經濟日報"],
       ["stars.udn.com", "噓！星聞"],
       ["udn.com", "聯合新聞網"],
@@ -1197,6 +1241,13 @@
       ["twreporter.org", "報導者"],
       ["cnyes.com", "鉅亨網"],
       ["bnext.com.tw", "數位時代"],
+      ["businessweekly.com.tw", "商業周刊"],
+      ["cw.com.tw", "天下雜誌"],
+      ["parenting.com.tw", "親子天下"],
+      ["commonhealth.com.tw", "康健雜誌"],
+      ["heho.com.tw", "Heho 健康"],
+      ["popdaily.com.tw", "PopDaily"],
+      ["marieclaire.com.tw", "美麗佳人"],
       ["technews.tw", "科技新報"],
       ["ithome.com.tw", "iThome"],
       ["inside.com.tw", "INSIDE"],
@@ -1308,1769 +1359,13 @@
       return t;
     }
 
-    function cleanMarkdownToParagraphs(md, title) {
-      let s = String(md || "").replace(/\r\n/g, "\n");
-      s = s.replace(/\[!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\([^)\n]+\)\]\([^)\n]+\)/g, "");
-      s = s.replace(/!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\([^)\n]+\)/g, "");
-      s = s.replace(/<br\s*\/?>/gi, "\n");
-      s = s.replace(/<[^>]+>/g, "");
-
-      const cleanT = String(title || "").replace(/\s+/g, "").toLowerCase();
-      const out = [];
-
-      for (const rawLine of s.split("\n")) {
-        let line = rawLine.trim();
-        if (!line) continue;
-        if (/^[-*_=\s]{3,}$/.test(line)) continue;
-
-        const linkMatches = line.match(/\[[^\]]+\]\([^)]+\)/g) || [];
-        if (linkMatches.length >= 3) {
-          const rest = line.replace(/\[[^\]]+\]\([^)]+\)/g, "").replace(/[\s|｜\/・•*\-]/g, "");
-          if (rest.length < 5) continue;
-        }
-
-        line = line.replace(/\[([^\[\]]+)\]\((?:https?:\/\/|\/|#)[^)\s]*(?:\s+"[^"]*")?\)/g, "$1");
-        line = line.replace(/\[\s*\]\([^)]*\)/g, "");
-        line = line.replace(/^#{1,6}\s+/, "");
-        line = line.replace(/^>\s*/, "");
-        line = line.replace(/\*\*([^*]+)\*\*/g, "$1");
-        line = line.replace(/__([^_]+)__/g, "$1");
-        line = line.trim();
-        if (!line) continue;
-        if (/^https?:\/\/\S+$/i.test(line)) continue;
-        if (/^[-*+•►▸]\s*$/.test(line)) continue;
-        if (/^(分享|分享至|複製連結|字級設定|列印|推薦閱讀|延伸閱讀|相關新聞|更多新聞)[:：]?$/.test(line)) continue;
-
-        if (!out.length && cleanT) {
-          const norm = line.replace(/\s+/g, "").toLowerCase();
-          if (norm === cleanT || (cleanT.length >= 10 && norm.startsWith(cleanT))) {
-            continue;
-          }
-        }
-        out.push(line);
-      }
-
-      return out.join("\n\n");
-    }
-
-    function isChallengeOrBlocked(text) {
-      const sample = String(text || "").slice(0, 600);
-      return /Just a moment\.\.\.|Enable JavaScript and cookies to continue|cf-challenge|Verify you are human|Access Denied/i.test(sample);
-    }
-
-    async function fetchViaJina(targetUrl, signal) {
-      const endpoint = "https://r.jina.ai/" + targetUrl;
-      let res;
-      try {
-        res = await fetch(endpoint, {
-          headers: { "Accept": "application/json" },
-          signal
-        });
-      } catch (e) {
-        if (signal && signal.aborted) throw e;
-        res = await fetch(endpoint, { signal });
-      }
-
-      if (!res.ok) {
-        throw new Error("解析服務回應 HTTP " + res.status);
-      }
-
-      const ctype = (res.headers.get("content-type") || "").toLowerCase();
-      let rawTitle = "";
-      let rawMd = "";
-      let finalUrl = targetUrl;
-
-      if (ctype.includes("application/json")) {
-        const json = await res.json();
-        const d = json && json.data ? json.data : json;
-        rawTitle = (d && d.title) || "";
-        rawMd = (d && d.content) || "";
-        if (d && d.url && /^https?:\/\//i.test(d.url)) {
-          try { finalUrl = purifyUrlObject(new URL(d.url)); } catch (_) {}
-        }
-      } else {
-        const txt = await res.text();
-        const tMatch = txt.match(/^Title:\s*(.+)$/m);
-        const uMatch = txt.match(/^URL Source:\s*(https?:\/\/\S+)$/m);
-        if (tMatch) rawTitle = tMatch[1].trim();
-        if (uMatch) {
-          try { finalUrl = purifyUrlObject(new URL(uMatch[1].trim())); } catch (_) {}
-        }
-        const markerIdx = txt.indexOf("Markdown Content:");
-        rawMd = markerIdx >= 0 ? txt.slice(markerIdx + "Markdown Content:".length).trim() : txt;
-      }
-
-      const title = cleanTitleText(rawTitle);
-      const content = cleanMarkdownToParagraphs(rawMd, title);
-
-      if (!content || content.length < 40 || isChallengeOrBlocked(content)) {
-        throw new Error("未能取得有效正文");
-      }
-
-      return { title: title || getSourceLabel(finalUrl) + " 新聞", content, url: finalUrl };
-    }
-
-    async function fetchViaHtmlFallback(targetUrl, signal) {
-      const proxyUrl = "https://api.allorigins.win/get?url=" + encodeURIComponent(targetUrl);
-      const res = await fetch(proxyUrl, { signal });
-      if (!res.ok) throw new Error("備援代理回應 HTTP " + res.status);
-      const data = await res.json();
-      const html = data && data.contents ? data.contents : "";
-      if (!html || isChallengeOrBlocked(html)) throw new Error("網站阻擋外部擷取");
-
-      const doc = new DOMParser().parseFromString(html, "text/html");
-      doc.querySelectorAll("script, style, noscript, iframe, nav, header, footer, aside, form, svg, button").forEach(el => el.remove());
-
-      const ogTitle = doc.querySelector('meta[property="og:title"]');
-      const h1 = doc.querySelector("h1");
-      const rawTitle = (ogTitle && ogTitle.getAttribute("content")) || (h1 && h1.textContent) || doc.title || "";
-      const title = cleanTitleText(rawTitle);
-
-      const root = doc.querySelector("article, [itemprop='articleBody'], main") || doc.body;
-      const paras = [];
-      root.querySelectorAll("p").forEach(p => {
-        const txt = (p.textContent || "").replace(/\s+/g, " ").trim();
-        if (txt.length >= 12 && !/^(延伸閱讀|相關新聞|更多新聞|推薦閱讀)/.test(txt)) {
-          paras.push(txt);
-        }
-      });
-
-      const content = paras.join("\n\n");
-      if (!content || content.length < 40) {
-        throw new Error("未能解析出正文段落");
-      }
-
-      return { title: title || getSourceLabel(targetUrl) + " 新聞", content, url: targetUrl };
-    }
-
-    function setClipStatus(msg, isError, fallbackUrl) {
-      const el = document.getElementById("clipStatus");
-      if (!msg) {
-        el.hidden = true;
-        el.className = "clip-status";
-        el.innerHTML = "";
-        return;
-      }
-      el.hidden = false;
-      el.className = "clip-status" + (isError ? " error" : "");
-      let html = escapeHtml(msg);
-      if (fallbackUrl) {
-        html += `<br><a href="${escapeHtml(fallbackUrl)}" target="_blank" rel="noopener noreferrer">直接前往原文網頁 ↗</a>`;
-      }
-      el.innerHTML = html;
-    }
-
-    function openClipModal() {
-      setClipStatus("", false);
-      document.getElementById("clipModal").classList.add("open");
-      const input = document.getElementById("clipInput");
-      setTimeout(() => input.focus(), 60);
-    }
-
-    function closeClipModal() {
-      if (clipAbortCtrl) {
-        clipAbortCtrl.abort();
-        clipAbortCtrl = null;
-      }
-      document.getElementById("submitClipBtn").disabled = false;
-      document.getElementById("submitClipBtn").textContent = "開始閱讀";
-      document.getElementById("clipModal").classList.remove("open");
-    }
-
-    async function handleClipSubmit() {
-      const inputEl = document.getElementById("clipInput");
-      const submitBtn = document.getElementById("submitClipBtn");
-      const parsed = extractAndCleanUrl(inputEl.value);
-
-      if (parsed.error) {
-        setClipStatus(parsed.error, true);
-        return;
-      }
-
-      const targetUrl = parsed.url;
-      if (clipAbortCtrl) clipAbortCtrl.abort();
-      clipAbortCtrl = new AbortController();
-
-      submitBtn.disabled = true;
-      submitBtn.textContent = "擷取中...";
-      setClipStatus("正在抓取內文並去除廣告（約 2～5 秒）...", false);
-
-      const timer = setTimeout(() => {
-        if (clipAbortCtrl) clipAbortCtrl.abort();
-      }, 18000);
-
-      try {
-        let extracted;
-        try {
-          extracted = await fetchViaJina(targetUrl, clipAbortCtrl.signal);
-        } catch (firstErr) {
-          if (clipAbortCtrl.signal.aborted) throw firstErr;
-          extracted = await fetchViaHtmlFallback(targetUrl, clipAbortCtrl.signal);
-        }
-
-        clearTimeout(timer);
-        const finalUrl = extracted.url || targetUrl;
-        const article = {
-          id: "clip_" + finalUrl,
-          title: extracted.title,
-          source: getSourceLabel(finalUrl),
-          category: "剪藏",
-          url: finalUrl,
-          content: extracted.content,
-          summary: [],
-          fetched_at: formatNowTw(),
-          clipped: true
-        };
-
-        clippedArticles = [article, ...clippedArticles.filter(a => a.id !== article.id && a.url !== finalUrl)];
-        saveClips();
-
-        inputEl.value = "";
-        closeClipModal();
-
-        currentCategory = "剪藏";
-        renderTabs();
-        renderList();
-
-        readerQueue = clippedArticles.slice();
-        openReaderAt(0);
-      } catch (err) {
-        clearTimeout(timer);
-        const aborted = err && err.name === "AbortError";
-        const msg = aborted
-          ? "連線逾時，該網站可能回應較慢或阻擋外部抓取。"
-          : "這個網站可能有防爬蟲或付費牆限制，暫時無法直接擷取內文。";
-        setClipStatus(msg, true, targetUrl);
-      } finally {
-        clipAbortCtrl = null;
-        submitBtn.disabled = false;
-        submitBtn.textContent = "開始閱讀";
-      }
-    }
-
-    document.getElementById("addClipBtn").onclick = openClipModal;
-    document.getElementById("closeClipBtn").onclick = closeClipModal;
-    document.getElementById("clearClipInputBtn").onclick = () => {
-      const input = document.getElementById("clipInput");
-      input.value = "";
-      setClipStatus("", false);
-      input.focus();
-    };
-    document.getElementById("submitClipBtn").onclick = handleClipSubmit;
-    document.getElementById("clipModal").onclick = (e) => {
-      if (e.target.id === "clipModal") closeClipModal();
-    };
-
-    document.getElementById("closeReaderBtn").onclick = requestCloseReader;
-    document.getElementById("refreshBtn").onclick = loadNews;
-    document.getElementById("batchBtn").onclick = handleBatchAction;
-    document.getElementById("bottomBatchBtn").onclick = handleBatchAction;
-
-    document.getElementById("prevArticleBtn").onclick = () => {
-      if (readerIndex > 0) openReaderAt(readerIndex - 1);
-    };
-    document.getElementById("nextArticleBtn").onclick = () => {
-      if (readerIndex < readerQueue.length - 1) {
-        openReaderAt(readerIndex + 1);
-      } else {
-        requestCloseReader();
-      }
-    };
-
-    const toggleTheme = () => {
-      const cur = document.documentElement.getAttribute("data-theme");
-      applyTheme(cur === "dark" ? "light" : "dark");
-    };
-    document.getElementById("themeBtn").onclick = toggleTheme;
-    document.getElementById("readerThemeBtn").onclick = toggleTheme;
-
-    const cycleFont = () => {
-      fontIdx = (fontIdx + 1) % FONT_SIZES.length;
-      applyFont();
-    };
-    document.getElementById("fontBtn").onclick = cycleFont;
-    document.getElementById("readerFontBtn").onclick = cycleFont;
-
-    initPrefs();
-    loadNews();
-  </script>
-</body>
-</html>
-貼上更新後，直接拿剛才那則 ETtoday 的 FB 留言試試看，有遇到任何排版雜訊或哪家媒體抓不乾淨再隨時丟給我調！
-
-這樣?
-
-對，完全正確！維持預設選在 Commit directly to the main branch，直接按右下角綠色的 Commit changes 就好了。   
-image_005a03.png
-
-按完後等約 1 分鐘讓 GitHub Pages 自動發布完成，接著把手機或電腦上的「我的新聞」重新整理一下，右上角就會出現 ＋ 按鈕，就可以拿剛剛那則 ETtoday 的 FB 留言來實測看看了！
-
-1.我以為抓的新聞文字會更乾淨沒有這些額外的標籤2.我還以為按 +，他就一連串的貼上跟截取文字，我只要等著看新聞就好，結果還要在這邊貼上然後再按截取，步驟有點多
-
-這兩點回饋超準，看截圖就馬上知道哪裡不乾淨、哪裡多繞了一圈，我已經全部改好在新的 index.html 裡（只動這兩處，其餘功能完全沒動）：
-
-「HTML」圖示
-index
- HTML 
-這次修正的 2 個重點
-把文章洗得乾乾淨淨（解決截圖裡的雜訊）
-
-砍掉開頭選單與麵包屑：自動偵測正文重複標題的位置，把上方的 * 金融保險、* 科技3C、ETtoday新聞雲 > ETtoday財經雲、日期列與重複標題整段切掉。   
-GEM_PHOTO_23DC40C3-C44A-4F54-9B1E-64888367DF2E_L0_001_recent_photo_742804B9-7F42-4C1F-9836-B775B5B3917E.jpg
-
-砍掉插播廣告與優惠橫幅：把 [廣告]請繼續往下閱讀...、AdAd／related.rapidsearches.net 這類外掛廣告連結區塊，以及像 太陽富國航空商務艙最高7折優惠 免費加送eSIM 這類短句促銷廣告一併過濾掉。   
-GEM_PHOTO_AC99DB26-8CB3-4CE3-BB94-30459B566FFA_L0_001_recent_photo_E6C9F33B-0373-4069-98D1-7FB141DE3B0B.jpg
-+ 1
-
-截斷文末延伸閱讀：讀到 延伸閱讀、相關新聞、熱門新聞、關鍵字 等區塊就會直接收尾，不再把整排推薦連結塞進來。
-
-簡化 ＋ 的操作步驟（不用再跳輸入框＋按開始閱讀）
-
-現在按右上角 ＋ 會直接自動讀取剪貼簿、挑出網址並立刻開始抓取（畫面下方會跳出一條「正在抓取內文並去廣告...」小進度條，抓完直接開讀）。
-
-(小說明：iPhone 系統基於隱私限制，跨 App 讀取剪貼簿時，點 ＋ 後蘋果會彈出一個小小的系統 「貼上」 氣泡；只要點一下那個「貼上」，後面就全自動跑完直接開新聞，不用叫鍵盤也不用再點「開始閱讀」。)
-
-萬一剪貼簿沒網址而退回手動視窗，我也加了「貼上即自動開抓」，一樣省掉多按一次確認鍵。
-
-更新方式（一樣不用重跑 Actions）
-下載上面的 index.html（確認檔名是 index.html，沒有多出 (1)）。
-
-到 GitHub my-news 專案首頁 → + → Upload files → 拖曳覆蓋上傳 → 按綠色 Commit changes。
-
-等約 1 分鐘後重新整理手機網頁，拿剛剛同一則 ETtoday 留言按一次 ＋ 實測看看，畫面跟流暢度應該會差非常多！
-
-1.最後尾巴這邊之後都沒有新聞了，但是還是一堆我們不需要看的東西，是沒有刪到的意思嗎？2目前一件按貼上它可以截取文字，但是我覺得再截取文章的時候，時間有點久有沒有有改進的空間？
-
-1. 尾巴多出一堆雜訊，是因為還沒被「截斷清單」涵蓋到
-對，就是這幾個關鍵字剛好漏掉。我們上一版在程式裡設定的文末截斷點只認得「延伸閱讀、相關新聞、你可能也想看、版權所有」等字眼，但 ETtoday 這篇在正文結束後接的是：   
-index.html
-+ 3
-
-每日新聞精選 免費訂閱 _ 《ETtoday電子報》 _   
-GEM_PHOTO_97E4AA5E-8B43-4593-9F2F-77C7465C4647_L0_001_recent_photo_94BB7378-EB11-4467-8342-E64C69AB201D.jpg
-
-_ET快訊_   
-GEM_PHOTO_97E4AA5E-8B43-4593-9F2F-77C7465C4647_L0_001_recent_photo_94BB7378-EB11-4467-8342-E64C69AB201D.jpg
-
-PrevNext、分享給朋友：   
-GEM_PHOTO_97E4AA5E-8B43-4593-9F2F-77C7465C4647_L0_001_recent_photo_94BB7378-EB11-4467-8342-E64C69AB201D.jpg
-
-※本文版權所有，非經授權，不得轉載。   
-GEM_PHOTO_97E4AA5E-8B43-4593-9F2F-77C7465C4647_L0_001_recent_photo_94BB7378-EB11-4467-8342-E64C69AB201D.jpg
-
-你可能會喜歡（上一版寫的是「你可能也想看」，差了兩個字就沒攔到）   
-index.html
-+ 1
-
-只要把這幾組台灣媒體常見的文末字眼（加上像「點我加好友」「免費訂閱」「分享給朋友」「※本文版權所有」「你可能會喜歡」等）補進截斷規則，讀到第一句就會直接收尾，後面整塊都會消失。   
-index.html
-+ 1
-
-2. 為什麼截取有點久？有兩個方向可以大幅加速
-現在慢（通常要等 3～6 秒）的主要原因，是我們目前優先呼叫 Jina Reader (r.jina.ai)。Jina 的做法是在它自己的伺服器上開一個完整瀏覽器，把整個新聞網頁（連同廣告、側邊欄、快訊區塊）全部載入跑完，再轉成文字回傳——這也是為什麼它不但比較慢，還順便把一堆動態廣告跟尾巴元件都抓進來。   
-index.html
-
-有兩種改進空間，速度體感差很多：
-
-改進方式	預估耗時	優點	代價
-A. 純改 index.html：改走「輕量 HTML 優先」	約 1～2 秒	不用申請任何新帳號；直接抓原始 HTML 不跑廣告腳本，速度變快＋正文天然乾淨很多；抓不到才自動退回 Jina 備援	依然經過公開免費代理，偶爾熱門時段可能稍慢
-B. 免費 Cloudflare Workers（自建專屬轉發）	約 0.5～1 秒	Cloudflare 在台灣有節點，直接幫你抓原網頁回傳，最快、最穩、無排隊，以後要順便加 Gemini 翻譯也能直接接	需要花約 5 分鐘註冊免費 Cloudflare 帳號並貼一段約 30 行的程式
-如果你想維持最省事、只改 index.html，我可以直接幫你把「輕量 HTML 優先（針對 ETtoday／聯合／自由／三立／TVBS／中央社等台媒直接鎖定正文區塊）＋ Jina 備援＋補齊文末截斷規則」一次改好；或者你想試試看速度最極致的 Cloudflare Workers，我也能一步步帶你設。你想先做哪一個？
-
-先試試A好了
-
-新版 index.html 已經改好並驗證完成，直接下載覆蓋即可：
-
-「HTML」圖示
-index
- HTML 
-這次改動的 2 個重點（其餘功能完全沒動）
-改走「輕量 HTML 優先」加速抓取（預期約 1～2 秒）
-
-同時競速呼叫兩條輕量 HTML 代理通道（誰先回來就用誰並立即取消另一條），直接抓原始 HTML 在手機端本地解析，不再等 Jina 開完整瀏覽器跑廣告腳本。
-
-針對台灣常見媒體（ETtoday、聯合／經濟、自由、中央社、TVBS、三立、中時、風傳媒、公視、Yahoo 等）直接鎖定正文區塊（例如 .story、.article-content__editor、#news_detail_div 等），先天就把側欄、選單、動態廣告隔絕在外。
-
-只有遇到擋輕量抓取的網站時，才會自動退回 Jina Reader 備援。
-
-補齊文末截斷規則（清掉截圖裡的尾巴雜訊）
-
-新增截斷點：每日新聞精選、免費訂閱...電子報、ETtoday電子報、ET快訊、PrevNext、分享給朋友、本文版權所有、非經授權，不得轉載、著作權聲明、你可能會喜歡、你可能有興趣、更多精彩報導 等。
-
-只要正文超過 40 字後撞到這些字眼，就會立刻收尾，後面整塊推薦連結與版權宣告全部不會再出現（不論走 HTML 或 Jina 備援都共用這套規則）。
-
-更新步驟（不用重跑 Actions）
-下載上面的 index.html（確認檔名是 index.html，不要多出 (1)）。
-
-到 GitHub my-news 專案首頁 → + → Upload files → 拖曳覆蓋上傳 → 按綠色 Commit changes。
-
-等約 1 分鐘後重新整理手機網頁，拿剛才同一篇 ETtoday 連結按一次 ＋ 試試速度和尾巴乾不乾淨！如果覺得速度還想再更極致，我們再來試方案 B（Cloudflare Workers）。
-
-
-
-
-
-
-
-「國家科學及技術委員會」對話不會用於改良 Google 模型。Gemini 是 AI，有時可能會出錯。個人隱私權與 Gemini在新視窗中開啟
-
-Confirming GitHub commit dialog readiness
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="我的新聞" />
-  <title>我的新聞｜無廣告閱讀器</title>
-  <link rel="icon" type="image/png" href="./icon.png" />
-  <link rel="apple-touch-icon" href="./icon.png" />
-  <link rel="manifest" href="./manifest.json" />
-  <style>
-    :root {
-      --bg: #f4f6f9;
-      --surface: #ffffff;
-      --surface-soft: #f0f4ff;
-      --text: #181c20;
-      --text-muted: #5c6672;
-      --border: #e4e8ee;
-      --accent: #1d4ed8;
-      --accent-soft: #e8eefc;
-      --read-opacity: 0.56;
-      --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
-      --reader-size: 18px;
-    }
-
-    [data-theme="dark"] {
-      --bg: #0f1216;
-      --surface: #181d24;
-      --surface-soft: #1e2636;
-      --text: #e8edf2;
-      --text-muted: #9aa5b1;
-      --border: #2a323d;
-      --accent: #60a5fa;
-      --accent-soft: #1e2b42;
-      --read-opacity: 0.5;
-      --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
-    }
-
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      padding-bottom: env(safe-area-inset-bottom);
-    }
-
-    /* 頂部列 */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding-top: env(safe-area-inset-top);
-    }
-
-    .topbar-inner {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 12px 16px 8px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .brand {
-      min-width: 0;
-    }
-
-    .brand h1 {
-      margin: 0;
-      font-size: 1.2rem;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-    }
-
-    .updated-at {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .actions {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-    }
-
-    .icon-btn {
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      border-radius: 10px;
-      height: 36px;
-      min-width: 36px;
-      padding: 0 10px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .icon-btn:active {
-      transform: scale(0.96);
-    }
-
-    /* 分類頁籤 */
-    .tabs {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 4px 16px 10px;
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-
-    .tabs::-webkit-scrollbar {
-      display: none;
-    }
-
-    .tab-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      font-size: 0.92rem;
-      font-weight: 600;
-      padding: 7px 14px;
-      border-radius: 999px;
-      white-space: nowrap;
-      cursor: pointer;
-      transition: background 0.15s, color 0.15s;
-    }
-
-    .tab-btn.active {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    /* 內容區 */
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 12px 14px 48px;
-    }
-
-    /* 換一批控制列 */
-    .batch-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
-      padding: 8px 12px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      font-size: 0.82rem;
-      color: var(--text-muted);
-    }
-
-    .batch-btn {
-      border: none;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.84rem;
-      font-weight: 700;
-      padding: 6px 12px;
-      border-radius: 8px;
-      cursor: pointer;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .batch-btn:active {
-      transform: scale(0.96);
-    }
-
-    .news-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 15px 16px;
-      box-shadow: var(--shadow);
-      cursor: pointer;
-      transition: transform 0.12s, opacity 0.2s;
-    }
-
-    .card:active {
-      transform: scale(0.99);
-    }
-
-    .card.read {
-      opacity: var(--read-opacity);
-    }
-
-    .card-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px 8px;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      margin-bottom: 8px;
-    }
-
-    .badge {
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 600;
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-
-    .badge-ai {
-      background: #fef3c7;
-      color: #92400e;
-    }
-
-    [data-theme="dark"] .badge-ai {
-      background: #3b2f13;
-      color: #fcd34d;
-    }
-
-    .card-title {
-      margin: 0 0 6px;
-      font-size: 1.08rem;
-      font-weight: 700;
-      line-height: 1.45;
-      color: var(--text);
-    }
-
-    .card-preview {
-      margin: 0;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      line-height: 1.5;
-    }
-
-    .bottom-batch-wrap {
-      margin-top: 16px;
-      display: flex;
-      justify-content: center;
-    }
-
-    .bottom-batch-btn {
-      width: 100%;
-      padding: 12px 16px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--accent);
-      font-size: 0.95rem;
-      font-weight: 700;
-      border-radius: 12px;
-      box-shadow: var(--shadow);
-      cursor: pointer;
-    }
-
-    .bottom-batch-btn:active {
-      transform: scale(0.98);
-    }
-
-    .status-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      text-align: center;
-      color: var(--text-muted);
-    }
-
-    .footer-note {
-      margin-top: 22px;
-      padding: 12px 14px;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      border-top: 1px dashed var(--border);
-      line-height: 1.6;
-    }
-
-    /* 閱讀視窗 */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 50;
-      background: var(--surface);
-      display: none;
-      flex-direction: column;
-      overscroll-behavior: contain;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .reader-bar {
-      flex-shrink: 0;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .reader-scroll {
-      flex: 1;
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      overscroll-behavior-y: contain;
-      padding: 20px 18px 36px;
-    }
-
-    .reader-inner {
-      max-width: 680px;
-      margin: 0 auto;
-    }
-
-    .reader-title {
-      margin: 10px 0 8px;
-      font-size: calc(var(--reader-size) + 6px);
-      line-height: 1.38;
-      font-weight: 800;
-    }
-
-    .reader-orig-title {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 14px;
-      line-height: 1.45;
-    }
-
-    .summary-box {
-      background: var(--surface-soft);
-      border-left: 4px solid var(--accent);
-      border-radius: 10px;
-      padding: 12px 14px 12px 16px;
-      margin: 16px 0 20px;
-    }
-
-    .summary-box h3 {
-      margin: 0 0 8px;
-      font-size: 0.9rem;
-      color: var(--accent);
-    }
-
-    .summary-box ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 0.95rem;
-    }
-
-    .summary-box li {
-      margin-bottom: 5px;
-    }
-
-    .reader-body {
-      font-size: var(--reader-size);
-      line-height: 1.82;
-      color: var(--text);
-      margin-top: 16px;
-    }
-
-    .reader-body p {
-      margin: 0 0 1.15em;
-      text-align: justify;
-    }
-
-    .orig-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 16px;
-      padding: 10px 16px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.92rem;
-    }
-
-    /* 文末下一則預告卡片 */
-    .next-card {
-      margin-top: 28px;
-      padding: 14px 16px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      cursor: pointer;
-      transition: transform 0.12s;
-    }
-
-    .next-card:active {
-      transform: scale(0.99);
-    }
-
-    .next-card-label {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
-
-    .next-card-title {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--text);
-      line-height: 1.45;
-    }
-
-    .next-card-source {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      margin-top: 4px;
-    }
-
-    /* 閱讀頁底部拇指操作列 */
-    .reader-footer {
-      flex-shrink: 0;
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-      padding: 8px 14px calc(8px + env(safe-area-inset-bottom));
-    }
-
-    .reader-footer-inner {
-      max-width: 680px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .nav-btn {
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      border-radius: 10px;
-      height: 40px;
-      padding: 0 14px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      white-space: nowrap;
-    }
-
-    .nav-btn:active:not(:disabled) {
-      transform: scale(0.96);
-    }
-
-    .nav-btn:disabled {
-      opacity: 0.35;
-      cursor: default;
-    }
-
-    .nav-btn-primary {
-      border-color: var(--accent);
-      background: var(--accent);
-      color: #ffffff;
-      flex: 1;
-      max-width: 190px;
-    }
-
-    .reader-progress {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      font-weight: 600;
-      text-align: center;
-      min-width: 60px;
-    }
-
-    .gesture-hint {
-      text-align: center;
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      margin-top: 18px;
-      opacity: 0.8;
-    }
-
-    /* 貼上網址剪藏視窗 */
-    .clip-del-btn {
-      margin-left: auto;
-      border: 1px solid var(--border);
-      background: transparent;
-      color: var(--text-muted);
-      font-size: 0.74rem;
-      padding: 2px 8px;
-      border-radius: 6px;
-      cursor: pointer;
-    }
-
-    .clip-del-btn:active {
-      transform: scale(0.95);
-    }
-
-    .clip-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 60;
-      background: rgba(0, 0, 0, 0.52);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
-    .clip-backdrop.open {
-      display: flex;
-    }
-
-    .clip-dialog {
-      width: 100%;
-      max-width: 460px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 16px 18px 18px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
-    }
-
-    .clip-dialog-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .clip-dialog-top h2 {
-      margin: 0;
-      font-size: 1.05rem;
-      font-weight: 700;
-    }
-
-    .clip-hint {
-      margin: 8px 0 12px;
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      line-height: 1.5;
-    }
-
-    .clip-textarea {
-      width: 100%;
-      min-height: 108px;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: var(--bg);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 16px;
-      line-height: 1.48;
-      resize: vertical;
-    }
-
-    .clip-textarea:focus {
-      outline: 2px solid var(--accent);
-      border-color: transparent;
-    }
-
-    .clip-status {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: var(--surface-soft);
-      color: var(--text);
-      font-size: 0.84rem;
-      line-height: 1.5;
-      word-break: break-word;
-    }
-
-    .clip-status.error {
-      background: #fef2f2;
-      color: #b91c1c;
-    }
-
-    [data-theme="dark"] .clip-status.error {
-      background: #3b1818;
-      color: #fca5a5;
-    }
-
-    .clip-status a {
-      display: inline-block;
-      margin-top: 6px;
-      color: var(--accent);
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .clip-actions {
-      margin-top: 14px;
-      display: flex;
-      justify-content: flex-end;
-      gap: 8px;
-    }
-
-    /* 一鍵剪藏進度條 */
-    .clip-toast {
-      position: fixed;
-      left: 50%;
-      bottom: calc(20px + env(safe-area-inset-bottom));
-      transform: translateX(-50%);
-      z-index: 70;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      max-width: calc(100vw - 32px);
-      padding: 10px 14px;
-      border-radius: 999px;
-      background: var(--text);
-      color: var(--surface);
-      font-size: 0.86rem;
-      font-weight: 600;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
-    }
-
-    .clip-toast[hidden] {
-      display: none;
-    }
-
-    .clip-toast-cancel {
-      border: none;
-      background: rgba(255, 255, 255, 0.2);
-      color: inherit;
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-  </style>
-</head>
-<body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <h1>我的新聞</h1>
-        <div class="updated-at" id="updatedAt">載入中...</div>
-      </div>
-      <div class="actions">
-        <button class="icon-btn" id="addClipBtn" title="貼上網址或留言閱讀">＋</button>
-        <button class="icon-btn" id="fontBtn" title="切換字體大小">A</button>
-        <button class="icon-btn" id="themeBtn" title="切換深淺色">🌙</button>
-        <button class="icon-btn" id="refreshBtn" title="重新讀取資料">↻</button>
-      </div>
-    </div>
-    <nav class="tabs" id="tabs"></nav>
-  </header>
-
-  <main class="container">
-    <div id="batchBar" class="batch-bar" hidden>
-      <span id="batchInfo"></span>
-      <button class="batch-btn" id="batchBtn">換一批</button>
-    </div>
-    <div id="newsList" class="news-list">
-      <div class="status-box">正在讀取最新無廣告新聞...</div>
-    </div>
-    <div id="bottomBatchWrap" class="bottom-batch-wrap" hidden>
-      <button class="bottom-batch-btn" id="bottomBatchBtn">看夠了，換一批 →</button>
-    </div>
-    <div id="footerNote" class="footer-note" hidden></div>
-  </main>
-
-  <div class="modal-backdrop" id="readerModal" role="dialog" aria-modal="true">
-    <div class="reader-bar">
-      <button class="icon-btn" id="closeReaderBtn">← 返回列表</button>
-      <div class="actions">
-        <button class="icon-btn" id="readerFontBtn" title="切換字體大小">A</button>
-        <button class="icon-btn" id="readerThemeBtn" title="切換深淺色">🌙</button>
-      </div>
-    </div>
-    <div class="reader-scroll" id="readerScroll">
-      <article class="reader-inner" id="readerContent"></article>
-    </div>
-    <div class="reader-footer">
-      <div class="reader-footer-inner">
-        <button class="nav-btn" id="prevArticleBtn">‹ 上一則</button>
-        <span class="reader-progress" id="readerProgress"></span>
-        <button class="nav-btn nav-btn-primary" id="nextArticleBtn">下一則 ›</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="clip-backdrop" id="clipModal" role="dialog" aria-modal="true">
-    <div class="clip-dialog">
-      <div class="clip-dialog-top">
-        <h2>貼上網址無廣告閱讀</h2>
-        <button class="icon-btn" id="closeClipBtn" type="button" title="關閉">✕</button>
-      </div>
-      <p class="clip-hint">可直接貼上整段 FB 留言或新聞連結，會自動挑出網址、去除追蹤碼並存入「剪藏」。</p>
-      <textarea class="clip-textarea" id="clipInput" placeholder="在此長按選「貼上」..."></textarea>
-      <div class="clip-status" id="clipStatus" hidden></div>
-      <div class="clip-actions">
-        <button class="nav-btn" id="clearClipInputBtn" type="button">清空</button>
-        <button class="nav-btn nav-btn-primary" id="submitClipBtn" type="button">開始閱讀</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="clip-toast" id="clipToast" role="status" hidden>
-    <span id="clipToastText">正在抓取內文並去廣告...</span>
-    <button class="clip-toast-cancel" id="cancelClipToastBtn" type="button">取消</button>
-  </div>
-
-  <script>
-    const CATEGORY_ORDER = ["全部", "綜合即時", "公共深度", "財經科技", "娛樂焦點", "國際頭條", "剪藏"];
-    const FONT_SIZES = [16, 18, 21];
-    const BATCH_SIZE = 15;
-    const READ_KEY = "my_news_read_ids_v1";
-    const HIDDEN_KEY = "my_news_hidden_ids_v1";
-    const THEME_KEY = "my_news_theme_v1";
-    const FONT_KEY = "my_news_font_idx_v1";
-    const CLIP_KEY = "my_news_clips_v1";
-
-    let allArticles = [];
-    let currentCategory = "全部";
-    let currentDisplayedIds = [];
-    let readerQueue = [];
-    let readerIndex = -1;
-    let isReaderOpen = false;
-    let pushedReaderState = false;
-
-    let clippedArticles = (() => {
-      try {
-        const parsed = JSON.parse(localStorage.getItem(CLIP_KEY) || "[]");
-        return Array.isArray(parsed) ? parsed : [];
-      } catch (_) {
-        return [];
-      }
-    })();
-    let clipAbortCtrl = null;
-
-    let readIds = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
-    let hiddenIds = new Set(JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"));
-    let fontIdx = parseInt(localStorage.getItem(FONT_KEY) || "1", 10);
-    if (isNaN(fontIdx) || fontIdx < 0 || fontIdx >= FONT_SIZES.length) fontIdx = 1;
-
-    function saveHiddenIds() {
-      if (hiddenIds.size > 1200) {
-        hiddenIds = new Set(Array.from(hiddenIds).slice(-800));
-      }
-      localStorage.setItem(HIDDEN_KEY, JSON.stringify(Array.from(hiddenIds)));
-    }
-
-    function applyTheme(theme) {
-      document.documentElement.setAttribute("data-theme", theme);
-      const icon = theme === "dark" ? "☀️" : "🌙";
-      document.getElementById("themeBtn").textContent = icon;
-      document.getElementById("readerThemeBtn").textContent = icon;
-      localStorage.setItem(THEME_KEY, theme);
-    }
-
-    function applyFont() {
-      const size = FONT_SIZES[fontIdx];
-      document.documentElement.style.setProperty("--reader-size", size + "px");
-      const label = ["A-", "A", "A+"][fontIdx];
-      document.getElementById("fontBtn").textContent = label;
-      document.getElementById("readerFontBtn").textContent = label;
-      localStorage.setItem(FONT_KEY, String(fontIdx));
-    }
-
-    function initPrefs() {
-      const savedTheme = localStorage.getItem(THEME_KEY);
-      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-      applyTheme(savedTheme || (prefersDark ? "dark" : "light"));
-      applyFont();
-    }
-
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#39;");
-    }
-
-    function saveClips() {
-      if (clippedArticles.length > 50) {
-        clippedArticles = clippedArticles.slice(0, 50);
-      }
-      localStorage.setItem(CLIP_KEY, JSON.stringify(clippedArticles));
-    }
-
-    function getCategoryArticles(cat) {
-      if (cat === "剪藏") return clippedArticles;
-      return cat === "全部"
-        ? allArticles
-        : allArticles.filter(a => a.category === cat);
-    }
-
-    function isRotatable(article) {
-      return article.category !== "國際頭條";
-    }
-
-    function renderTabs() {
-      const tabsEl = document.getElementById("tabs");
-      const present = new Set(allArticles.map(a => a.category));
-      present.add("剪藏");
-      const cats = CATEGORY_ORDER.filter(c => c === "全部" || present.has(c));
-      for (const c of present) {
-        if (!cats.includes(c)) cats.push(c);
-      }
-      tabsEl.innerHTML = "";
-      cats.forEach(cat => {
-        const btn = document.createElement("button");
-        btn.className = "tab-btn" + (cat === currentCategory ? " active" : "");
-        btn.textContent = (cat === "剪藏" && clippedArticles.length)
-          ? `剪藏 (${clippedArticles.length})`
-          : cat;
-        btn.onclick = () => {
-          currentCategory = cat;
-          renderTabs();
-          renderList();
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        };
-        tabsEl.appendChild(btn);
-      });
-    }
-
-    function renderList() {
-      const listEl = document.getElementById("newsList");
-      const batchBar = document.getElementById("batchBar");
-      const batchInfo = document.getElementById("batchInfo");
-      const batchBtn = document.getElementById("batchBtn");
-      const bottomWrap = document.getElementById("bottomBatchWrap");
-      const bottomBtn = document.getElementById("bottomBatchBtn");
-
-      const catArticles = getCategoryArticles(currentCategory);
-      currentDisplayedIds = [];
-
-      if (currentCategory === "剪藏") {
-        bottomWrap.hidden = true;
-        if (!catArticles.length) {
-          batchBar.hidden = true;
-          listEl.innerHTML = '<div class="status-box">目前還沒有剪藏文章。<br>點右上角「＋」貼上 FB 留言或新聞網址，即可無廣告閱讀。</div>';
-          return;
-        }
-        batchBar.hidden = false;
-        batchInfo.textContent = `本機共剪藏 ${catArticles.length} 則`;
-        batchBtn.hidden = false;
-        batchBtn.textContent = "清空剪藏";
-        drawCards(listEl, catArticles, catArticles);
-        return;
-      }
-
-      if (!catArticles.length) {
-        batchBar.hidden = true;
-        bottomWrap.hidden = true;
-        listEl.innerHTML = '<div class="status-box">這個分類目前沒有新聞。</div>';
-        return;
-      }
-
-      if (currentCategory === "國際頭條") {
-        batchBar.hidden = false;
-        batchInfo.textContent = `國際頭條共 ${catArticles.length} 則（固定顯示各家最新 1 則）`;
-        batchBtn.hidden = true;
-        bottomWrap.hidden = true;
-        drawCards(listEl, catArticles, catArticles);
-        return;
-      }
-
-      batchBtn.hidden = false;
-      const rotatable = catArticles.filter(isRotatable);
-      const unhidden = rotatable.filter(a => !hiddenIds.has(a.id));
-
-      if (!unhidden.length) {
-        batchBar.hidden = false;
-        batchInfo.textContent = `「${currentCategory}」這 ${rotatable.length} 則都看過囉！`;
-        batchBtn.textContent = "重看本類";
-        bottomWrap.hidden = false;
-        bottomBtn.textContent = "重看本類新聞";
-        listEl.innerHTML = `<div class="status-box">「${escapeHtml(currentCategory)}」目前已全部換過一輪，點一下「重看本類」即可恢復顯示。</div>`;
-        return;
-      }
-
-      const displayBatch = unhidden.slice(0, BATCH_SIZE);
-      currentDisplayedIds = displayBatch.map(a => a.id);
-
-      const remainingAfter = unhidden.length - displayBatch.length;
-      batchBar.hidden = false;
-      batchInfo.textContent = remainingAfter > 0
-        ? `顯示 ${displayBatch.length} 則・本類還有 ${remainingAfter} 則未看`
-        : `顯示最後 ${displayBatch.length} 則（本類共 ${rotatable.length} 則）`;
-      batchBtn.textContent = remainingAfter > 0 ? "換一批" : "標記看過";
-      bottomWrap.hidden = false;
-      bottomBtn.textContent = remainingAfter > 0 ? `換下一批（還有 ${remainingAfter} 則）→` : "這一批看完了，重整本類";
-
-      drawCards(listEl, displayBatch, unhidden);
-    }
-
-    function drawCards(listEl, displayArticles, fullQueue) {
-      listEl.innerHTML = "";
-      displayArticles.forEach(article => {
-        const card = document.createElement("article");
-        card.className = "card" + (readIds.has(article.id) ? " read" : "");
-
-        const previewText = (article.summary && article.summary.length)
-          ? article.summary.join("・")
-          : (article.content || "").replace(/\n+/g, " ");
-
-        card.innerHTML = `
-          <div class="card-meta">
-            <span class="badge">${escapeHtml(article.source)}</span>
-            ${article.translated ? '<span class="badge badge-ai">AI 繁中翻譯</span>' : ""}
-            <span>${escapeHtml(article.fetched_at || "")}</span>
-            ${article.clipped ? '<button class="clip-del-btn" type="button">刪除</button>' : ""}
-          </div>
-          <h2 class="card-title">${escapeHtml(article.title)}</h2>
-          <p class="card-preview">${escapeHtml(previewText)}</p>
-        `;
-        if (article.clipped) {
-          const delBtn = card.querySelector(".clip-del-btn");
-          if (delBtn) {
-            delBtn.onclick = (e) => {
-              e.stopPropagation();
-              clippedArticles = clippedArticles.filter(item => item.id !== article.id);
-              saveClips();
-              renderTabs();
-              renderList();
-            };
-          }
-        }
-        card.onclick = () => {
-          readerQueue = fullQueue.slice();
-          const idx = readerQueue.findIndex(item => item.id === article.id);
-          openReaderAt(idx >= 0 ? idx : 0);
-        };
-        listEl.appendChild(card);
-      });
-    }
-
-    function handleBatchAction() {
-      if (currentCategory === "剪藏") {
-        if (!clippedArticles.length) return;
-        if (confirm("確定要清空所有剪藏文章嗎？")) {
-          clippedArticles = [];
-          saveClips();
-          renderTabs();
-          renderList();
-        }
-        return;
-      }
-      if (currentCategory === "國際頭條") return;
-
-      const catArticles = getCategoryArticles(currentCategory).filter(isRotatable);
-      const unhidden = catArticles.filter(a => !hiddenIds.has(a.id));
-
-      if (!unhidden.length) {
-        catArticles.forEach(a => hiddenIds.delete(a.id));
-      } else {
-        currentDisplayedIds.forEach(id => hiddenIds.add(id));
-      }
-
-      saveHiddenIds();
-      renderList();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-
-    function openReaderAt(index) {
-      if (!readerQueue.length || index < 0 || index >= readerQueue.length) return;
-      readerIndex = index;
-      const article = readerQueue[readerIndex];
-
-      readIds.add(article.id);
-      if (readIds.size > 800) {
-        readIds = new Set(Array.from(readIds).slice(-500));
-      }
-      localStorage.setItem(READ_KEY, JSON.stringify(Array.from(readIds)));
-
-      const summaryHtml = (article.summary && article.summary.length)
-        ? `<div class="summary-box">
-             <h3>重點摘要</h3>
-             <ul>${article.summary.map(s => `<li>${escapeHtml(s)}</li>`).join("")}</ul>
-           </div>`
-        : "";
-
-      const origTitleHtml = (article.translated && article.original_title)
-        ? `<div class="reader-orig-title">原文：${escapeHtml(article.original_title)}</div>`
-        : "";
-
-      const paragraphs = (article.content || "")
-        .split(/\n+/)
-        .map(p => p.trim())
-        .filter(Boolean)
-        .map(p => `<p>${escapeHtml(p)}</p>`)
-        .join("");
-
-      const hasPrev = readerIndex > 0;
-      const hasNext = readerIndex < readerQueue.length - 1;
-      const nextArticle = hasNext ? readerQueue[readerIndex + 1] : null;
-
-      const nextCardHtml = nextArticle
-        ? `<div class="next-card" id="nextArticleCard">
-             <div class="next-card-label">接著看下一則（${readerIndex + 2} / ${readerQueue.length}）→</div>
-             <div class="next-card-title">${escapeHtml(nextArticle.title)}</div>
-             <div class="next-card-source">${escapeHtml(nextArticle.source)}</div>
-           </div>`
-        : `<div class="next-card" id="finishCategoryCard">
-             <div class="next-card-label">已看完「${escapeHtml(currentCategory)}」最後一則</div>
-             <div class="next-card-title">點此返回新聞列表</div>
-           </div>`;
-
-      document.getElementById("readerContent").innerHTML = `
-        <div class="card-meta">
-          <span class="badge">${escapeHtml(article.source)}</span>
-          <span>${escapeHtml(article.category)}</span>
-          ${article.translated ? '<span class="badge badge-ai">AI 繁中翻譯</span>' : ""}
-          <span>${escapeHtml(article.fetched_at || "")}</span>
-        </div>
-        <h2 class="reader-title">${escapeHtml(article.title)}</h2>
-        ${origTitleHtml}
-        ${summaryHtml}
-        <div class="reader-body">${paragraphs || "<p>（無內文）</p>"}</div>
-        <a class="orig-link" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer">
-          前往原文網頁 ↗
-        </a>
-        ${nextCardHtml}
-        <div class="gesture-hint">小提示：向右滑返回列表・向左滑看下一則</div>
-      `;
-
-      const nextCard = document.getElementById("nextArticleCard");
-      if (nextCard) {
-        nextCard.onclick = () => openReaderAt(readerIndex + 1);
-      }
-      const finishCard = document.getElementById("finishCategoryCard");
-      if (finishCard) {
-        finishCard.onclick = requestCloseReader;
-      }
-
-      const prevBtn = document.getElementById("prevArticleBtn");
-      const nextBtn = document.getElementById("nextArticleBtn");
-      const progressEl = document.getElementById("readerProgress");
-
-      prevBtn.disabled = !hasPrev;
-      progressEl.textContent = `${readerIndex + 1} / ${readerQueue.length}`;
-      nextBtn.textContent = hasNext ? "下一則 ›" : "回列表";
-
-      if (!isReaderOpen) {
-        isReaderOpen = true;
-        document.getElementById("readerModal").classList.add("open");
-        document.body.style.overflow = "hidden";
-        // 只在初次從列表進入閱讀器時寫入一筆歷史紀錄，讓 iPhone 左邊緣右滑直接回到列表
-        try {
-          history.pushState({ myNewsReader: true }, "", "#read");
-          pushedReaderState = true;
-        } catch (_) {
-          pushedReaderState = false;
-        }
-      }
-
-      document.getElementById("readerScroll").scrollTop = 0;
-    }
-
-    function hideReaderDom() {
-      if (!isReaderOpen) return;
-      isReaderOpen = false;
-      document.getElementById("readerModal").classList.remove("open");
-      document.body.style.overflow = "";
-      renderList();
-    }
-
-    function requestCloseReader() {
-      hideReaderDom();
-      if (pushedReaderState) {
-        pushedReaderState = false;
-        history.back();
-      }
-    }
-
-    // 支援 iPhone 左邊緣滑動返回、Android 返回鍵、瀏覽器上一頁
-    window.addEventListener("popstate", () => {
-      if (isReaderOpen) {
-        pushedReaderState = false;
-        hideReaderDom();
-      }
-    });
-
-    // 閱讀器內手指左右滑動手勢（右滑＝回列表，左滑＝下一則）
-    (function setupReaderSwipe() {
-      const scrollEl = document.getElementById("readerScroll");
-      let startX = 0;
-      let startY = 0;
-      let startTime = 0;
-      let tracking = false;
-
-      scrollEl.addEventListener("touchstart", (e) => {
-        if (!isReaderOpen || e.touches.length !== 1) return;
-        const t = e.touches[0];
-        // 最左側 24px 保留給 iOS 原生邊緣返回（會觸發 popstate），避免衝突
-        if (t.clientX < 24) {
-          tracking = false;
-          return;
-        }
-        startX = t.clientX;
-        startY = t.clientY;
-        startTime = Date.now();
-        tracking = true;
-      }, { passive: true });
-
-      scrollEl.addEventListener("touchend", (e) => {
-        if (!tracking || !isReaderOpen || e.changedTouches.length !== 1) return;
-        tracking = false;
-
-        const sel = window.getSelection && window.getSelection().toString();
-        if (sel && sel.length > 0) return;
-
-        const t = e.changedTouches[0];
-        const dx = t.clientX - startX;
-        const dy = t.clientY - startY;
-        const dt = Date.now() - startTime;
-
-        // 嚴格判斷為水平快速滑動，避免垂直滑動閱讀時誤觸
-        if (dt > 600 || Math.abs(dy) > 65) return;
-        if (Math.abs(dx) < 85 || Math.abs(dx) < Math.abs(dy) * 2.2) return;
-
-        if (dx > 0) {
-          // 向右滑：返回列表
-          requestCloseReader();
-        } else if (readerIndex < readerQueue.length - 1) {
-          // 向左滑：直接看下一則
-          openReaderAt(readerIndex + 1);
-        }
-      }, { passive: true });
-    })();
-
-    // 電腦版鍵盤快捷鍵（Esc 返回、左右鍵切換上下則）
-    window.addEventListener("keydown", (e) => {
-      if (document.getElementById("clipModal").classList.contains("open")) {
-        if (e.key === "Escape") closeClipModal();
-        return;
-      }
-      if (!isReaderOpen) return;
-      if (e.key === "Escape") {
-        requestCloseReader();
-      } else if (e.key === "ArrowRight" && readerIndex < readerQueue.length - 1) {
-        openReaderAt(readerIndex + 1);
-      } else if (e.key === "ArrowLeft" && readerIndex > 0) {
-        openReaderAt(readerIndex - 1);
-      }
-    });
-
-    async function loadNews() {
-      const updatedEl = document.getElementById("updatedAt");
-      const listEl = document.getElementById("newsList");
-      const footerEl = document.getElementById("footerNote");
-      updatedEl.textContent = "更新中...";
-
-      try {
-        const res = await fetch("./news.json?t=" + Date.now(), { cache: "no-store" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const data = await res.json();
-        allArticles = data.articles || [];
-        updatedEl.textContent = `共 ${allArticles.length} 則・${data.updated_at || ""}`;
-        renderTabs();
-        renderList();
-
-        const notes = [];
-        if (data.models_used && data.models_used.length) {
-          notes.push("翻譯模型：" + data.models_used.join(", "));
-        }
-        if (data.failed_sources && data.failed_sources.length) {
-          notes.push("本次暫時連線異常（已保留舊快取）：" + data.failed_sources.join("、"));
-        }
-        if (notes.length) {
-          footerEl.textContent = notes.join(" ｜ ");
-          footerEl.hidden = false;
-        } else {
-          footerEl.hidden = true;
-        }
-      } catch (err) {
-        updatedEl.textContent = "載入失敗";
-        renderTabs();
-        listEl.innerHTML = `<div class="status-box">暫時讀不到新聞資料（${escapeHtml(err.message)}），請稍後再按右上角 ↻ 重試。</div>`;
-      }
-    }
-
-
-    const TRACKING_PARAMS = new Set([
-      "fbclid", "gclid", "dclid", "msclkid", "twclid", "igshid", "yclid",
-      "_ga", "_gl", "mc_cid", "mc_eid", "from",
-      "fb_action_ids", "fb_action_types", "fb_source", "fb_ref",
-      "chdtv", "spm"
-    ]);
-
-    const DOMAIN_NAMES = [
-      ["star.ettoday.net", "ETtoday 星光雲"],
-      ["ettoday.net", "ETtoday 新聞雲"],
-      ["money.udn.com", "經濟日報"],
-      ["stars.udn.com", "噓！星聞"],
-      ["udn.com", "聯合新聞網"],
-      ["ltn.com.tw", "自由時報"],
-      ["cna.com.tw", "中央社"],
-      ["tvbs.com.tw", "TVBS 新聞網"],
-      ["star.setn.com", "三立娛樂星聞"],
-      ["setn.com", "三立新聞網"],
-      ["mirrormedia.mg", "鏡週刊"],
-      ["ftvnews.com.tw", "民視新聞"],
-      ["cts.com.tw", "華視新聞"],
-      ["ttv.com.tw", "台視新聞"],
-      ["ebc.net.tw", "東森新聞"],
-      ["pts.org.tw", "公視新聞網"],
-      ["rti.org.tw", "中央廣播電臺"],
-      ["chinatimes.com", "中時新聞網"],
-      ["storm.mg", "風傳媒"],
-      ["twreporter.org", "報導者"],
-      ["cnyes.com", "鉅亨網"],
-      ["bnext.com.tw", "數位時代"],
-      ["technews.tw", "科技新報"],
-      ["ithome.com.tw", "iThome"],
-      ["inside.com.tw", "INSIDE"],
-      ["nownews.com", "NOWnews"],
-      ["newtalk.tw", "Newtalk 新頭殼"],
-      ["yahoo.com", "Yahoo 新聞"],
-      ["bbc.com", "BBC News"],
-      ["bbc.co.uk", "BBC News"],
-      ["theguardian.com", "The Guardian"],
-      ["cnn.com", "CNN"],
-      ["apnews.com", "AP News"]
-    ];
-
-    function getSourceLabel(urlStr) {
-      try {
-        const host = new URL(urlStr).hostname.toLowerCase();
-        for (const [domain, label] of DOMAIN_NAMES) {
-          if (host === domain || host.endsWith("." + domain)) return label;
-        }
-        return host.replace(/^www\./, "");
-      } catch (_) {
-        return "外部剪藏";
-      }
-    }
-
-    function formatNowTw() {
-      const d = new Date();
-      const pad = n => String(n).padStart(2, "0");
-      return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
-    }
-
-    function purifyUrlObject(u) {
-      const keys = Array.from(u.searchParams.keys());
-      for (const k of keys) {
-        const kl = k.toLowerCase();
-        if (TRACKING_PARAMS.has(kl) || kl.startsWith("utm_")) {
-          u.searchParams.delete(k);
-        }
-      }
-      u.hash = "";
-      return u.toString();
-    }
-
-    function extractAndCleanUrl(rawText) {
-      const text = String(rawText || "").trim();
-      if (!text) {
-        return { error: "請先貼上新聞網址或 FB 留言內容。" };
-      }
-
-      let match = text.match(/https?:\/\/[^\s<>"'\u3000-\u303F\uFF00-\uFFEF\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]+/u);
-      let candidate = match ? match[0] : "";
-
-      if (!candidate) {
-        const bare = text.match(/(?:www\.|[a-z0-9-]+\.(?:com|net|org|tw|mg|io|cc|is|co))(?:\/[^\s<>"'\u3000-\u303F\uFF00-\uFFEF]*)?/i);
-        if (bare) candidate = "https://" + bare[0];
-      }
-
-      if (!candidate) {
-        return { error: "在貼上的內容裡找不到網址（需包含 http:// 或 https://）。" };
-      }
-
-      candidate = candidate.replace(/[.,;:!?)\]\'>]+$/, "");
-
-      let u;
-      try {
-        u = new URL(candidate);
-      } catch (_) {
-        return { error: "網址格式無法辨識，請確認貼上的連結是否完整。" };
-      }
-
-      let host = u.hostname.toLowerCase();
-
-      // 解開 Facebook 轉址 l.facebook.com/l.php?u=...
-      if ((host === "facebook.com" || host.endsWith(".facebook.com")) && u.searchParams.get("u")) {
-        try {
-          u = new URL(u.searchParams.get("u"));
-          host = u.hostname.toLowerCase();
-        } catch (_) {}
-      }
-
-      // 解開 Google 轉址
-      if ((host === "google.com" || host.endsWith(".google.com")) && u.pathname === "/url") {
-        const target = u.searchParams.get("q") || u.searchParams.get("url");
-        if (target) {
-          try {
-            u = new URL(target);
-            host = u.hostname.toLowerCase();
-          } catch (_) {}
-        }
-      }
-
-      const blocked = ["facebook.com", "fb.com", "fb.watch", "instagram.com", "threads.net", "threads.com"];
-      if (blocked.some(b => host === b || host.endsWith("." + b))) {
-        return {
-          error: "這是社群貼文本身的網址（平台會阻擋外部讀取）。請長按貼文底下含有新聞網站連結的留言選「複製」再貼上喔！"
-        };
-      }
-
-      return { url: purifyUrlObject(u) };
-    }
-
-    function cleanTitleText(rawTitle) {
-      const t = String(rawTitle || "").replace(/\s+/g, " ").trim();
-      if (!t) return "";
-      const parts = t.split(/\s+[|｜]\s+/);
-      if (parts.length > 1 && parts[0].trim().length >= 8) {
-        return parts[0].trim();
-      }
-      return t;
-    }
-
-    const STOP_SECTION_EXACT_RE = /^(延伸閱讀|相關新聞|相關報導|推薦閱讀|更多新聞|熱門新聞|猜你喜歡|你可能也想看|你可能會喜歡|你可能有興趣|關鍵字|標籤|留言區?|網友回應|PrevNext|ET快訊|分享給朋友|Copyright|版權所有)[:：]?$/i;
-    const STOP_SECTION_PARTIAL_RE = /(每日新聞精選|免費訂閱.*電子報|ETtoday電子報|^_?ET快訊_?$|^PrevNext$|^分享給朋友[:：]?$|本文版權所有|非經授權[，,]?不得轉載|著作權聲明|你可能會喜歡|你可能也想看|你可能有興趣|更多精彩報導|點我下載.*APP|加入.*官方\s*LINE)/i;
+    const STOP_SECTION_EXACT_RE = /^(延伸閱讀|相關新聞|相關報導|相關文章|推薦閱讀|推薦文章|更多新聞|更多文章|熱門新聞|熱門文章|最新新聞|最新文章|精選文章|大家都在看|猜你喜歡|你可能也想看|你可能會喜歡|你可能有興趣|其他人也在看|熱門話題|關鍵字|標籤|Tags?|留言區?|網友回應|PrevNext|ET快訊|分享給朋友|關於我們|聯絡我們|Copyright|版權所有)[:：]?$/i;
+    const STOP_SECTION_PARTIAL_RE = /(每日新聞精選|免費訂閱.*電子報|ETtoday電子報|^_?ET快訊_?$|^PrevNext$|^分享給朋友[:：]?$|來觀賞.{0,15}Short|觀賞.{0,15}Short\s*吧|您已閒置\s*\d+\s*分鐘|請點擊關閉按鈕或空白處|本文版權所有|非經授權[，,、\s]*不得轉載|未經授權[，,、\s]*不得轉載|著作權聲明|更多精彩(?:報導|內容|文章)|點我下載.*APP|加入.*官方\s*LINE)/i;
     const AD_URL_RE = /rapidsearches|taboola|outbrain|popin|dable|avivid|doubleclick|googlesyndication|googleadservices|innity|bridgewell|criteo|mgid|adnxs|onead|tenmax|appier|ad\.ettoday|ad\.udn|ad\.ltn|\/adclick|\/ads\//i;
     const AD_LINE_RE = /(\[廣告\]|請繼續往下閱讀|繼續閱讀|AdAd|RapidSearches|Sponsored|贊助商|贊助內容|點我加好友|加入官方\s*LINE|下載\s*APP|免費下載|立即下載|▲點圖可放大|點我領取|立即看更多)/i;
     const PROMO_LINE_RE = /(最高\d+折|免費加送|限時優惠|立即搶購|免費領取|馬上預約|立即預約|優惠碼|獨家優惠)/;
+    const ICON_TOKEN_RE = /^(?:[a-z]+(?:_[a-z0-9]+)+|close|menu|search|share|person|favorite|bookmark|fullscreen|pause|replay|refresh|settings|visibility|schedule)$/i;
+    const ENG_DATE_LINE_RE = /^(?:\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*[\s,]+\d{2,4}|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\s+\d{1,2}[\s,]+\d{2,4})$/i;
 
     function filterArticleLines(entries, title) {
       const normTitle = String(title || "").toLowerCase().replace(/[\s\p{P}\p{S}_]+/gu, "");
@@ -3091,19 +1386,27 @@ Confirming GitHub commit dialog readiness
 
       for (let i = startIdx; i < entries.length; i++) {
         const { text: line, isBullet } = entries[i];
-        const isStop = STOP_SECTION_EXACT_RE.test(line) || STOP_SECTION_PARTIAL_RE.test(line);
+        const checkLine = line
+          .replace(/^[*•►▸●◆■\-]+\s*/, "")
+          .replace(/^[【《〔\[](.+)[】》〕\]]$/, "$1")
+          .trim();
+
+        const isStop = STOP_SECTION_EXACT_RE.test(checkLine) || STOP_SECTION_PARTIAL_RE.test(checkLine);
         if (bodyChars >= 40 && isStop) break;
         if (isStop) continue;
+
+        if (ICON_TOKEN_RE.test(checkLine)) continue;
+        if (ENG_DATE_LINE_RE.test(checkLine)) continue;
         if (AD_LINE_RE.test(line) || AD_URL_RE.test(line)) continue;
         if (PROMO_LINE_RE.test(line) && !line.includes("。") && line.length < 55) continue;
-        if (isBullet && line.length <= 24 && !line.includes("。")) continue;
+        if (isBullet && checkLine.length <= 24 && !checkLine.includes("。")) continue;
         if (/^[>›»\/|｜\-*=_•►▸\s]+$/.test(line)) continue;
         if (/^https?:\/\/\S+$/i.test(line)) continue;
-        if (/^\d{4}[-/年]\d{1,2}[-/月]\d{1,2}/.test(line) && line.length <= 28) continue;
-        if (/^(分享|分享至|複製連結|字級設定|列印|回首頁|追蹤我們|訂閱)[:：]?$/.test(line)) continue;
-        if (bodyChars === 0 && line.length <= 14 && !/[。！？：，]/.test(line)) continue;
+        if (/^\d{4}[-/年]\d{1,2}[-/月]\d{1,2}/.test(checkLine) && checkLine.length <= 28) continue;
+        if (/^(分享|分享至|複製連結|字級設定|列印|回首頁|追蹤我們|訂閱)[:：]?$/.test(checkLine)) continue;
+        if (bodyChars === 0 && checkLine.length <= 14 && !/[。！？：，]/.test(checkLine)) continue;
 
-        out.push(line);
+        out.push(isBullet ? checkLine : line);
         bodyChars += line.length;
       }
 
@@ -3117,27 +1420,29 @@ Confirming GitHub commit dialog readiness
       s = s.replace(/\[!\[[\s\S]*?\]\([^)\n]+\)\]\([^)\n]+\)/g, "");
       s = s.replace(/!\[[^\]]*\]\([^)\n]+\)/g, "");
 
-      // 2. 移除廣告與贊助 Markdown 連結（含跨行與雙層中括號），一般內文連結保留文字
+      // 2. 移除 javascript: 互動按鈕連結（如 [Zzzzz](javascript:Authors('Zzzzz'))）
+      s = s.replace(/\[([^\[\]]*)\]\(\s*javascript:(?:[^()\n]|\([^()\n]*\))*\)/gi, "");
+
+      // 3. 移除廣告與版權聲明連結（含雙層中括號與括號網址），一般內文連結保留文字
       const adTextRe = /AdAd|\|\s*Ad\b|\[廣告\]|請繼續往下閱讀|Sponsored|贊助內容|廣編特輯|RapidSearches|著作權聲明/i;
-      s = s.replace(/\[\[([^\[\]]+)\]\]\([^)]+\)/g, (_, linkText) => (adTextRe.test(linkText) ? "" : linkText));
-      s = s.replace(/\[([^\[\]]+)\]\(((?:https?:\/\/|\/|#)[^\s)]+(?:\s+"[^"]*")?)\)/g, (_, linkText, linkUrl) => {
+      s = s.replace(/\[+\s*([^\[\]]+?)\s*\]+\(((?:[^()\s\n]|\([^()\s\n]*\))+)(?:\s+"[^"]*")?\)/g, (_, linkText, linkUrl) => {
         if (AD_URL_RE.test(linkUrl) || adTextRe.test(linkText)) return "";
         return linkText;
       });
       s = s.replace(/\[\s*\]\([^)]*\)/g, "");
 
-      // 3. 移除殘餘 HTML 標籤
+      // 4. 移除殘餘 HTML 標籤
       s = s.replace(/<br\s*\/?>/gi, "\n");
       s = s.replace(/<[^>]+>/g, "");
 
-      // 4. 逐行整理並標記選單項目
+      // 5. 逐行整理並標記選單項目
       const rawLines = [];
       for (const raw of s.split("\n")) {
-        let line = raw.trim();
+        const line = raw.trim();
         if (!line) continue;
         if (/^[-*_=\s]{3,}$/.test(line)) continue;
         const isBullet = /^[*•►▸\-]\s+/.test(line);
-        let cleaned = line
+        const cleaned = line
           .replace(/^#{1,6}\s+/, "")
           .replace(/^>\s*/, "")
           .replace(/\*\*([^*]+)\*\*/g, "$1")
@@ -3156,133 +1461,204 @@ Confirming GitHub commit dialog readiness
       return /Just a moment\.\.\.|Enable JavaScript and cookies to continue|cf-challenge|Verify you are human|Access Denied|Attention Required! \| Cloudflare/i.test(sample);
     }
 
+    function preCleanDom(doc) {
+      doc.querySelectorAll(
+        "script, style, noscript, iframe, svg, canvas, button, form, input, select, nav, footer, aside, dialog, " +
+        ".material-icons, .material-icons-outlined, .material-icons-round, .material-icons-sharp, .material-icons-two-tone, " +
+        "[class*='material-symbols'], a[href^='javascript:']"
+      ).forEach(el => el.remove());
+
+      const totalLen = ((doc.body && doc.body.textContent) || "").length || 1;
+      const protectedTags = new Set(["HTML", "BODY", "MAIN", "ARTICLE"]);
+      doc.querySelectorAll(
+        ".ad, .ads, .advertisement, .ad_readmore, .ad_txt, .ad-box, [id*='google_ads'], " +
+        ".related, .related-news, .recommend, .ext-read, .more-news, .article-tags, .tag-list, " +
+        ".share, .social, .copyright, .newsletter, .subscribe, .part_list_1, .part_pictxt_1, " +
+        ".menu_bread_crumb, .et-news-list, .et_news_list, [class*='recommend'], [class*='related']"
+      ).forEach(el => {
+        if (protectedTags.has(el.tagName)) return;
+        const len = (el.textContent || "").length;
+        if (len < totalLen * 0.6) el.remove();
+      });
+    }
+
+    function extractTextBlocksFromElement(rootEl) {
+      const SEP = "\u2029";
+      const clone = rootEl.cloneNode(true);
+      clone.querySelectorAll("br").forEach(br => br.replaceWith(SEP));
+      clone.querySelectorAll("p, h1, h2, h3, h4, h5, h6, li, blockquote, pre, tr, div, section, article").forEach(el => {
+        el.prepend(SEP);
+        el.append(SEP);
+      });
+      const entries = [];
+      for (const chunk of (clone.textContent || "").split(SEP)) {
+        const t = chunk.replace(/\s+/g, " ").trim();
+        if (t.length >= 2) {
+          entries.push({ text: t, isBullet: false });
+        }
+      }
+      return entries;
+    }
+
     function extractArticleFromHtml(html, targetUrl) {
       if (!html || html.length < 400 || isChallengeOrBlocked(html)) {
         throw new Error("網站阻擋外部擷取");
       }
 
       const doc = new DOMParser().parseFromString(html, "text/html");
-      doc.querySelectorAll(
-        "script, style, noscript, iframe, nav, header, footer, aside, form, svg, button, " +
-        ".ad, .ads, .advertisement, .ad_readmore, .ad_txt, .ad-box, [id*='google_ads'], " +
-        ".related, .related-news, .recommend, .ext-read, .more-news, .article-tags, .tag-list, " +
-        ".share, .social, .copyright, .newsletter, .subscribe, .part_list_1, .part_pictxt_1, " +
-        ".menu_bread_crumb, .et-news-list, .et_news_list, .boxTitle.boxText .appE1121"
-      ).forEach(el => el.remove());
-
       const ogTitle = doc.querySelector('meta[property="og:title"]');
       const h1 = doc.querySelector("h1");
       const rawTitle = (ogTitle && ogTitle.getAttribute("content")) || (h1 && h1.textContent) || doc.title || "";
-      const title = cleanTitleText(rawTitle);
+      let title = cleanTitleText(rawTitle);
 
-      // 優先鎖定台灣常見媒體的正文容器，避開側欄與頁尾雜訊
-      const selectors = [
-        ".story[itemprop='articleBody']",
-        "div.story",
-        "section.article-content__editor",
-        "#story_body_content",
-        "div.text[itemprop='articleBody']",
-        "div.whitecon div.text",
-        "div.paragraph",
-        "#news_detail_div",
-        "#Content1",
-        ".article-body",
-        "#CMS_wrapper",
-        ".post-article",
-        ".caas-body",
-        "[itemprop='articleBody']",
-        "article",
-        "main"
-      ];
+      preCleanDom(doc);
 
-      let container = null;
-      for (const sel of selectors) {
-        const el = doc.querySelector(sel);
-        if (el && (el.textContent || "").trim().length >= 120) {
-          container = el;
-          break;
-        }
+      let entries = [];
+
+      // 優先使用 Firefox Reader View 同款 Mozilla Readability 演算法精準鎖定正文
+      if (typeof window.Readability === "function") {
+        try {
+          const parsed = new window.Readability(doc.cloneNode(true), { charThreshold: 80 }).parse();
+          if (parsed && parsed.content) {
+            if (!title && parsed.title) title = cleanTitleText(parsed.title);
+            const contentDoc = new DOMParser().parseFromString(parsed.content, "text/html");
+            entries = extractTextBlocksFromElement(contentDoc.body);
+          }
+        } catch (_) {}
       }
-      if (!container) container = doc.body;
 
-      const entries = [];
-      const pNodes = container.querySelectorAll("p");
-      let pTotal = 0;
-      pNodes.forEach(p => {
-        const txt = (p.textContent || "").replace(/\s+/g, " ").trim();
-        if (txt.length >= 2) {
-          entries.push({ text: txt, isBullet: false });
-          pTotal += txt.length;
-        }
-      });
-
-      // 部分媒體（如 TVBS）正文用 <br> 分段而非 <p>
-      if (pTotal < 120) {
-        entries.length = 0;
-        const clone = container.cloneNode(true);
-        clone.querySelectorAll("br").forEach(br => br.replaceWith("\n"));
-        const rawText = (clone.textContent || "").replace(/\r\n/g, "\n");
-        for (const line of rawText.split("\n")) {
-          const t = line.replace(/\s+/g, " ").trim();
-          if (t.length >= 2) entries.push({ text: t, isBullet: false });
+      // 若 Readability 未命中，退回台灣媒體專用正文容器（不含 main / body 避免整頁誤抓）
+      if (!entries.length) {
+        const selectors = [
+          ".story[itemprop='articleBody']",
+          "div.story",
+          "section.article-content__editor",
+          "#story_body_content",
+          "div.text[itemprop='articleBody']",
+          "div.whitecon div.text",
+          "div.paragraph",
+          "#news_detail_div",
+          "#Content1",
+          ".article-body",
+          "#CMS_wrapper",
+          ".post-article",
+          ".caas-body",
+          "[itemprop='articleBody']",
+          "article"
+        ];
+        for (const sel of selectors) {
+          const el = doc.querySelector(sel);
+          if (el && (el.textContent || "").trim().length >= 100) {
+            entries = extractTextBlocksFromElement(el);
+            break;
+          }
         }
       }
 
       const content = filterArticleLines(entries, title);
-      if (!content || content.length < 60) {
+      if (!content || content.length < 50) {
         throw new Error("未能解析出正文段落");
       }
 
       return { title: title || getSourceLabel(targetUrl) + " 新聞", content, url: targetUrl };
     }
 
-    async function fetchViaHtmlFast(targetUrl, signal) {
-      const proxies = [
-        async (s) => {
-          const res = await fetch("https://api.allorigins.win/raw?url=" + encodeURIComponent(targetUrl), { signal: s });
-          if (!res.ok) throw new Error("HTTP " + res.status);
-          return await res.text();
-        },
-        async (s) => {
-          const res = await fetch("https://corsproxy.io/?url=" + encodeURIComponent(targetUrl), { signal: s });
-          if (!res.ok) throw new Error("HTTP " + res.status);
-          return await res.text();
-        }
-      ];
+    function parseJinaTextPayload(txt, targetUrl) {
+      const tMatch = txt.match(/^Title:\s*(.+)$/m);
+      const uMatch = txt.match(/^URL Source:\s*(https?:\/\/\S+)$/m);
+      const rawTitle = tMatch ? tMatch[1].trim() : "";
+      let finalUrl = targetUrl;
+      if (uMatch) {
+        try { finalUrl = purifyUrlObject(new URL(uMatch[1].trim())); } catch (_) {}
+      }
+      const markerIdx = txt.indexOf("Markdown Content:");
+      const rawMd = markerIdx >= 0 ? txt.slice(markerIdx + "Markdown Content:".length).trim() : txt;
+      const title = cleanTitleText(rawTitle);
+      const content = cleanMarkdownToParagraphs(rawMd, title);
+      if (!content || content.length < 40 || isChallengeOrBlocked(content)) {
+        throw new Error("未能取得有效正文");
+      }
+      return { title: title || getSourceLabel(finalUrl) + " 新聞", content, url: finalUrl };
+    }
 
-      const raceCtrl = new AbortController();
-      const onParentAbort = () => raceCtrl.abort();
+    async function fetchViaJinaDirectHtml(targetUrl, signal) {
+      if (!jinaCustomHeadersOk) throw new Error("跳過自訂標頭");
+
+      const endpoint = "https://r.jina.ai/" + targetUrl;
+      const stepCtrl = new AbortController();
+      let timedOut = false;
+      const onParentAbort = () => stepCtrl.abort();
+
       if (signal) {
         if (signal.aborted) throw new DOMException("Aborted", "AbortError");
         signal.addEventListener("abort", onParentAbort, { once: true });
       }
-      const fastTimer = setTimeout(() => raceCtrl.abort(), 7000);
+      const timer = setTimeout(() => {
+        timedOut = true;
+        stepCtrl.abort();
+      }, 4500);
 
       try {
-        const tasks = proxies.map(fn =>
-          fn(raceCtrl.signal).then(html => extractArticleFromHtml(html, targetUrl))
-        );
-        const result = await Promise.any(tasks);
-        clearTimeout(fastTimer);
-        raceCtrl.abort(); // 取消較慢的另一條請求
-        return result;
+        let res;
+        try {
+          res = await fetch(endpoint, {
+            headers: {
+              "X-Engine": "direct",
+              "X-Respond-With": "html"
+            },
+            signal: stepCtrl.signal
+          });
+        } catch (err) {
+          if (!timedOut && !(signal && signal.aborted)) {
+            jinaCustomHeadersOk = false;
+          }
+          throw err;
+        }
+
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const txt = await res.text();
+
+        if (/^\s*Title:\s+/m.test(txt) && txt.includes("Markdown Content:")) {
+          return parseJinaTextPayload(txt, targetUrl);
+        }
+        return extractArticleFromHtml(txt, targetUrl);
       } finally {
-        clearTimeout(fastTimer);
+        clearTimeout(timer);
         if (signal) signal.removeEventListener("abort", onParentAbort);
       }
     }
 
     async function fetchViaJina(targetUrl, signal) {
       const endpoint = "https://r.jina.ai/" + targetUrl;
-      let res;
-      try {
-        res = await fetch(endpoint, {
-          headers: { "Accept": "application/json" },
-          signal
-        });
-      } catch (e) {
-        if (signal && signal.aborted) throw e;
-        res = await fetch(endpoint, { signal });
+      let res = null;
+
+      if (jinaCustomHeadersOk) {
+        try {
+          res = await fetch(endpoint, {
+            headers: {
+              "Accept": "application/json",
+              "X-Respond-With": "content",
+              "X-Retain-Images": "none",
+              "X-Remove-Selector": "nav, header, footer, aside, dialog, .material-icons, [class*='material-symbols'], a[href^='javascript:']"
+            },
+            signal
+          });
+        } catch (e) {
+          if (signal && signal.aborted) throw e;
+          jinaCustomHeadersOk = false;
+        }
+      }
+
+      if (!res) {
+        try {
+          res = await fetch(endpoint, {
+            headers: { "Accept": "application/json" },
+            signal
+          });
+        } catch (e) {
+          if (signal && signal.aborted) throw e;
+          res = await fetch(endpoint, { signal });
+        }
       }
 
       if (!res.ok) {
@@ -3290,38 +1666,25 @@ Confirming GitHub commit dialog readiness
       }
 
       const ctype = (res.headers.get("content-type") || "").toLowerCase();
-      let rawTitle = "";
-      let rawMd = "";
-      let finalUrl = targetUrl;
-
       if (ctype.includes("application/json")) {
         const json = await res.json();
         const d = json && json.data ? json.data : json;
-        rawTitle = (d && d.title) || "";
-        rawMd = (d && d.content) || "";
+        const rawTitle = (d && d.title) || "";
+        const rawMd = (d && d.content) || "";
+        let finalUrl = targetUrl;
         if (d && d.url && /^https?:\/\//i.test(d.url)) {
           try { finalUrl = purifyUrlObject(new URL(d.url)); } catch (_) {}
         }
-      } else {
-        const txt = await res.text();
-        const tMatch = txt.match(/^Title:\s*(.+)$/m);
-        const uMatch = txt.match(/^URL Source:\s*(https?:\/\/\S+)$/m);
-        if (tMatch) rawTitle = tMatch[1].trim();
-        if (uMatch) {
-          try { finalUrl = purifyUrlObject(new URL(uMatch[1].trim())); } catch (_) {}
+        const title = cleanTitleText(rawTitle);
+        const content = cleanMarkdownToParagraphs(rawMd, title);
+        if (!content || content.length < 40 || isChallengeOrBlocked(content)) {
+          throw new Error("未能取得有效正文");
         }
-        const markerIdx = txt.indexOf("Markdown Content:");
-        rawMd = markerIdx >= 0 ? txt.slice(markerIdx + "Markdown Content:".length).trim() : txt;
+        return { title: title || getSourceLabel(finalUrl) + " 新聞", content, url: finalUrl };
       }
 
-      const title = cleanTitleText(rawTitle);
-      const content = cleanMarkdownToParagraphs(rawMd, title);
-
-      if (!content || content.length < 40 || isChallengeOrBlocked(content)) {
-        throw new Error("未能取得有效正文");
-      }
-
-      return { title: title || getSourceLabel(finalUrl) + " 新聞", content, url: finalUrl };
+      const txt = await res.text();
+      return parseJinaTextPayload(txt, targetUrl);
     }
 
     function setClipStatus(msg, isError, fallbackUrl) {
@@ -3352,10 +1715,20 @@ Confirming GitHub commit dialog readiness
       toast.hidden = false;
     }
 
+    function setAddBtnsLoading(isLoading) {
+      ["addClipBtn", "readerAddClipBtn"].forEach(id => {
+        const btn = document.getElementById(id);
+        if (!btn) return;
+        btn.disabled = isLoading;
+        btn.textContent = isLoading ? "…" : "＋";
+      });
+    }
+
     function openClipModal(initialStatus, isError) {
+      const input = document.getElementById("clipInput");
+      if (!initialStatus) input.value = "";
       setClipStatus(initialStatus || "", !!isError);
       document.getElementById("clipModal").classList.add("open");
-      const input = document.getElementById("clipInput");
       setTimeout(() => input.focus(), 60);
     }
 
@@ -3365,29 +1738,25 @@ Confirming GitHub commit dialog readiness
         clipAbortCtrl = null;
       }
       showClipToast("");
-      const addBtn = document.getElementById("addClipBtn");
-      addBtn.disabled = false;
-      addBtn.textContent = "＋";
+      setAddBtnsLoading(false);
       document.getElementById("submitClipBtn").disabled = false;
       document.getElementById("submitClipBtn").textContent = "開始閱讀";
       document.getElementById("clipModal").classList.remove("open");
     }
 
     async function fetchAndOpenClipUrl(targetUrl, fromModal) {
-      const addBtn = document.getElementById("addClipBtn");
       const submitBtn = document.getElementById("submitClipBtn");
       const inputEl = document.getElementById("clipInput");
 
       if (clipAbortCtrl) clipAbortCtrl.abort();
       clipAbortCtrl = new AbortController();
 
-      addBtn.disabled = true;
-      addBtn.textContent = "…";
+      setAddBtnsLoading(true);
       submitBtn.disabled = true;
       submitBtn.textContent = "擷取中...";
 
       if (fromModal) {
-        setClipStatus("正在抓取內文並去除廣告（約 2～5 秒）...", false);
+        setClipStatus("正在抓取內文並去除廣告...", false);
       } else {
         showClipToast("正在抓取內文並去廣告...");
       }
@@ -3396,7 +1765,7 @@ Confirming GitHub commit dialog readiness
       const currentCtrl = clipAbortCtrl;
       const timer = setTimeout(() => {
         if (clipAbortCtrl === currentCtrl) currentCtrl.abort();
-      }, 18000);
+      }, 16000);
 
       currentCtrl.signal.addEventListener("abort", () => {
         if (currentCtrl._manualCancel) userCancelled = true;
@@ -3405,7 +1774,7 @@ Confirming GitHub commit dialog readiness
       try {
         let extracted;
         try {
-          extracted = await fetchViaHtmlFast(targetUrl, currentCtrl.signal);
+          extracted = await fetchViaJinaDirectHtml(targetUrl, currentCtrl.signal);
         } catch (firstErr) {
           if (currentCtrl.signal.aborted) throw firstErr;
           extracted = await fetchViaJina(targetUrl, currentCtrl.signal);
@@ -3454,8 +1823,7 @@ Confirming GitHub commit dialog readiness
         setClipStatus(msg, true, targetUrl);
       } finally {
         if (clipAbortCtrl === currentCtrl) clipAbortCtrl = null;
-        addBtn.disabled = false;
-        addBtn.textContent = "＋";
+        setAddBtnsLoading(false);
         submitBtn.disabled = false;
         submitBtn.textContent = "開始閱讀";
       }
@@ -3473,6 +1841,7 @@ Confirming GitHub commit dialog readiness
             return;
           }
           if (clipText && clipText.trim()) {
+            document.getElementById("clipInput").value = clipText;
             openClipModal(parsed.error, true);
             return;
           }
@@ -3494,6 +1863,7 @@ Confirming GitHub commit dialog readiness
     }
 
     document.getElementById("addClipBtn").onclick = handleQuickClipClick;
+    document.getElementById("readerAddClipBtn").onclick = handleQuickClipClick;
     document.getElementById("closeClipBtn").onclick = closeClipModal;
     document.getElementById("cancelClipToastBtn").onclick = () => {
       if (clipAbortCtrl) {
