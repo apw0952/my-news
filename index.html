@@ -625,6 +625,41 @@
       justify-content: flex-end;
       gap: 8px;
     }
+
+    /* 一鍵剪藏進度條 */
+    .clip-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      z-index: 70;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: calc(100vw - 32px);
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--text);
+      color: var(--surface);
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .clip-toast[hidden] {
+      display: none;
+    }
+
+    .clip-toast-cancel {
+      border: none;
+      background: rgba(255, 255, 255, 0.2);
+      color: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
@@ -694,6 +729,11 @@
     </div>
   </div>
 
+  <div class="clip-toast" id="clipToast" role="status" hidden>
+    <span id="clipToastText">正在抓取內文並去廣告...</span>
+    <button class="clip-toast-cancel" id="cancelClipToastBtn" type="button">取消</button>
+  </div>
+
   <script>
     const CATEGORY_ORDER = ["全部", "綜合即時", "公共深度", "財經科技", "娛樂焦點", "國際頭條", "剪藏"];
     const FONT_SIZES = [16, 18, 21];
@@ -734,13 +774,6 @@
       localStorage.setItem(HIDDEN_KEY, JSON.stringify(Array.from(hiddenIds)));
     }
 
-    function saveClips() {
-      if (clippedArticles.length > 50) {
-        clippedArticles = clippedArticles.slice(0, 50);
-      }
-      localStorage.setItem(CLIP_KEY, JSON.stringify(clippedArticles));
-    }
-
     function applyTheme(theme) {
       document.documentElement.setAttribute("data-theme", theme);
       const icon = theme === "dark" ? "☀️" : "🌙";
@@ -772,6 +805,13 @@
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
+    }
+
+    function saveClips() {
+      if (clippedArticles.length > 50) {
+        clippedArticles = clippedArticles.slice(0, 50);
+      }
+      localStorage.setItem(CLIP_KEY, JSON.stringify(clippedArticles));
     }
 
     function getCategoryArticles(cat) {
@@ -1167,6 +1207,7 @@
       }
     }
 
+
     const TRACKING_PARAMS = new Set([
       "fbclid", "gclid", "dclid", "msclkid", "twclid", "igshid", "yclid",
       "_ga", "_gl", "mc_cid", "mc_eid", "from",
@@ -1246,7 +1287,7 @@
         return { error: "請先貼上新聞網址或 FB 留言內容。" };
       }
 
-      const match = text.match(/https?:\/\/[^\s<>"'\u3000-\u303F\uFF00-\uFFEF\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]+/u);
+      let match = text.match(/https?:\/\/[^\s<>"'\u3000-\u303F\uFF00-\uFFEF\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]+/u);
       let candidate = match ? match[0] : "";
 
       if (!candidate) {
@@ -1258,7 +1299,7 @@
         return { error: "在貼上的內容裡找不到網址（需包含 http:// 或 https://）。" };
       }
 
-      candidate = candidate.replace(/[.,;:!?)\]'>]+$/, "");
+      candidate = candidate.replace(/[.,;:!?)\]\'>]+$/, "");
 
       let u;
       try {
@@ -1310,44 +1351,79 @@
 
     function cleanMarkdownToParagraphs(md, title) {
       let s = String(md || "").replace(/\r\n/g, "\n");
-      s = s.replace(/\[!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\([^)\n]+\)\]\([^)\n]+\)/g, "");
-      s = s.replace(/!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\([^)\n]+\)/g, "");
+
+      // 1. 移除圖片與圖片連結
+      s = s.replace(/\[!\[[\s\S]*?\]\([^)\n]+\)\]\([^)\n]+\)/g, "");
+      s = s.replace(/!\[[^\]]*\]\([^)\n]+\)/g, "");
+
+      // 2. 移除廣告與贊助 Markdown 連結（含跨行廣告區塊），一般內文連結保留文字
+      const adUrlRe = /rapidsearches|taboola|outbrain|popin|dable|avivid|doubleclick|googlesyndication|googleadservices|innity|bridgewell|criteo|mgid|adnxs|onead|tenmax|appier|ad\.ettoday|ad\.udn|ad\.ltn|\/adclick|\/ads\//i;
+      const adTextRe = /AdAd|\|\s*Ad\b|\[廣告\]|請繼續往下閱讀|Sponsored|贊助內容|廣編特輯|RapidSearches/i;
+
+      s = s.replace(/\[([^\[\]]+)\]\(((?:https?:\/\/|\/|#)[^\s)]+(?:\s+"[^"]*")?)\)/g, (_, linkText, linkUrl) => {
+        if (adUrlRe.test(linkUrl) || adTextRe.test(linkText)) return "";
+        return linkText;
+      });
+      s = s.replace(/\[\s*\]\([^)]*\)/g, "");
+
+      // 3. 移除殘餘 HTML 標籤
       s = s.replace(/<br\s*\/?>/gi, "\n");
       s = s.replace(/<[^>]+>/g, "");
 
-      const cleanT = String(title || "").replace(/\s+/g, "").toLowerCase();
-      const out = [];
-
-      for (const rawLine of s.split("\n")) {
-        let line = rawLine.trim();
+      // 4. 逐行整理並標記選單項目
+      const rawLines = [];
+      for (const raw of s.split("\n")) {
+        let line = raw.trim();
         if (!line) continue;
         if (/^[-*_=\s]{3,}$/.test(line)) continue;
+        const isBullet = /^[*•►▸\-]\s+/.test(line);
+        let cleaned = line
+          .replace(/^#{1,6}\s+/, "")
+          .replace(/^>\s*/, "")
+          .replace(/\*\*([^*]+)\*\*/g, "$1")
+          .replace(/__([^_]+)__/g, "$1")
+          .trim();
+        if (!cleaned) continue;
+        rawLines.push({ text: cleaned, isBullet });
+      }
 
-        const linkMatches = line.match(/\[[^\]]+\]\([^)]+\)/g) || [];
-        if (linkMatches.length >= 3) {
-          const rest = line.replace(/\[[^\]]+\]\([^)]+\)/g, "").replace(/[\s|｜\/・•*\-]/g, "");
-          if (rest.length < 5) continue;
-        }
-
-        line = line.replace(/\[([^\[\]]+)\]\((?:https?:\/\/|\/|#)[^)\s]*(?:\s+"[^"]*")?\)/g, "$1");
-        line = line.replace(/\[\s*\]\([^)]*\)/g, "");
-        line = line.replace(/^#{1,6}\s+/, "");
-        line = line.replace(/^>\s*/, "");
-        line = line.replace(/\*\*([^*]+)\*\*/g, "$1");
-        line = line.replace(/__([^_]+)__/g, "$1");
-        line = line.trim();
-        if (!line) continue;
-        if (/^https?:\/\/\S+$/i.test(line)) continue;
-        if (/^[-*+•►▸]\s*$/.test(line)) continue;
-        if (/^(分享|分享至|複製連結|字級設定|列印|推薦閱讀|延伸閱讀|相關新聞|更多新聞)[:：]?$/.test(line)) continue;
-
-        if (!out.length && cleanT) {
-          const norm = line.replace(/\s+/g, "").toLowerCase();
-          if (norm === cleanT || (cleanT.length >= 10 && norm.startsWith(cleanT))) {
-            continue;
+      // 5. 在前 60% 尋找重複標題，直接切掉上方的網站導覽列與麵包屑
+      const normTitle = String(title || "").toLowerCase().replace(/[\s\p{P}\p{S}_]+/gu, "");
+      let startIdx = 0;
+      if (normTitle.length >= 8) {
+        const limit = Math.min(rawLines.length, Math.max(15, Math.floor(rawLines.length * 0.6)));
+        for (let i = 0; i < limit; i++) {
+          const normLine = rawLines[i].text.toLowerCase().replace(/[\s\p{P}\p{S}_]+/gu, "");
+          if (normLine && (normLine === normTitle || (normLine.length >= 10 && (normTitle.includes(normLine) || normLine.includes(normTitle))))) {
+            startIdx = i + 1;
+            break;
           }
         }
+      }
+
+      // 6. 過濾殘餘廣告、導覽選單與文末延伸閱讀
+      const stopSectionRe = /^(延伸閱讀|相關新聞|相關報導|推薦閱讀|更多新聞|熱門新聞|猜你喜歡|你可能也想看|關鍵字|標籤|留言區?|網友回應|Copyright|版權所有)[:：]?$/i;
+      const adLineRe = /(\[廣告\]|請繼續往下閱讀|繼續閱讀|AdAd|RapidSearches|Sponsored|贊助商|點我加好友|加入官方\s*LINE|下載\s*APP|免費下載|立即下載|▲點圖可放大)/i;
+      const promoLineRe = /(最高\d+折|免費加送|限時優惠|立即搶購|免費領取|馬上預約|立即預約|優惠碼|獨家優惠)/;
+
+      const out = [];
+      let bodyChars = 0;
+
+      for (let i = startIdx; i < rawLines.length; i++) {
+        const { text: line, isBullet } = rawLines[i];
+        if (bodyChars >= 150 && stopSectionRe.test(line)) break;
+        if (stopSectionRe.test(line)) continue;
+        if (adLineRe.test(line) || adUrlRe.test(line)) continue;
+        if (promoLineRe.test(line) && !line.includes("。") && line.length < 55) continue;
+        if (isBullet && line.length <= 22 && !line.includes("。")) continue;
+        if (/^[>›»\/|｜\-*=_•►▸\s]+$/.test(line)) continue;
+        if (/^https?:\/\/\S+$/i.test(line)) continue;
+        if (/^\d{4}[-/年]\d{1,2}[-/月]\d{1,2}/.test(line) && line.length <= 28) continue;
+        if (/^(分享|分享至|複製連結|字級設定|列印|回首頁|追蹤我們|訂閱)[:：]?$/.test(line)) continue;
+        if (bodyChars === 0 && line.length <= 14 && !/[。！？：，]/.test(line)) continue;
+
         out.push(line);
+        bodyChars += line.length;
       }
 
       return out.join("\n\n");
@@ -1460,8 +1536,19 @@
       el.innerHTML = html;
     }
 
-    function openClipModal() {
-      setClipStatus("", false);
+    function showClipToast(msg) {
+      const toast = document.getElementById("clipToast");
+      const textEl = document.getElementById("clipToastText");
+      if (!msg) {
+        toast.hidden = true;
+        return;
+      }
+      textEl.textContent = msg;
+      toast.hidden = false;
+    }
+
+    function openClipModal(initialStatus, isError) {
+      setClipStatus(initialStatus || "", !!isError);
       document.getElementById("clipModal").classList.add("open");
       const input = document.getElementById("clipInput");
       setTimeout(() => input.focus(), 60);
@@ -1472,40 +1559,51 @@
         clipAbortCtrl.abort();
         clipAbortCtrl = null;
       }
+      showClipToast("");
+      const addBtn = document.getElementById("addClipBtn");
+      addBtn.disabled = false;
+      addBtn.textContent = "＋";
       document.getElementById("submitClipBtn").disabled = false;
       document.getElementById("submitClipBtn").textContent = "開始閱讀";
       document.getElementById("clipModal").classList.remove("open");
     }
 
-    async function handleClipSubmit() {
-      const inputEl = document.getElementById("clipInput");
+    async function fetchAndOpenClipUrl(targetUrl, fromModal) {
+      const addBtn = document.getElementById("addClipBtn");
       const submitBtn = document.getElementById("submitClipBtn");
-      const parsed = extractAndCleanUrl(inputEl.value);
+      const inputEl = document.getElementById("clipInput");
 
-      if (parsed.error) {
-        setClipStatus(parsed.error, true);
-        return;
-      }
-
-      const targetUrl = parsed.url;
       if (clipAbortCtrl) clipAbortCtrl.abort();
       clipAbortCtrl = new AbortController();
 
+      addBtn.disabled = true;
+      addBtn.textContent = "…";
       submitBtn.disabled = true;
       submitBtn.textContent = "擷取中...";
-      setClipStatus("正在抓取內文並去除廣告（約 2～5 秒）...", false);
 
+      if (fromModal) {
+        setClipStatus("正在抓取內文並去除廣告（約 2～5 秒）...", false);
+      } else {
+        showClipToast("正在抓取內文並去廣告...");
+      }
+
+      let userCancelled = false;
+      const currentCtrl = clipAbortCtrl;
       const timer = setTimeout(() => {
-        if (clipAbortCtrl) clipAbortCtrl.abort();
+        if (clipAbortCtrl === currentCtrl) currentCtrl.abort();
       }, 18000);
+
+      currentCtrl.signal.addEventListener("abort", () => {
+        if (currentCtrl._manualCancel) userCancelled = true;
+      });
 
       try {
         let extracted;
         try {
-          extracted = await fetchViaJina(targetUrl, clipAbortCtrl.signal);
+          extracted = await fetchViaJina(targetUrl, currentCtrl.signal);
         } catch (firstErr) {
-          if (clipAbortCtrl.signal.aborted) throw firstErr;
-          extracted = await fetchViaHtmlFallback(targetUrl, clipAbortCtrl.signal);
+          if (currentCtrl.signal.aborted) throw firstErr;
+          extracted = await fetchViaHtmlFallback(targetUrl, currentCtrl.signal);
         }
 
         clearTimeout(timer);
@@ -1526,7 +1624,8 @@
         saveClips();
 
         inputEl.value = "";
-        closeClipModal();
+        showClipToast("");
+        document.getElementById("clipModal").classList.remove("open");
 
         currentCategory = "剪藏";
         renderTabs();
@@ -1536,20 +1635,68 @@
         openReaderAt(0);
       } catch (err) {
         clearTimeout(timer);
+        showClipToast("");
+        if (userCancelled) return;
+
         const aborted = err && err.name === "AbortError";
         const msg = aborted
           ? "連線逾時，該網站可能回應較慢或阻擋外部抓取。"
           : "這個網站可能有防爬蟲或付費牆限制，暫時無法直接擷取內文。";
+        if (!fromModal) {
+          inputEl.value = targetUrl;
+          document.getElementById("clipModal").classList.add("open");
+        }
         setClipStatus(msg, true, targetUrl);
       } finally {
-        clipAbortCtrl = null;
+        if (clipAbortCtrl === currentCtrl) clipAbortCtrl = null;
+        addBtn.disabled = false;
+        addBtn.textContent = "＋";
         submitBtn.disabled = false;
         submitBtn.textContent = "開始閱讀";
       }
     }
 
-    document.getElementById("addClipBtn").onclick = openClipModal;
+    async function handleQuickClipClick() {
+      if (clipAbortCtrl) return;
+
+      if (navigator.clipboard && navigator.clipboard.readText) {
+        try {
+          const clipText = await navigator.clipboard.readText();
+          const parsed = extractAndCleanUrl(clipText);
+          if (parsed.url) {
+            fetchAndOpenClipUrl(parsed.url, false);
+            return;
+          }
+          if (clipText && clipText.trim()) {
+            openClipModal(parsed.error, true);
+            return;
+          }
+        } catch (_) {
+          // 若瀏覽器未允許自動讀取剪貼簿，退回手動貼上視窗
+        }
+      }
+      openClipModal("", false);
+    }
+
+    async function handleClipSubmit() {
+      const inputEl = document.getElementById("clipInput");
+      const parsed = extractAndCleanUrl(inputEl.value);
+      if (parsed.error) {
+        setClipStatus(parsed.error, true);
+        return;
+      }
+      fetchAndOpenClipUrl(parsed.url, true);
+    }
+
+    document.getElementById("addClipBtn").onclick = handleQuickClipClick;
     document.getElementById("closeClipBtn").onclick = closeClipModal;
+    document.getElementById("cancelClipToastBtn").onclick = () => {
+      if (clipAbortCtrl) {
+        clipAbortCtrl._manualCancel = true;
+        clipAbortCtrl.abort();
+      }
+      showClipToast("");
+    };
     document.getElementById("clearClipInputBtn").onclick = () => {
       const input = document.getElementById("clipInput");
       input.value = "";
@@ -1557,6 +1704,14 @@
       input.focus();
     };
     document.getElementById("submitClipBtn").onclick = handleClipSubmit;
+    document.getElementById("clipInput").addEventListener("paste", () => {
+      setTimeout(() => {
+        const parsed = extractAndCleanUrl(document.getElementById("clipInput").value);
+        if (parsed.url && !clipAbortCtrl) {
+          fetchAndOpenClipUrl(parsed.url, true);
+        }
+      }, 30);
+    });
     document.getElementById("clipModal").onclick = (e) => {
       if (e.target.id === "clipModal") closeClipModal();
     };
