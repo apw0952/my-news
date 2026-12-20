@@ -77,6 +77,7 @@
 
     .brand {
       min-width: 0;
+      cursor: pointer;
     }
 
     .brand h1 {
@@ -120,6 +121,12 @@
 
     .icon-btn:active {
       transform: scale(0.96);
+    }
+
+    .icon-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
     }
 
     /* 分類頁籤 */
@@ -317,32 +324,14 @@
       line-height: 1.6;
     }
 
-    /* 關鍵字搜尋全螢幕視窗 */
-    .search-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 40;
-      background: var(--bg);
-      display: none;
-      flex-direction: column;
-      overscroll-behavior: contain;
-    }
-
-    .search-backdrop.open {
-      display: flex;
-    }
-
-    .search-header {
-      flex-shrink: 0;
+    /* 內嵌式關鍵字搜尋面板（保留頂部列快速操作） */
+    .search-panel-header {
       background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding-top: env(safe-area-inset-top);
-    }
-
-    .search-header-inner {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -427,19 +416,6 @@
     .search-count {
       font-size: 0.78rem;
       color: var(--text-muted);
-    }
-
-    .search-scroll {
-      flex: 1;
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      overscroll-behavior-y: contain;
-      padding: 12px 14px calc(36px + env(safe-area-inset-bottom));
-    }
-
-    .search-inner {
-      max-width: 780px;
-      margin: 0 auto;
     }
 
     .search-history-box {
@@ -896,7 +872,7 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand">
+      <div class="brand" id="brandHome" title="回到新聞列表">
         <h1>我的新聞</h1>
         <div class="updated-at" id="updatedAt">載入中...</div>
       </div>
@@ -912,25 +888,26 @@
   </header>
 
   <main class="container">
-    <div id="batchBar" class="batch-bar" hidden>
-      <span id="batchInfo"></span>
-      <button class="batch-btn" id="batchBtn">換一批</button>
+    <!-- 一般分類新聞列表 -->
+    <div id="mainFeedView">
+      <div id="batchBar" class="batch-bar" hidden>
+        <span id="batchInfo"></span>
+        <button class="batch-btn" id="batchBtn">換一批</button>
+      </div>
+      <div id="newsList" class="news-list">
+        <div class="status-box">正在讀取最新無廣告新聞...</div>
+      </div>
+      <div id="bottomBatchWrap" class="bottom-batch-wrap" hidden>
+        <button class="bottom-batch-btn" id="bottomBatchBtn">看夠了，換一批 →</button>
+      </div>
+      <div id="footerNote" class="footer-note" hidden></div>
     </div>
-    <div id="newsList" class="news-list">
-      <div class="status-box">正在讀取最新無廣告新聞...</div>
-    </div>
-    <div id="bottomBatchWrap" class="bottom-batch-wrap" hidden>
-      <button class="bottom-batch-btn" id="bottomBatchBtn">看夠了，換一批 →</button>
-    </div>
-    <div id="footerNote" class="footer-note" hidden></div>
-  </main>
 
-  <!-- 關鍵字即時搜尋視窗 -->
-  <div class="search-backdrop" id="searchModal" role="dialog" aria-modal="true">
-    <div class="search-header">
-      <div class="search-header-inner">
+    <!-- 內嵌關鍵字搜尋區（保留頂部列與分類頁籤） -->
+    <section id="searchView" hidden>
+      <div class="search-panel-header">
         <form class="search-form" id="searchForm">
-          <button class="icon-btn" id="closeSearchBtn" type="button" title="返回列表">←</button>
+          <button class="icon-btn" id="closeSearchBtn" type="button" title="返回新聞列表">←</button>
           <input
             class="search-input"
             id="searchInput"
@@ -949,22 +926,20 @@
           <span class="search-count" id="searchCount">鎖定台灣主流媒體</span>
         </div>
       </div>
-    </div>
-    <div class="search-scroll" id="searchScroll">
-      <div class="search-inner">
-        <div class="search-history-box" id="searchHistoryBox" hidden>
-          <div class="search-history-head">
-            <span>最近搜尋</span>
-            <button class="history-clear-btn" id="clearHistoryBtn" type="button">清除</button>
-          </div>
-          <div class="history-chips" id="searchHistoryChips"></div>
+
+      <div class="search-history-box" id="searchHistoryBox" hidden>
+        <div class="search-history-head">
+          <span>最近搜尋</span>
+          <button class="history-clear-btn" id="clearHistoryBtn" type="button">清除</button>
         </div>
-        <div class="news-list" id="searchResults">
-          <div class="status-box">輸入任何關鍵字，立即搜尋各大媒體最新新聞，<br>點選標題即可直接無廣告閱讀。</div>
-        </div>
+        <div class="history-chips" id="searchHistoryChips"></div>
       </div>
-    </div>
-  </div>
+
+      <div class="news-list" id="searchResults">
+        <div class="status-box">輸入任何關鍵字，立即搜尋各大媒體最新新聞，<br>點選標題即可直接無廣告閱讀。</div>
+      </div>
+    </section>
+  </main>
 
   <!-- 閱讀視窗 -->
   <div class="modal-backdrop" id="readerModal" role="dialog" aria-modal="true">
@@ -1160,12 +1135,15 @@
       tabsEl.innerHTML = "";
       cats.forEach(cat => {
         const btn = document.createElement("button");
-        btn.className = "tab-btn" + (cat === currentCategory ? " active" : "");
+        btn.className = "tab-btn" + (!isSearchOpen && cat === currentCategory ? " active" : "");
         btn.textContent = (cat === "剪藏" && clippedArticles.length)
           ? `剪藏 (${clippedArticles.length})`
           : cat;
         btn.onclick = () => {
           currentCategory = cat;
+          if (isSearchOpen) {
+            requestCloseSearch();
+          }
           renderTabs();
           renderList();
           window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1435,10 +1413,10 @@
       if (!isReaderOpen) return;
       isReaderOpen = false;
       document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
       if (isSearchOpen) {
         renderSearchResults();
       } else {
-        document.body.style.overflow = "";
         renderList();
       }
     }
@@ -1452,20 +1430,25 @@
       }
     }
 
-    function openSearchModal() {
-      if (!isSearchOpen) {
-        isSearchOpen = true;
-        document.getElementById("searchModal").classList.add("open");
-        document.body.style.overflow = "hidden";
-        try {
-          history.pushState({ myNewsSearch: true }, "", "#search");
-          pushedSearchState = true;
-        } catch (_) {
-          pushedSearchState = false;
-        }
+    function openSearchView() {
+      if (isSearchOpen) {
+        requestCloseSearch();
+        return;
       }
+      isSearchOpen = true;
+      document.getElementById("mainFeedView").hidden = true;
+      document.getElementById("searchView").hidden = false;
+      document.getElementById("searchBtn").classList.add("active");
+      renderTabs();
       renderSearchHistory();
       updateScopeUI();
+      window.scrollTo({ top: 0 });
+      try {
+        history.pushState({ myNewsSearch: true }, "", "#search");
+        pushedSearchState = true;
+      } catch (_) {
+        pushedSearchState = false;
+      }
       const input = document.getElementById("searchInput");
       setTimeout(() => {
         if (!input.value.trim()) input.focus();
@@ -1479,10 +1462,10 @@
         searchAbortCtrl = null;
       }
       isSearchOpen = false;
-      document.getElementById("searchModal").classList.remove("open");
-      if (!isReaderOpen) {
-        document.body.style.overflow = "";
-      }
+      document.getElementById("searchView").hidden = true;
+      document.getElementById("mainFeedView").hidden = false;
+      document.getElementById("searchBtn").classList.remove("active");
+      renderTabs();
     }
 
     function requestCloseSearch() {
@@ -2267,7 +2250,7 @@
 
         currentSearchItems = Array.isArray(data.items) ? data.items : [];
         renderSearchResults();
-        document.getElementById("searchScroll").scrollTop = 0;
+        window.scrollTo({ top: 0, behavior: "smooth" });
       } catch (err) {
         clearTimeout(timer);
         if (currentCtrl.signal.aborted && searchAbortCtrl !== currentCtrl) return;
@@ -2328,7 +2311,6 @@
         showClipToast("");
         if (userCancelled) return;
 
-        // 無法抓全文時，在閱讀器顯示標題、摘要與原文直達鈕
         const fallbackArticle = {
           id: "search_" + cleanUrl,
           title: item.title,
@@ -2458,6 +2440,7 @@
         showClipToast("");
         document.getElementById("clipModal").classList.remove("open");
 
+        if (isSearchOpen) hideSearchDom();
         currentCategory = "剪藏";
         renderTabs();
         renderList();
@@ -2517,8 +2500,12 @@
       fetchAndOpenClipUrl(parsed.url, true);
     }
 
-    // 搜尋事件綁定
-    document.getElementById("searchBtn").onclick = openSearchModal;
+    // 頂部與搜尋事件綁定
+    document.getElementById("brandHome").onclick = () => {
+      if (isSearchOpen) requestCloseSearch();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+    document.getElementById("searchBtn").onclick = openSearchView;
     document.getElementById("closeSearchBtn").onclick = requestCloseSearch;
     document.getElementById("searchForm").onsubmit = (e) => {
       e.preventDefault();
@@ -2575,7 +2562,13 @@
     };
 
     document.getElementById("closeReaderBtn").onclick = requestCloseReader;
-    document.getElementById("refreshBtn").onclick = loadNews;
+    document.getElementById("refreshBtn").onclick = () => {
+      if (isSearchOpen && currentSearchQuery) {
+        runKeywordSearch(currentSearchQuery);
+      } else {
+        loadNews();
+      }
+    };
     document.getElementById("batchBtn").onclick = handleBatchAction;
     document.getElementById("bottomBatchBtn").onclick = handleBatchAction;
 
