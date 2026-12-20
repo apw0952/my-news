@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21 00:59:52 (台灣時間)",
+  "updated_at": "2026-12-21 04:31:40 (台灣時間)",
   "total": 231,
   "models_used": [
-    "gemini-3.1-flash-lite",
     "gemini-3.5-flash-lite"
   ],
   "failed_sources": [
-    "The Guardian"
+    "The Guardian",
+    "CNN"
   ],
   "articles": [
     {
@@ -290,144 +290,144 @@
       "fetched_at": "2026-12-20 19:43"
     },
     {
-      "id": "https://news.ltn.com.tw/news/life/breakingnews/5678765",
+      "id": "https://news.ltn.com.tw/news/world/breakingnews/5678856",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "阿伯不滿身障女店員嗆店家「請喜憨兒？」 男同事：你想面試喔？",
+      "title": "國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
       "original_title": "",
       "summary": [],
-      "content": "阿伯不滿身障女店員嗆店家「請喜憨兒？」 男同事：你想面試喔？\n圖為中壢大江購物中心美食街畫面，與本文人物無關。（資料照）\n近日桃園中壢某商場美食街發生一起歧視身障事件，一名中年男子不滿身障女店員的動作較慢，脫口相當不禮貌的言論，結果當場被一名年輕男店員嗆爆！\n名醫杜承哲20日在臉書轉發Threads上擁有逾12萬人追蹤「了護」同日發的貼文，了護分享自己在中壢大江國際購物中心美食街遇到的事情，一位負責結帳的女店員反應和動作有點慢，看上去可能是「支持性就業」，隨後有一名中年男子等到不耐煩，相當沒禮貌地問店家：「你們公司會請喜憨兒工作喔？」\n了護表示，當下他聽到這種遭剛發言，還在猶豫要說些什麼時，店內的年輕男店員直接走到結帳台，霸氣回：「對啊！怎樣？想面試喔？」讓了護直呼當場被店員的回應給帥到。\n貼文一出才過不到半天，就吸引超過15萬人讚爆，「男店員超棒，面對沒品的人不需要帶禮貌」、「那中年男子很糟糕，這句話很傷人的，最棒的是年輕男店員。他接住了女店員的情緒……」、「真正帥的不是外表，是在別人被欺負時，願意站出來說一句話」、「閒閒沒事去惹那種工作壓力很大的人，真的都是自取其辱，笑死」、「留友看帥翻的店員回話！」、「愛死這種反應快的人」、「怎麼不帶髒字對付惡意言論的最佳示範！」\n另外，有不少人對了護說出的「支持性就業」感到好奇。杜承哲指出，「公私立醫院也都必須進用身心障礙者工作，這個叫支持性就業。《身心障礙者權益保障法》第38條規定的是身心障礙者定額進用制度：公家機關員工34人以上須進用3%，私立學校、團體及民營事業機構67人以上須進用1%且至少1人。所以你遇到車禍或心血管疾病去醫院，你的命不只是大教授、護理師和急診室救的，被某些人歧視的身心障礙者也幫忙了。」\n杜承哲分享，他待著醫院也有一位清潔班班長是支持性就業，「雖然會亂搭話跟所有同仁亂聊，嗓門也有點太大，但非常聽護理師的話，叫他先不要講話他就會聽話。而且孔武有力，送一整天也不喊累。這麼不喜歡的話，也是你的自由，那就有骨氣一點，這輩子不要去有雇用身心障礙者的地方就醫」",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5678765",
-      "published": "Mon, 21 Dec 2026 00:45:31 +0800",
+      "content": "國會接連爆性不當行為醜聞 美參院修規禁止議員與幕僚發生性關係\n美國國會爆出多起不當行為醜聞後，聯邦參議院通過議事規則修正案，禁止參議員與幕僚發生性關係。\n路透社報導，這項規則修正案經過通宵議事，於今天上午獲得全體一致通過。本屆國會會期期間，眾議院因多起性不當行為指控，已引發多起辭職事件與調查。\n共和黨籍阿拉巴馬州聯邦參議員布里特（Katie Britt）在議案通過前，於參議院議場表示：「參議員不應與任何參議院雇員發生性關係，沒有例外。」\n布里特與民主黨籍加州聯邦參議員謝安達（Adam Schiff）共同提出這項決議案。\n謝安達在社群平台X發文表示：「參議員絕不應利用自身權力，模糊專業與私人關係的界線。」他並稱這項改變是「國會處理性不當行為問題上遲來已久的一步」。\n民主黨籍加州聯邦眾議員史沃威爾（Eric Swalwell）及共和黨籍德州聯邦眾議員龔薩雷斯（Tony Gonzales）今年4月因不當行為指控相繼辭職。\n在相關指控下放棄角逐加州州長選舉的史沃威爾，雖然坦承犯錯，但否認性侵指控。龔薩雷斯則被控與一名後來輕生身亡的幕僚發生婚外情，他坦承自己犯下「錯誤」且「判斷失當」。（編譯：陳昱婷）1151221",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5678856",
+      "published": "Mon, 21 Dec 2026 04:12:03 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://news.ltn.com.tw/news/politics/breakingnews/5678661",
+      "id": "https://news.ltn.com.tw/news/focus/breakingnews/5678796",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "川普稱台灣晶片「中國製造」 許美華：若真的美國早就跪地上",
+      "title": "《TAIPEI TIMES》 Lawmakers seek curbs on altered candidate photos",
       "original_title": "",
       "summary": [],
-      "content": "川普稱台灣晶片「中國製造」 許美華：若真的美國早就跪地上\n美國總統川普。（法新社）\n美國總統川普近日脫口稱台灣晶片是「中國製造」，引發輿論譁然。反紫光奇遊團成員許美華開砲，直言若台灣晶片真如川普所言是中國製，那麼中國早就拿台積電來制裁美國，「美國早就跪地上了！」\n川普18日在佛州海湖莊園與南韓總統李在明舉行雙邊會談前接受聯訪，談及晶片出口管制議題，提到晶片在大家都在談論的國家製造、「確切來說是在台灣製造」，接著卻改口或並列說成「在中國製造」，甚至在談出口管制邏輯時把生產地與管制對象混為一談，引發爭議。\n我國外交部隨後出面駁斥，直指相關說法是「錯誤論述」，重申中華民國台灣與中華人民共和國互不隸屬，「台灣就是台灣」、「台灣製造」就是「台灣製造」。美方也澄清，美國的晶片或半導體出口政策沒有改變，對台政策也未改變，並重申不支持任何單方面改變現狀的行為。\n對此，許美華19日在臉書重砲開噴：「如果台灣晶片是中國製的話，現在是中國拿台積電來制裁你美國啦，美國早就跪在地上了，還有你川普在這邊噴垃圾話的機會！」\n網友們則紛紛表示，「我不是川黑，但真受不了他那張臭嘴，當美國總統的怎麼可能搞不清楚台灣和中國的大不同，實在不懂他為何那樣滿嘴胡言，這言論一出可是讓一堆支障們開心不已」、「川普這次真的惹到台灣人了，把台灣當籌碼這個說法被他自己證實，140億美金的國防採購案還沒通過」、「如果是中國的，川普就變成習維尼的小弟，美國永無翻身之日，永遠被維尼踩在腳底下了」、「他真的搞不清楚狀況，真要是中國製，他現在跪在地上都買不到！」",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678661",
-      "published": "Mon, 21 Dec 2026 00:41:45 +0800",
+      "content": "《TAIPEI TIMES》 Lawmakers seek curbs on altered candidate photos\nA composite image shows Taipei mayoral candidate Tang Hsin-min, left, and the picture he submitted for the election bulletin in last month’s local elections. Photo courtesy of the Central Election Commission\nUNRECOGNIZABLE:Election regulations should keep pace with artificial intelligence and candidates have a responsibility to provide accurate information, legislators said\nBy Lin Che-yuan, Lin Hsin-han and William Hetherington / Staff reporters, with staff writer\nLegislators have proposed amendments to the Civil Servants Election and Recall Act （公職人員選舉罷免法） requiring candidates to use recent, unaltered photographs in official election documents, following criticism that some candidates’ campaign photos bore little resemblance to their actual appearance.\nDuring last month’s nine-in-one local elections, several candidates were criticized over photographs in their election bulletins and on ballots that appeared heavily retouched or generated using artificial intelligence （AI）.\nTaipei mayoral candidate Tang Hsin-min （唐新民） faced questions over whether his election bulletin photograph had been digitally altered using AI or taken when he was younger.\nDemocratic Progressive Party （DPP） Legislator Chiu Yi-ying （邱議瑩） and 15 other legislators proposed adding Article 47-1 to the act which would require candidates to use the same photograph in their election bulletins and on ballots, taken within six months before their registration date. It would also prohibit AI-generated or composite images from replacing actual photographs, as well as alterations to facial features that make candidates difficult to recognize.\nCandidates would also have to declare when their photographs were taken to facilitate verification.\nThe Central Election Commission （CEC） previously said the existing law does not specify how recently candidates’ photographs must be taken or prohibit excessive retouching.\nIn response to legislators’ queries, CEC Chairman Yu Ying-lung （游盈隆） said on Nov. 30 that the commission would discuss possible amendments with the Ministry of the Interior following the elections.\nUnder the DPP legislators’ proposal, if an election commission has concrete evidence that a photograph does not comply with the requirements, it must explain its reasons in writing and give the candidate a reasonable period to provide an explanation or submit a replacement.\nIf a photograph remains noncompliant, the election commission would be required to print “no photograph meeting the requirements provided” in the photograph sections of the election bulletin and ballot.\nHowever, commissions would not be able to reject or revoke a candidate’s registration solely because of a noncompliant photograph.\nChinese Nationalist Party （KMT） caucus secretary-general Hsu Yu-chen （許宇甄） yesterday said that she supported the proposed restrictions, saying that candidates had a responsibility to provide accurate information in official election documents.\nMaintaining the accuracy of election information and protecting voters’ right to know are shared positions across party lines, she said, adding that election regulations should keep pace with developments in AI technology.\nDPP caucus secretary-general Chuang Jui-hsiung （莊瑞雄） yesterday said that some photo enhancement was understandable.\n“The desire to look good is only human, and politicians are no exception. As time takes its toll, there’s nothing wrong with turning to technology for a little help now and then,” he said. “But while election bulletins may benefit from a touch of digital retouching, they should not come with a time machine.”\n“The law does not need to regulate how good-looking candidates are, but at the very least, voters should be able to recognize them,” he added.\n新聞來源：TAIPEI TIMES",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678796",
+      "published": "Mon, 21 Dec 2026 03:00:00 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://news.ltn.com.tw/news/world/breakingnews/5678831",
+      "id": "https://news.ltn.com.tw/news/focus/breakingnews/5678798",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "南韓外籍購屋近6成是中國人！富川成最大聚落 首都圈推外國人購屋許可制",
+      "title": "《TAIPEI TIMES》 EU lawmaker calls for peace in Taiwan Strait",
       "original_title": "",
       "summary": [],
-      "content": "南韓外籍購屋近6成是中國人！富川成最大聚落 首都圈推外國人購屋許可制\n截至6月，位於首爾市中心以西約40分鐘地鐵車程的富川市，中國籍人士共持有5400戶住宅，高居首都圈各行政區之冠。（法新社檔案照）\n南韓京畿道富川站南側街區遍布中國商家，川菜館、東北菜餐廳與街頭小吃林立，卡拉OK、撞球館與麻將館比鄰而設，移民簽證代辦、房仲與主打中文服務的店家也隨處可見。這座位於首爾市中心以西約40分鐘地鐵車程的城市，根據南韓國土交通部11月公布的資料，截至今年6月，中國籍人士在當地共持有5400戶住宅，高居首都圈各行政區之冠。\n南華早報20日報導，在富川專營中國客戶的世華房地產（Sehwa，音譯）房仲李靜淑（Li Jingshu，音譯）指出，過去客戶多落腳於首爾西南部的大林洞、九老區等勞工社區，從事工廠、營建與服務業，但「隨著家庭成員增加，半地下室的單間套房早已不夠住」。親民房價、便利交通與成熟人脈，促使移民轉往富川、仁川、水原與安山等大首爾地區城市。\n市政府資料顯示，富川現有逾4.6萬名中國籍人士，占當地外籍居民5分之4，該市南韓籍人口自2010年以來則萎縮約14％。\n就全南韓而言，截至今年6月，外籍人士共持有11萬1558戶住宅，其中近72％位於大首爾地區。中國籍人士占外籍擁房數的57％，高於2022年底的53.8％，其次為美國籍（21.1％）與加拿大籍（5.9％）。不過，儘管南韓社會對居住負擔及外資炒房日益憂慮，外籍人士持有的住宅實際上僅占全國住宅總量的0.56％。\n李靜淑透露，其客戶約9成是中國朝鮮族，包括新婚夫妻、為學齡子女尋求穩定環境的家長與退休族，多數為自住而非投資。他們偏好商住兩用公寓（officetel）與當地俗稱「villa」的低樓層公寓，購屋預算多落在1.5億韓元（約新台幣370萬元）至4.5億韓元（約新台幣1100萬元）之間，首重價格實惠與鄰近地鐵站。\n專研移民居住問題的首爾大學博士研究員尹秀珍（Yoon Su-jin，音譯）表示，部分昔日僅為打工存錢而來的移民，如今已將南韓視為成家與養老之地。然而，國土交通部資料顯示，若依各自長期居留人口計算，中國籍人士擁房率僅7.8％，遠低於美國籍的27.6％。\n尹秀珍指出，美籍人士房產集中在首爾富裕的江南區、龍山區及駐有大型美軍基地的平澤市，反映不同的移民背景。\n此外，租金上漲加上「全租（jeonse）」詐騙頻傳，即針對一次繳納高額押金租屋制度的騙局，往往讓法律保障較弱的外籍租客受害，也促使不少移民轉租為買。\n在南韓經營廣告公司的中國網紅姜麗子（Jiang Lizi，音譯）旅韓8年後，花費2.5億韓元在金浦購入一間3房樓中樓，其中6成向南韓銀行貸款。累計支付6000萬韓元租金後，她發現每月房貸與房租相差無幾，直言：「既然打算長居南韓，房子終究會是自己的，這也是一種理財方式。」\n然而，南韓官方管制正趨嚴格。為遏止投機，當局於2025年8月在首都圈大部分地區推行外國人購屋許可制，規定買家須於4個月內入住，並住滿至少2年，並於今年8月將措施再延長1年。\n統計顯示，截至今年6月的10個月內，首都圈外籍人士住宅交易量較前一年同期下滑27％。但尹秀珍提醒，不應貿然將交易量萎縮歸因於投機需求降溫，繁瑣的審查程序與自住規定，同樣可能讓長期居留的外籍居民更難擁有自己的家。",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5678831",
-      "published": "Mon, 21 Dec 2026 00:36:36 +0800",
+      "content": "《TAIPEI TIMES》 EU lawmaker calls for peace in Taiwan Strait\nEuropean Democratic Party Secretary-General Sandro Gozi gestures in an interview with the Taipei Times in Taipei yesterday. Photo: George Tsorng, Taipei Times\nWORKING TOGETHER: Strengthening Taiwan’s presence in the international community is the right thing to do, the leader of an EDP delegation to Taiwan said\nBy Fion Khan / Staff reporter\nThe European Democratic Party （EDP） is committed to preserving peace, stability and the “status quo” in the Taiwan Strait, and opposes the use of force, coercion or intimidation, party Secretary-General Sandro Gozi said yesterday in an exclusive interview with the Taipei Times.\nIt is up to Taiwanese to decide their future, European Parliament member Gozi said, calling it a “fundamental principle” of the party’s policy.\nGozi was leading an EDP delegation on a three-day visit to Taiwan from Saturday to today, during which they planned to meet representatives of the Democratic Progressive Party, Legislative Speaker Han Kuo-yu （韓國瑜） and other lawmakers.\nThe visit followed a declaration by the EDP on Saturday last week outlining commitments to democratic solidarity, cross-strait peace and security, Taiwan’s international participation, and closer economic and technological ties between Taiwan and Europe.\nThe declaration is part of a global strategy based on the understanding that dialogue with like-minded partners who share the same values should be enhanced, Gozi said.\nThe more we cooperate with partners who share our values, the stronger we are, he said, adding that strengthening Taiwan’s presence in the international community is “the right thing to do.”\nReferring to the Ukraine war and the Iran conflict, Gozi said that consequences of the crises are severe for the EU, which is an open society and an open market with strong trade relationships.\nThe world is interdependent and Europe is paying the price in terms of its economy and access to energy, he said, adding that preserving stability is in the EU’s interests.\nThe EU is a major investor in Taiwan, which he described as a fast-growing economy that has made important investments in Europe, which is creating jobs and opportunities, he said.\nWhat happens in Asia, the Taiwan Strait and the South China Sea matters to Europeans because if European countries want to continue to grow, create jobs and benefit from peaceful relationships, “we need stability,” he said.\nCrises in critical parts of the world directly affect Europeans’ well-being and development, and the EDP’s approach is to tackle issues with dialogue and cooperation as much as possible, he said.\nAsked what Europe would do if a military conflict broke out in the Taiwan Strait, he said the EU was doing everything it could to avoid such a scenario.\n“We are still in phase one, not phase two,” Gozi said.\nThe declaration made it clear that the EDP rejects any unilateral change to the “status quo” and any action against the will of Taiwanese, he said.\nTaiwan plays a key role in the Indo-Pacific region, he said, expressing hope that the nation could deepen its cooperation with Japan and South Korea.\nFor years, Europe has not had an Indo-Pacific strategy, Gozi said.\nThe EDP continues to talk to the European Commission on establishing a new technological partnership, an investment agreement and a critical supply chain memorandum with Taiwan, he said.\nEurope is “diversifying” its supply chains and reducing dependencies, he said.\nHowever, it is not “decoupling” with China and seeks to maintain positive relations with Beijing, he added.\nThe EDP, chaired by former French prime minister Francois Bayrou, comprises 26 member parties, 12 Members of the European Parliament and more than 120 national parliamentarians across Europe.\n新聞來源：TAIPEI TIMES",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678798",
+      "published": "Mon, 21 Dec 2026 03:00:00 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://ent.ltn.com.tw/news/breakingnews/5678824",
+      "id": "https://news.ltn.com.tw/news/focus/breakingnews/5678801",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "《12/21～27星座錦囊─下》先按捺住別放槍！4星座穩住底牌迎2027新局",
+      "title": "《TAIPEI TIMES》 China escalates election interference: researcher",
       "original_title": "",
       "summary": [],
-      "content": "《12/21～27星座錦囊─下》先按捺住別放槍！4星座穩住底牌迎2027新局\n守住荷包就是賺！4星座冬至逆轉小低潮，本週放過自己，好運自來！（本報製圖）\n〔娛樂頻道／綜合報導〕邁入2027只剩10天！還在懷念前任，還是被老闆畫的大餅氣到快糖尿病？星座專家安德魯提醒，22日冬至當天太陽入摩羯、24日巨蟹超級滿月及26日水星入摩羯，三大星象讓本週既容易情緒氾濫，又逼著大家回歸現實。以下4個星座不但要穩住情緒與荷包，更要看清楚身邊的人與事，才能穩住自己的底牌，漂亮迎向2027新局。\n◆本週重要星象◆\n．12/22冬至+太陽進入摩羯座\n太陽進入摩羯座之後，整個社會的氣氛會慢慢從「開心就好」變成「所以到底有什麼用？」\n以前談戀愛覺得有感覺最重要，現在開始想這個人到底有沒有責任感。以前工作覺得有發展性就好，現在只想知道薪水有沒有發展性。\n摩羯座的能量就是這麼務實，管你夢想有多大，房東每個月還是會準時出現，而且他比你的曖昧對象還要穩定，從來沒有失聯過。\n．12/24超級月亮！巨蟹座滿月\n巨蟹座滿月會放大我們對感情、家庭跟安全感的需求。平常很堅強的人，這幾天可能聽到一首歌就想哭，看到別人牽手也想哭，打開銀行APP更想哭。尤其是那些還在等前任回頭的人，耶誕節的氣氛很容易讓你突然懷念起以前的美好。\n但你要記得，大腦很會剪精華片段，它只讓你想起當初有多甜蜜，完全沒有把你半夜哭到鼻孔塞住的畫面剪進去。\n．12/26/水星進入摩羯座\n水星進入摩羯座之後，大家講話會變得比較務實，也比較沒有耐心聽廢話。尤其是曖昧中的朋友，以前對方說「好想你」，你會開心到在床上翻來翻去，現在你只想回他：「啊你是沒有腳喔？想我是不會來找我喔？」\n工作上也很適合談薪水、談合作、談明年的安排。至於那些老闆畫的大餅，年底了，麻煩切一塊來吃吃看，不要整間公司都快得糖尿病了，還沒有人吃到半口。\n◎牡羊座\n．事業：這個禮拜工作上的存在感會增加，也可能接到比較重要的任務。尤其是別人不敢處理的事情，你反而有機會做出成績。牡羊座很適合救火，只是有時候火也是你自己放的，這部分稍微控制一下就好。\n要注意：本週容易發生工作目標變來變去的情形，主管禮拜一說要往東，禮拜三說要往西，禮拜五問你為什麼還沒到南部。遇到這種事情先把指示確認清楚，先不要發脾氣！\n．感情：單身的牡羊，耶誕節的氣氛容易讓你突然對某個人很有感覺。不過牡羊座的心動有時候跟電蚊拍一樣，啪一聲很大，三秒鐘之後什麼都沒有。先觀察自己是不是真的喜歡對方，還是只是喜歡有人陪你的感覺。\n已經有對象的牡羊，工作上的火氣不要帶回家。另一半只是問你晚餐想吃什麼，你就回他：「隨便啦！」本週不要沒事找架吵！\n．財運：注意衝動消費，尤其是心情不好就想買東西。購物車不是垃圾桶，不用每次不爽就往裡面丟東西。\n．健康：注意過度疲勞、運動時的安全跟肩頸緊繃。你不是廟會的電子花車女郎，不需要從早到晚都這麼有活力。\n．幸運數字：1、16、43\n．幸運色：磚紅色、炭灰色、卡其色\n◎雙子座\n．事業：這個禮拜很適合處理合約、分潤、帳務及合作條件。尤其是那些之前大家講得模模糊糊的事情，你反而有機會找出問題。你最厲害的地方，就是別人講了二十分鐘的廢話，你可以從裡面撈出唯一一句有用的。\n要注意：本週容易發生記錯時間、傳錯訊息、漏看資料的情況。拜託任何事情都要反覆確認，水逆早就結束了，不要只有你還在逆！\n．感情：單身的雙子，這個禮拜容易對神祕、難以捉摸的人產生興趣。不過有些人看起來很有深度，純粹只是因為他講話沒頭沒尾。你在那邊研究他的內心世界，搞不好他本人進去都會迷路。已經有對象的雙子，容易因為金錢、信任或隱私問題產生討論。不要另一半問你昨天去哪裡，你從早餐開始講，講到公司同事的表妹離婚，最後還是沒有回答昨天去哪裡。這樣人家會覺得你越描越黑！\n．財運：本週適合整理帳務、追蹤欠款及檢查共同支出。尤其是幫別人代墊的錢，記得要回來，錢很難賺，不要亂撒！\n．健康：注意久坐，久站造成的身體不適，拉傷扭傷的情形也要特別注意！\n．幸運數字：5、23、48\n．幸運色：檸檬黃、海軍藍、霧白色\n◎獅子座\n．事業：這個禮拜很適合改善工作流程、整理積欠的事情，以及重新安排自己的時間。尤其是那些一直做得很累、效率卻沒有提升的工作，可以想想有沒有更簡單的方式。不是每一件事情都需要你親自出馬，連媽祖出巡都有轎班，你也可以找人幫忙。\n要注意：本週容易出現外表光鮮亮麗，內心卻已經倒閉的狀況。尤其不要每次聚會都硬撐著炒熱氣氛。能量用完了就早點回家休息，不要硬撐！\n．感情：單身的獅子，這個禮拜容易因為過節而想起以前喜歡的人。尤其看到前任的照片，突然覺得他好像也沒那麼糟。那是因為照片不會講話啊！你跟他重新相處三天，搞不好就會想起當初為什麼要分手了。\n已經有對象的獅子，這個禮拜可以適度示弱。累了就說累，想被照顧就講，不用每天都演一家之主。你在外面是獅子，回家當一隻需要摸摸的橘貓也沒有關係。\n．財運：本週把錢守住就是賺，投資眼光有點差，先不要衝動！\n．健康：本週最需要的是充分休息，尤其留意長期累積的疲勞。不要鐵齒，身體不會說謊！\n．幸運數字：10、27、54\n．幸運色：古銅色、深咖啡色、午夜藍\n◎處女座\n．事業：這個禮拜的執行力跟創造力都不錯。尤其是需要整理資料、完成作品、改善品質的事情，你很容易做出漂亮的成果。\n要注意：本週容易遇到指令不清楚、資料不完整，或者別人一直改來改去的情況。尤其最怕客戶跟你說：「我沒有什麼想法，你自由發揮。」等你做完，他突然就有四十八個想法了。\n．感情：單身的處女，這個禮拜不是沒有桃花，而是桃花要通過你的層層審核。放輕鬆一點，先當朋友就好，不要吃個飯就預設立場那麼多，除非你想萬年單身！\n已經有對象的處女，適合安排一些輕鬆有趣的活動。多幫兩個人製造一些浪漫的氛圍，安排個小旅行都可以讓感情加溫！\n．財運：專業能力跟作品有機會帶來收入，但要注意為了追求完美而增加的開銷。\n．健康：注意身心靈的平衡，不要把自己操過頭，本週注意情緒起伏過大的問題！\n．幸運數字：4、21、36\n．幸運色：鼠尾草綠、杏色、淡紫色\n➤延伸閱讀：《12/21～27星座錦囊─上》東風吹旺2027！4星座自摸連莊、4星座聽牌等胡\n☆星座命理說法僅供參考☆\nYouTube：點這裡\n臉書：點這裡\nIG：點這裡\napple podcast：點這裡\nKKBOX：點這裡\nthreads：點這裡",
-      "url": "https://ent.ltn.com.tw/news/breakingnews/5678824",
-      "published": "Mon, 21 Dec 2026 00:35:00 +0800",
+      "content": "《TAIPEI TIMES》 China escalates election interference: researcher\nChinese flags fly outside the Great Hall of the People in Beijing in an undated photograph. Photo: Bloomberg\nPRECISION TARGETING: China tailored political messages to specific communities based on demographic data, while using social media accounts to inflame political tensions\nBy Chen Yu-fu and William Hetherington / Staff reporter, with staff writer\nChina’s efforts to interfere in Taiwan’s local elections this year were a significant strategic escalation from traditional disinformation, evolving into increasingly sophisticated operations involving artificial intelligence （AI）, online troll networks and economic inducements, a researcher said yesterday.\nLin Chan-hui （林展暉）, director of the Department of Operational Collaboration and Strategy at the Commerce Development Research Institute, said that Beijing’s “precision election interference” in the lead-up to the Nov. 28 nine-in-one elections combined AI-driven information manipulation, underground financing, voter mobilization, surveillance and cross-border intimidation.\nLin identified four main aspects of the evolving strategy, beginning with the large-scale use of AI-generated content and automated social media accounts.\nSome technology marketing agencies and public relations firms with ties to Chinese authorities have incorporated automated systems into operations targeting Taiwan, enabling disinformation campaigns to be conducted at a relatively low cost and on a larger scale, he said.\nTactics included mass-producing realistic-looking short videos and images, creating fictitious accounts and building their credibility using everyday content before shifting to political messaging during critical election periods, he said.\nThe second aspect involved precise data-driven audience targeting, he said.\nChina analyzed voters according to geographic location, occupation and concerns about issues such as energy, food safety and local infrastructure, to tailor political messages to different communities, Lin said.\nMeanwhile, overseas-controlled accounts impersonated radical supporters of different political parties, publishing extreme statements to inflame tensions among Chinese Nationalist Party （KMT）, Democratic Progressive Party and Taiwan People’s Party supporters, he said.\nThe third aspect involved underground financing and using local intermediaries to organize political activities, he said.\nOverseas resources were increasingly being channeled through local collaborators, community organizations and candidates to mobilize voters, Lin said.\nInvestigations by law enforcement ahead of the election showed that sophisticated networks were employed to conceal and diversify financial channels, such as alleged money laundering through gambling operations, transfers routed through third countries and the use of cryptocurrency, he said.\nFor example, authorities uncovered more than NT$85.8 billion （US$2.6 billion） in suspected illicit financial flows in a crackdown on underground financial networks, he said.\nOther cases involved Taiwanese being enticed to travel to China to obtain documents to take out loans, with some people allegedly being pressured to cooperate with China’s “united front” activities, he said.\nSome cases involved local lawmakers from small political parties suspected of accepting financial support from overseas forces to run for office, Lin said.\nThe fourth aspect involved digital intelligence gathering and the infiltration of local organizations, he said.\nBeijing was seeking to cultivate relationships with local figures, community organizations and temples, building a political influence network capable of operating continuously, he said.\nHe also highlighted cases involving overseas actors allegedly using Taiwanese private investigators to surveil online influencers, dissidents and their families, collect their personal information and, in some cases, to hire people to intimidate them.\nSuch tactics amounted to “transnational repression,” using surveillance and threats to intimidate opinion leaders and ordinary voters and restrict public discussion, Lin said.\nThe developments show how China’s interference has evolved beyond individual information campaigns into what Lin described as a data-driven model of political intervention, combining digital intelligence, targeted messaging, overseas financing and domestic political mobilization to create a sustained threat to Taiwan’s democratic process.\nAn official familiar with the Chinese Communist Party’s united front operations said separately that China’s use of AI in the lead-up to last month’s elections was widespread.\nTaiwanese users of Chinese platforms TikTok or Douyin （抖音） — the Chinese version of TikTok — and Xiaohongshu （小紅書, also known as “RedNote” in English） were particularly vulnerable to such content, often seeing pro-China narratives and AI-generated videos, said the official, who declined to be named.\nThe failure to pass the proposed digital intermediary service act （數位中介服務法） in 2022 has left authorities relying on other legislation, including child protection and anti-fraud laws, to address Chinese information operations, they said, urging the Legislative Yuan to expedite long-delayed national security amendments.\nThe act was proposed in 2022 by then-president Tsai Ing-wen’s （蔡英文） Cabinet to counter misinformation, but ultimately tabled the proposal, which critics argued might infringe on freedom of speech.\n新聞來源：TAIPEI TIMES",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678801",
+      "published": "Mon, 21 Dec 2026 03:00:00 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://ent.ltn.com.tw/news/breakingnews/5678822",
+      "id": "https://news.ltn.com.tw/news/focus/breakingnews/5678800",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "《12/21～27星座錦囊─上》東風吹旺2027！4星座自摸連莊、4星座聽牌等胡",
+      "title": "《TAIPEI TIMES》 National urban forestation plan being developed",
       "original_title": "",
       "summary": [],
-      "content": "《12/21～27星座錦囊─上》東風吹旺2027！4星座自摸連莊、4星座聽牌等胡\n揮別過去一年的內耗，本週迎來超強轉運節點！4個星座財運最旺準備「開胡」。（本報製圖）\n〔娛樂頻道／綜合報導〕這週迎來冬至、平安夜與耶誕節，「三大星象」也接力報到，星座專家安德魯指出，12/22太陽入摩羯揭開務實序幕，12/24「巨蟹座超級滿月」放大感情與安全感焦慮，12/26水星再入摩羯，氛圍將從「開心就好」轉向務實。隨著2027年新局即將在下週開啟，這局牌到底誰先連莊收籌碼、誰還在等一張好牌開胡？\n◆好運棒棒組（摩羯、天蠍、雙魚、水瓶）◆\n◎摩羯座\n．事業：這個禮拜摩羯座終於有一種媳婦熬成婆的感覺！太陽進入你的命宮，水星週末也會跟進，之前那些做得要死要活、功勞卻不知道被誰端走的事情，現在比較容易被看見。尤其是想升遷、談薪水、爭取資源的摩羯，拜託不要再客氣了。你平常在公司做的事情，已經多到離職的時候可能要交接給三個人，其中一個可能還要會通靈。\n要注意：巨蟹滿月的影響，有些人會突然對你特別好。平常看到你連頭都不點一下，這幾天突然問你吃飽沒。先不要感動，他可能有一份Excel想請你處理。\n．感情：單身的摩羯，這個禮拜你的魅力來自一種很奇怪的反差。平常看起來像國稅局派來查帳的，熟了才發現你其實滿好笑的，而且還有點可愛。尤其是工作上認識的人，可能會對你產生不一樣的感覺。\n已經有對象的摩羯，拜託過節的時候稍微浪漫一下。人家問你耶誕節要去哪裡，你不要回答「看預算」。你是在談戀愛，不是在承包什麼政府的公共工程。\n．財運：正財表現值得期待，尤其是靠專業、績效跟工作能力換來的收入。該收的錢記得收，別人欠你的不是人情，是新台幣。\n．健康： 注意感冒引起的連帶問題，不要小看小感冒，一定要看醫生！\n．幸運數字：1 8、26、41\n．幸運色：墨綠色、焦糖色、香檳金\n◎天蠍座\n．事業：天蠍座這個禮拜很適合靠嘴巴吃飯。本週談合作、做業務、面試、簡報都比較容易發揮。尤其是遇到難搞的客戶，別人講了半天講不通，你可能只講兩句，對方就突然開竅。天蠍座的嘴巴平常拿來酸人有點浪費，這個禮拜麻煩拿來賺錢。\n要注意：不要太相信自己的第六感。人家講話突然停頓一下，你就覺得他有鬼；人家上廁所帶手機，你又覺得他有祕密。拜託，有時候人家真的只是便祕，沒有那麼多劇情。\n．感情：單身的天蠍，這個禮拜很容易因為聊天聊出火花。尤其是那種接得住你的垃圾話，還可以反過來虧你兩句的人，會讓你突然覺得：「欸，這個人好像可以喔！」比起長得漂亮，你現在更容易被有趣的人吸引。\n已經有對象的天蠍，適合一起出去走走、吃飯、看電影。難得氣氛這麼好，請好好享受當下！\n本週嘴巴只要甜一點，直接甜蜜爆棚！\n．財運： 業務、接案、抽成、佣金方面可以多努力。之前談過沒下文的客戶，也可以重新聯絡看看。\n．健康： 注意眼睛疲勞、喉嚨乾燥跟睡眠不足。累了就早點睡，否則你的身體絕對會抗議！\n．幸運數字： 3、29、46\n．幸運色：粉紅色、深紫色、珍珠白\n◎雙魚座\n．事業：雙魚座這個禮拜的貴人運不錯，有些機會真的要靠別人牽線。尤其是正在找工作、找客戶，或者想發展副業的雙魚，不妨讓身邊的人知道你最近在做什麼。不要每天默默努力，然後期待全世界突然發現你的才華。你又不是埋在地底下的溫泉，還要等人家鑽到才知道你會噴。\n要注意： 本週千萬不要雞婆，別人請你幫忙，不想幫的話要勇敢拒絕，否則有可能背上一個不小的黑鍋！\n．感情：單身的雙魚，這個禮拜桃花值得期待。尤其是耶誕聚會、朋友介紹、團體活動，都有機會遇到讓你心情很好的人。但是觀察期絕對要拉長，讓你心情很好不代表會跟你交往！\n已經有對象的雙魚，這個禮拜很適合製造浪漫。不一定要花大錢，兩個人一起吃鹹酥雞、散散步也很好。真正的浪漫是有人記得你不吃九層塔，不是花八千塊吃一頓回家還要泡麵的耶誕大餐。\n．財運：朋友或合作夥伴可能帶來新的賺錢資訊。不過聚餐跟交換禮物的開銷也不少，小心過完耶誕節，連錢包都需要心理諮商。\n．健康：注意作息跟飲食，尤其不要心情不好就一直吃。你的胃沒有做錯事，不需要陪你一起承擔感情創傷。\n．幸運數字： 16、23、61\n．幸運色：湖水綠、薰衣草紫、奶油黃\n◎水瓶座\n．事業：水瓶座這個禮拜的好運比較低調。有些人可能會私底下找你談合作，或者有人默默注意到你的能力。尤其是正在準備轉職、新計畫或新作品的人，現在很適合先把東西準備好。別人還在公司群組裡面互相貼耶誕快樂，你可能已經偷偷找到明年的出路。\n要注意：你會突然發現，有些工作根本不是你的，但做著做著就變成你的了。最恐怖的是同事還會跟你說：「這個你比較會啦！」本週請不要當冤大頭！\n．感情：單身的水瓶，這個禮拜可能有人對你有興趣，只是不知道怎麼靠近你。因為你的態度有時候真的很難懂，昨天跟人家聊到凌晨兩點，今天看到訊息卻像看到信用卡帳單，完全沒有打開的慾望。喜歡人家就稍微有點表示，不要陰陽怪氣的！\n已經有對象的水瓶，另一半可能比較需要你的陪伴。人家跟你說今天心情不好，你不要開始分析他的原生家庭、人格特質跟社會結構。抱一下就可以解決的事情，不要變成說教男/女！\n．財運：適合低調整理資源、尋找新的收入管道。也可以檢查那些訂閱了卻根本沒在用的APP，你每個月可能都在默默供養幾間科技公司。\n．健康：注意睡眠跟精神疲勞。不要半夜突然對某個冷門知識產生興趣，查到最後連南極洲的企鵝怎麼求偶都知道了，自己的工作卻還沒做完。\n．幸運數字：11、24、52\n．幸運色：銀灰色、冰藍色、黑色\n◆蓄勢待發組（巨蟹、天秤、射手、金牛）◆\n◎巨蟹座\n．事業：這個禮拜你會開始重新思考自己在職場上的定位。尤其是那些長期默默付出的巨蟹，終於會有一種「奇怪，我領的是一份薪水，怎麼做得像全家福套餐？」的感覺。適合重新談工作分配，也可以讓主管知道你真正的工作量。\n要注意：情緒比較容易被小事情引爆。可能前面忍了同事半年，最後只是他吃完便當沒擦桌子，你就突然很想把整張桌子連人一起丟掉。真正讓你生氣的不是便當，是這半年。\n．感情：單身的巨蟹，這個禮拜會特別想要有人陪，但也容易因為寂寞降低自己的標準。拜託不要因為耶誕節想找人吃飯，就把一個平常連訊息都懶得回你的人重新列入考慮。冰箱裡過期的豆漿，你不會因為口渴就拿出來喝吧？\n已經有對象的巨蟹，本週很適合把心裡真正的需求說出來。不要嘴巴說沒關係，臉臭得連家裡的狗都不敢經過你旁邊。另一半沒有讀心術，你自己講會比較快。\n．財運：穩扎穩打的賺錢比較保險，本週心不要太大，欲速則不達！\n．健康：注意偏頭痛，還有壓力造成的失眠，壓力可以靠運動，流汗書法，千萬不要靠吃來解決！\n．幸運數字：2、19、35\n．幸運色：米白色、珊瑚粉、淺藍色\n◎天秤座\n．事業：這個禮拜容易看見工作上的成果，也可能有人開始注意到你的表現。尤其是之前努力很久卻沒什麼回應的事情，現在適合追蹤進度、確認結果。天秤座其實很會做人，只是有時候太會做人，做到最後都快不是人了。該爭取的權益，這個禮拜不要再讓來讓去。\n要注意：工作跟家庭可能同時有事情找你。主管問你報告好了沒，媽媽問你冬至要不要回家，朋友問你耶誕節要去哪裡。本週請好好當個時間管理大師！\n．感情：單身的天秤，這個禮拜反而容易被有生活感的人吸引。長得帥當然很好，但會煮飯、會照顧人、講話有信用，現在對你來說更加分。畢竟長得像彭于晏，個性卻像炸彈，一點就爆，那也很難過日子。\n已經有對象的天秤，可能需要協調雙方家庭的聚會跟過節安排。不要什麼都想讓大家滿意，最後你一個晚上吃三攤耶誕大餐，猛健樂打10支都沒用！\n．財運：有利於發揮專業增加收入。不過購物慾也比較旺盛，尤其是那些看起來很有質感、實際上根本不知道要幹嘛的東西。\n．健康：注意腰背疲勞跟休息不足。偶爾穿得像樓下倒垃圾的阿桑也沒關係，不用每天都活得像精品品牌的形象大使。\n．幸運數字：7、22、49\n．幸運色：玫瑰粉、燕麥色、霧灰色\n◎射手座\n．事業：這個禮拜終於要開始面對錢的問題了。適合談薪水、調整報價、檢視收入，也可以想想明年怎麼把自己的能力變成錢。本週不要急，努力就對了，會有意外的好運發生！\n要注意：本週會讓你有很多新想法，但也容易讓你過度樂觀。尤其不要還沒收到年終，就已經把活動安排到明年五月。錢到手再說！\n．感情：單身的射手，這個禮拜容易對有想法、聊得來的人產生好感。尤其是那種你講一句垃圾話，他可以接三句回來的人，會讓你覺得人生突然有趣很多。不過也要看看對方有沒有實際行動，不要兩個人每天聊得像主持Podcast一樣，結果半年後面都沒見上！\n已經有對象的射手，另一半本週對你的依賴會很大，想感情甜蜜的請滿足另一半的需求！\n．財運：適合重新規劃收入及支出，也有機會發現自己其實還有其他賺錢的能力。購物方面請記住，打五折不是賺五折，你還是有付錢。\n．健康：注意聚餐過多、消化不良及睡眠不足。吃東西麻煩放慢速度，不要讓胃食道逆流變成你的閨蜜！\n．幸運數字：3、28、57\n．幸運色：琥珀色、寶藍色、橄欖綠\n◎金牛座\n．事業：這個禮拜很適合接觸新的技能、研究其他工作機會，或者替明年的發展做準備。尤其是已經在同一個環境待很久的金牛，可能會突然發現外面的世界沒有想像中那麼可怕。舒適圈很舒服沒錯，但不會讓你成長！\n要注意：工作上的交接容易出現資訊落差。尤其是那些跟你說「我以為你知道」的人，拜託請他們把事情講清楚。你不是土地公，沒有辦法靠擲筊知道他們在想什麼。\n．感情：單身的金牛，本週感情機會其實不錯。尤其是不同生活圈、外出活動或進修場合認識的人，值得多接觸。不要人家住在台北，你住在桃園，就覺得這段感情沒有未來。台灣高鐵都通車幾年了，你的愛情還在走省道。\n已經有對象的金牛，適合安排一些不一樣的約會。愛情不能一成不變，你以為是穩定，對方只會覺得你沒心經營！\n．財運：適合把錢花在進修、實用設備及提升生活品質的地方。不過買東西之前先確認家裡有沒有，不要買了才想起來，家裡那個只是忘記拆封。\n．健康：注意頸部僵硬、活動量不足。不要天氣一冷就整個人黏在沙發上，遠遠看過去還以為家裡多買了竹足31、44\n．幸運色：森林綠、駝色、奶茶色\n➤延伸閱讀：《12/21～27星座錦囊─下》先按捺住別放槍！4星座穩住底牌迎2027新局\n（麻煩參考上升星座為主、太陽星座為輔。）\n☆星座命理說法僅供參考☆\nYouTube：點這裡\n臉書：點這裡\nIG：點這裡\napple podcast：點這裡\nKKBOX：點這裡\nthreads：點這裡",
-      "url": "https://ent.ltn.com.tw/news/breakingnews/5678822",
-      "published": "Mon, 21 Dec 2026 00:33:00 +0800",
+      "content": "《TAIPEI TIMES》 National urban forestation plan being developed\nA person walks past a park with Taipei 101 in the background in an undated photo. Photo: Bloomberg\nBy Esme Yeh / Staff reporter\nThe National Land Management Agency yesterday said it would promote urban public infrastructure forestation at the national level as the central government includes trees as public infrastructure.\nGreen coverage ratio usually refers to the percentage of horizontal vegetated areas — including trees, shrubs and herbaceous plants — in the total area within a specific range, it said.\nThere are no uniform standards for verification and calculation, the agency said.\nBy international definition, green space per capita is the total area of public green spaces — such as parks or greenbelts — within an urban area divided by the resident population, the agency said.\nThe government would promote urban greening based on that definition to increase urban green cover and expand park areas, allowing people to enjoy more green spaces, it said.\nData from the agency showed that of the six special municipalities, Kaohsiung had the most green space per capita at 11.1m2 last year, followed by Taichung’s 9.4m2, Tainan’s 5.7m2, Taoyuan’s 4.3m2, Taipei’s 3.5m2 and New Taipei City’s 1.8m2.\nThe government has elevated the national green canopy scheme to the national level in line with President William Lai’s （賴清德） order, with the goal of easing urban heat island effects and reducing carbon emissions, the agency said.\nThe Cabinet has established the national urban forest promotion committee in promoting the urban forest policy based on the “3-30-300” principle, it said.\nThe “3-30-300” principle refers to the goal of allowing urban residents to see at least three trees from home, have 30 percent tree canopy cover in their neighborhoods and live within 300m of a park or green space.\nThe agency said it would promote urban public infrastructure forestation via urban planning, urban design review, building management, pedestrian safety and urban-rural landscape improvement.\nThe agency has been developing an urban forest special act and the national green canopy climate adaptation plan jointly with the Ministry of Environment, it said, adding that it would continue to urban forest regulations and enhance tree care through cooperation with agencies.\n新聞來源：TAIPEI TIMES",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678800",
+      "published": "Mon, 21 Dec 2026 03:00:00 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://news.ltn.com.tw/news/art/breakingnews/5678840",
+      "id": "https://news.ltn.com.tw/news/focus/breakingnews/5678797",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "這些文創選品登大阪蔦屋書店  故宮の美と暮らす",
+      "title": "《TAIPEI TIMES》 CIB warns of scams ahead of NT$10,000 cash payout",
       "original_title": "",
       "summary": [],
-      "content": "這些文創選品登大阪蔦屋書店 故宮の美と暮らす\n本次梅田期間限定展售以「故宮の美と暮らす。」為主題。（故宮提供）\n〔記者凌美雪／台北報導〕故宮首度攜手日本蔦屋書店，將故宮精品延伸至生活風格與文創選品領域，於日本推出期間限定快閃展售，選定大阪梅田作為首站，包括故宮聯名台灣虎航、台北101及經典文創等近百件商品，涵蓋旅行配件、特色織品、精緻工藝及生活雜貨等多元品項，期盼讓故宮之美以不同形式走進日本民眾的日常生活。\n故宮於大阪梅田蔦屋書店推出期間限定展售。（故宮提供）\n故宮更自今年9月起，與台灣虎航跨界合作，以「國寶出遊去」為主題，將〈富春山居圖〉、〈翠玉白菜〉、〈肉形石〉等10件院藏明星展品融入機身設計，並將故宮元素延伸至機艙視覺，聯名彩繪機於11月19日首航日本福岡。故宮副院長黃永泰表示：「過去是我們帶著故宮文物走向世界，今天則是國寶陪伴我們一起出遊，期待透過這座翱翔天際的移動博物院，讓更多國際旅客認識故宮充滿創意與活力的一面。」\n而此次於大阪梅田蔦屋書店的快閃展售，可說是集結博物館、航空及國際生活風格通路三方力量，串聯飛行航程與日本實體展售場域，為台日文化及觀光交流開創嶄新篇章。適逢日本歲末年初旅遊旺季，梅田期間限定展售以「故宮の美と暮らす。」（與故宮之美，一同生活）為題，展現台灣文化元素與當代設計交融的創意成果，也讓在日本的民眾，與來自台灣的故宮之美驚喜相遇。展期至2027年1月3日。\n發燒文章\n網友回應",
-      "url": "https://news.ltn.com.tw/news/art/breakingnews/5678840",
-      "published": "Mon, 21 Dec 2026 00:28:30 +0800",
+      "content": "《TAIPEI TIMES》 CIB warns of scams ahead of NT$10,000 cash payout\nAn infographic warns against scams. Photo courtesy of the Criminal Investigation Bureau\nBy Yao Yueh-hung / Staff reporter\nThe Criminal Investigation Bureau （CIB） yesterday warned the public to beware of fake government notices and scams ahead of the NT$10,000 （US$302） cash payout.\nThe legislature on Friday last week authorized the government to draw on funds from next year’s proposed general budget to finance a NT$10,000 cash payout to each eligible recipient, marking a breakthrough in a months-long dispute over the payments.\nThe motion, introduced by the Chinese Nationalist Party （KMT）, to authorize the early use of NT$235.7 billion, passed with 45 votes in favor, eight against and 40 abstentions.\nPresident William Lai （賴清德） urged government agencies to complete preparations for the cash payout as soon as possible so recipients could receive the money before the Lunar New Year.\nThe government has yet to officially announce the payout schedule and collection methods.\nThe CIB yesterday said that scammers often capitalize on government subsidy programs and major news events, and are likely to exploit people’s eagerness to check payout eligibility.\nScammers might send text messages, Line messages or social media posts posing as official notices about cash payout registration, eligibility verification, requests to update bank details or missed collection deadlines, the bureau said.\nThe messages might contain links to fake government Web sites designed to steal personal information, including names, national ID numbers, bank account and credit card details, as well as SMS verification codes, it added.\nThe CIB said scammers might also go beyond setting up phishing Web sites to steal personal and financial information, posing as bank representatives or customer service agents to call victims with claims that their account settings are incorrect, installment payments need to be cancelled or their identity must be verified.\nThey then trick people into using online banking or ATMs, resulting in financial losses, it said.\nWith a flood of messages circulating about the NT$10,000 cash payout, the CIB urged the public to follow three basic anti-fraud rules: Do not click, do not disclose personal information and do not follow instructions to perform transactions.\nPolice also said that the government would never ask people to use ATMs to cancel installment payments, set up designated transfer accounts or make bank transfers to receive the cash payout. They would also never ask for bank passwords or verification codes, they said.\nThe CIB said that the payout schedule, eligibility requirements and collection procedures should be confirmed through official government announcements. The public should not trust unverified information circulating online or access unfamiliar Web sites through links shared by others, it said, adding that anyone receiving suspicious messages should immediately call the 165 Anti-Fraud Hotline for verification.\nThose who have clicked suspicious links or disclosed personal or financial information should immediately contact their banks to take protective measures and report the incident to police, it added.\nThe public can also visit the National Police Agency’s 165 Anti-Fraud Dashboard （https://165dashboard.tw/） for the latest information on scam tactics and cases, it said.\nAdditional reporting by CNA\n新聞來源：TAIPEI TIMES",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678797",
+      "published": "Mon, 21 Dec 2026 03:00:00 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://ai.ltn.com.tw/article/breakingnews/5678838",
+      "id": "https://news.ltn.com.tw/news/focus/breakingnews/5678795",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "台灣主權AI不跟美中硬拚！數發部擬打造「AI詞元工廠」 3大科技集團已著手規劃",
+      "title": "《TAIPEI TIMES》 Key tech staff face China travel curbs",
       "original_title": "",
       "summary": [],
-      "content": "〔AI頻道／綜合報導〕數位發展部長林宜敬提出台灣主權AI產業發展策略，主張借鏡台灣塑膠及半導體產業的發展經驗，由政府協助民間成立數家「台灣AI詞元工廠」（Taiwan AI Token Factory，TATF），讓中小企業不必斥資興建算力中心，也能使用在台灣境內運作的AI模型。根據〈TATF－台灣的主權AI產業策略〉一文，已有3個大型科技集團表達高度興趣，並著手規劃，近期可望對外公布相關消息。\n林宜敬引用英國作家喬治歐威爾（George Orwell）在小說《一九八四》中的名句「誰控制了過去，就控制著未來；誰控制了現在，就控制著過去」，說明發展主權AI（Sovereign AI）的重要性。他認為，在「萬事問AI」的年代，掌握AI的一方，也就掌握了對過去與現在的解釋權，進而影響未來。\n對台灣而言，主權AI有兩項基本要求。首先，AI模型必須熟悉台灣的語言、社會文化及價值觀。其次，模型必須在台灣境內的資料中心運作，讓政府機關及企業的機敏資料能留在國內，相關服務也能受到台灣法律管轄。\n砸錢開發大型語言模型 下一代研發經費從哪來？\n林宜敬分析，美國與中國擁有龐大的市場，主要AI業者即使尚未獲利，仍可藉由既有營收支應下一代模型的部分研發費用。台灣、日本、法國、德國及英國等國家，內需市場相對有限，又難以將美國AI業者排除在市場之外。\n他認為，台灣即使傾全國之力開發出自己的大型語言模型（LLM），若無法迅速取得足以支撐後續研發的收入，整項計畫恐怕曇花一現，或演變成「無止境的投資錢坑」。\n林宜敬主張，台灣應尋找美、中業者不願投入或難以滿足需求的利基市場，發展自己的「SLM」。這個縮寫在他的構想中有3層意義，分別是專業語言模型（Specialized Language Model）、小型語言模型（Small Language Model）及主權語言模型（Sovereign Language Model）。台灣可利用國際開放權重模型，加入本土語料及專業知識進行訓練，政府也可透過採購成為第一批客戶。\n銀行問AI卻引用美國法規 台灣從金融、醫療與法務著手\n林宜敬舉例，台灣銀行行員向ChatGPT或Gemini詢問金融業務，AI可能回答得頭頭是道，背後引用的卻是美國金融法規。對金融機構而言，熟悉台灣法規、金融商品及監理制度，又能在自家資料中心運作的模型，更符合實際業務需求。\n數發部已與金管會合作推動金融專業模型。金融科技產業聯盟今年4月啟動金融大語言模型（FinLLM）專案，由中信金擔任召集人，中華郵政、國泰金、富邦金等16家金融機構共同參與。林宜敬12月出席亞洲大學研討會時透露，已有20家主要銀行組成聯盟投入開發。依金管會10月提出的業務報告，首版模型預計2027年第1季發布。\n醫療方面，數發部與衛福部合作，鼓勵長聯科技、鴻海研究院等團隊發展熟悉台灣醫護環境的模型。其中，中國醫藥大學附設醫院已與長聯科技合作開發護理大語言模型，涵蓋基本護理、內外科、產兒科、精神科及社區護理等專業領域。\n法務部則在今年6月啟動法務專屬大型語言模型計畫，由亞太智能機器參與模型訓練，納入台灣法律、司法程序及檢調機關作業流程，讓檢察官使用的AI能依照台灣法規及大陸法系的法律思維回答問題。未來將優先應用於檢察、觀護、行政執行及政府採購，協助人員比對資料、整理文件摘要及撰寫重複性案件的文件初稿。\nAI詞元工廠怎麼運作？企業只需關心價格、資安與伺服器所在地\n為了讓更多企業使用這些專業模型，數發部規劃引進輝達（NVIDIA）執行長黃仁勳推廣的AI工廠概念，將資料中心視為生產AI詞元（Token）的工廠。詞元是語言模型處理及生成文字的基本單位，一個英文單字可能是一個詞元，也可能拆成數個詞元。AI工廠利用電力、GPU算力及模型產生詞元，再按使用量向客戶收費。\n依林宜敬的構想，台灣AI詞元工廠須負責取得、安裝及維護各種AI模型，並提供算力調度、權限控管、費用計算及資安防護等服務。客戶可以自由選擇台灣研發的主權SLM，或其他民主國家開發的開放權重模型（Open Weights）。\n企業不必知道每次使用AI時，背後是哪一款GPU、哪一台伺服器在運算，甚至無須了解設備位於台北、桃園、台南或高雄。林宜敬認為，客戶最關心的是每百萬個詞元要多少錢、伺服器是否位於台灣境內，以及資料是否安全。\n從台塑到台積電 盼複製台灣產業分工經驗\n林宜敬以台灣過去兩次產業發展經驗說明這項構想。1950年代，台灣中小企業無力自行從事上游石化原料生產，台塑的前身福懋塑膠成立後，供應下游工廠所需的聚氯乙烯（PVC）粉，帶動塑膠加工業發展。到了1980年代，政府協助成立聯電與台積電，IC設計公司得以將晶片製造交給晶圓廠，不必各自負擔龐大的建廠成本。\n如今，中小企業同樣面臨無力自建AI算力中心、訓練大型語言模型的難題。林宜敬希望透過詞元工廠的分工，讓一批台灣AI公司專門開發各行各業所需的主權模型，另一批軟體公司則以詞元為「原料」，開發能代替使用者執行工作的代理式AI應用。\n至於投資及營運方式，林宜敬日前接受《CIO Taiwan》專訪時透露，他傾向由民間先成立公司，再引進國發基金等政府資金參與投資，業者可自行購置設備或向既有算力中心租用GPU。他也主張，市場至少應有2家業者投入，以維持競爭，避免AI服務過度集中於單一供應商。",
-      "url": "https://ai.ltn.com.tw/article/breakingnews/5678838",
-      "published": "Mon, 21 Dec 2026 00:11:17 +0800",
+      "content": "《TAIPEI TIMES》 Key tech staff face China travel curbs\nA silicon wafer is displayed at Semicon Taiwan in Taipei on Sept. 2. Photo: Ritchie B. Tongo, EPA\nPRECAUTION:By improving personnel controls, Taiwanese companies can better protect their technology and business interests, industry representatives said\nBy Liao Chia-ning / Staff reporter\nPersonnel working on 10 key technologies, including advanced semiconductor processes and artificial intelligence （AI） chip design, would be required to obtain approval before traveling to China, the Ministry of Economic Affairs said.\nUnder current regulations, project leaders and key personnel with access to confidential technical information must be officially registered if their projects are commissioned by the government, subsidized or funded by the government by more than 50 percent or involve designated national core key technologies. They are required to obtain government approval before traveling to China.\nOn Feb. 13, the Executive Yuan announced 42 national core key technologies, including eight under the ministry’s purview — seven in semiconductors and one in batteries. The National Science and Technology Council is reviewing the list on a rolling basis and proposed adding four technologies in a draft amendment announced on Nov. 11. Two of the newly proposed areas were submitted by the ministry: advanced AI chip substrates and drone flight control systems.\nThe ministry said it has submitted 10 technology categories for designation as national core key technologies.\nThey include IC manufacturing processes below 14 nanometers and the associated critical gases, chemicals and equipment; heterogeneous integration packaging technologies, including wafer-level packaging and silicon photonics integration, along with their specialized materials and equipment; the design of gallium nitride （GaN） monolithic microwave integrated circuits for power amplifiers operating in the 32 GHz millimeter-wave band; GaN semiconductor manufacturing for high-frequency power amplifiers; and silicon carbide semiconductor manufacturing for high-voltage power devices.\nThe list covers high-performance chip design for AI computing, high-bandwidth-density interconnect circuit design for chiplets, advanced substrates for AI chips used in IC packaging and testing, virtualized dual-operating-system flight control technology for drone attitude stabilization, and the design, chemical synthesis and manufacturing of rechargeable battery cells with high energy density and long cycle life.\nIndustry representatives are calling for tighter controls on travel to China to protect sensitive technology after 10 Taiwanese firms were added to a US trade blacklist.\nThe US Department of Commerce’s Bureau of Industry and Security on Friday last week announced a new round of trade restrictions, with 47 companies and people being added to its Entity List, restricting controlled items, including Nvidia’s advanced AI chips. The list includes 10 Taiwanese companies and two people.\nIndustry sources yesterday said that some high-tech industry employees have access to sensitive information about the movement of controlled goods and critical technologies.\nThey suggested considering whether technology personnel posing high national security risks should also be subject to a permit and screening system for travel to China, adding that tighter personnel controls could help companies better protect their technology and business interests.\nStressing that cracking down on origin fraud, illegal transshipment and the smuggling of high-tech goods to restricted countries is a key priority of US President Donald Trump’s trade policy, a number of academics said that, while Taiwan is not directly targeted by Washington’s crack down, its strategic position in the non-China supply chain makes it a crucial player in the broader effort.\nIndustry representatives said recent cases reported in the media, in which prosecutors indicted companies over alleged smuggling activities, highlight the risks posed by employees seeking illicit profits. Some might have failed to grasp the seriousness of their actions, while others might have knowingly flouted the law in pursuit of personal gain, they said, adding that such misconduct not only damages companies’ reputations, but also erodes trust in Taiwan’s broader industrial sector.\n新聞來源：TAIPEI TIMES",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678795",
+      "published": "Mon, 21 Dec 2026 03:00:00 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://news.ltn.com.tw/news/politics/breakingnews/5678833",
+      "id": "https://news.ltn.com.tw/news/world/breakingnews/5678853",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "批盧秀燕軟趴趴選什麼總統？沈富雄：最好不要選",
+      "title": "緩解天然氣短缺　伊朗宣布22日政府機關停擺一天",
       "original_title": "",
       "summary": [],
-      "content": "批盧秀燕軟趴趴選什麼總統？沈富雄：最好不要選\n台中市長盧秀燕。（市府提供）\n台中市長合約秀燕近日接連接受媒體專訪，但仍遲未表態是否參選2028。前立委沈富雄在「TVBS戰情室」節目直言，「一個軟趴趴的盧媽媽，妳選什麼總統啊？」盧秀燕現在的民調、聲量無法做國民黨2028的總統候選人，「她其實最好不要選」，但他也擔心，盧不選，國民黨後面也沒有人了。\n沈富雄表示，這兩天的演變，讓他最擔心的就是盧秀燕，「你到底扛得下這個擔子還是不能？」因為盧的立場就是要做好人，國民黨團的聲明稿出來時，盧好像站到黨團那邊，說她同意要早提名，但是一下子又說我們要穩定黨中央。\n沈富雄直言，黨中央因為什麼會不穩定？盧秀燕只要告訴鄭麗文「我不選了」，就可以穩定黨中央，或是說「我選到底」，這也可以穩定黨中央，「就是你那種和稀泥的態度，才會讓黨中央不穩定啊！你講什麼東西啊？」\n沈富雄表示，盧秀燕說現在正在思考2028的主論述，盧想扛這個責任，到現在還要徵求民意，才能夠搞出一個主論述來。但盧現在的民調、聲量，能夠做2028的總統候選人嗎？不行的。就連人神共憤的殺警案，盧秀燕現在就輕輕地喊一聲要賴總統出來交待就沒了，「這樣的人可以當總統喔？這樣是不行的。就算最後國民黨提名妳，妳也不會當選」。\n沈富雄直言，盧秀燕2028沒有當選，再隔4年、2032，國民黨會贏嗎？也不會當選，因為國民黨整個沒有一個有才幹、有擔當、有骨氣，能夠想辦法救這個黨的人，一個都沒有。\n主場人錢怡君問沈富雄，現在是鼓勵盧秀燕出來承擔大任，還是叫她乾脆不要選？沈直言，以盧現在的資格、能量，「她其實是最好不要選」。但他也很擔心，盧秀燕一但說不選，國民黨後面沒有人了，那怎麼辦呢？被問到還有立法院長韓國瑜、新北市長侯友宜，沈則說，那些人都不會選。\n沈富雄說，現在盧秀燕就是沒有位置，她剩下最大的空間是命好，也是命不好，盧秀燕表現得好，就是她的，但她不曉得珍惜，「一個軟趴趴的盧媽媽，妳選什麼總統啊？」",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678833",
-      "published": "Mon, 21 Dec 2026 00:05:51 +0800",
+      "content": "緩解天然氣短缺 伊朗宣布22日政府機關停擺一天\n伊朗國營媒體報導，為節約燃料、緩解天然氣短缺問題，伊朗宣布22日停辦政府機關業務一天。\n伊朗國營電視台報導，內閣決議為節約能源，全國政府機關及國營機構22日一律停止辦公，但部分銀行照常營業，大學課程則改採線上授課。\n然而，根據國營電視台報導，其他各級學校仍將停課，也不會改採線上授課。\n伊朗擁有全球數一數二豐富的天然氣儲量，但近年來一直面臨能源短缺問題，冬季尤其嚴重，數百萬民眾為了取暖而增加能源消耗。\n過去幾年冬季，伊朗也曾在天氣嚴寒時宣布實施類似停擺措施，尤其是在北部及西部地區。伊朗幾乎所有發電廠及供暖系統都仰賴天然氣運作。\n然而，自2月底中東戰爭爆發以來，伊朗天然氣危機進一步惡化。戰事期間，伊朗能源基礎設施遭到攻擊，其中包括天然氣設施。\n近幾週，伊朗政府已經宣布放假兩天，以節約能源。目前，各級學校及大學目前已停課，直到3月學期結束，期間改採線上教學。\n伊朗當局經常呼籲全國8500多萬民眾調低暖氣溫度，改穿保暖衣物禦寒。\n近年來，由於天然氣及燃料短缺，發電廠運作所需能源不足，伊朗也被迫實施限電措施。（編譯：陳昱婷）1151221",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5678853",
+      "published": "Mon, 21 Dec 2026 02:45:04 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://news.ltn.com.tw/news/society/breakingnews/5678832",
+      "id": "https://news.ltn.com.tw/news/world/breakingnews/5678850",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "噁！台中某理事長性侵女兒還給42萬隆乳 辯她做完很開心",
+      "title": "逾7.7萬人大型研究：單身不必羨慕有伴侶 平淡感情反比單身更不快樂",
       "original_title": "",
       "summary": [],
-      "content": "噁！台中某理事長性侵女兒還給42萬隆乳 辯她做完很開心\n做愛示意圖，人物與新聞事件無關。（歐新社）\n台中一名父親擔任某協會理事長，女兒小芸（化名）則在協會裡工作，這名狼父竟藉由監督、管教、罰錢等權勢，在2024年前後多次在住處還有飯店，對女兒肛交、口交、性侵得逞，事後還給42萬元隆乳、幫買名牌包。台中地院審理時，這名狼父否認犯行，辯稱「是女兒自願要當他小三」，一審判3年，上訴二審法官認為犯行由4次增加為7次，依利用權勢、機會性交罪，改判3年6月，可上訴。\n判決指出，這名狼父擔任某協會的理事長，其女兒2023年至2024年在經濟上、物質生活上需要依靠他照護，行為與工作亦受他監督，竟利用父親管教，以及工作上因故罰錢、欠債等理由的權勢，2024年間多次在住處還有飯店，對女兒肛交、口交、性侵得逞。\n檢警查出，這名理事長性侵女兒後，給42萬元讓她隆乳，還買給小芸3、4萬元的LV長夾，還有LV及GUCCI的鞋子各1雙，生日時還買衣服給她，並給她10萬元買車，且利用擔任理事長的上下關係，斥罵女兒、甚至搧巴掌毆打，還對她罰錢，並告訴女兒如果與他發生性行為，就會饒過她，不會對她罰錢，以此權勢關係對她性交得逞。\n女兒曾受情傷 特別信任父親\n女兒也表示，自己曾受情傷，對於父親有特別的信任，父親藉此機會要她不要再被其他男生騙，並聲稱和她發生性交行為是在保護她。\n台中地院法官斥責，這名理事長身為人父，竟罔顧人倫、道德，為逞一己私慾，不顧與女兒的父女至親關係，還利用與女兒在協會中的上下監督關係與其性交，影響女兒身心甚鉅，且在偵、審中一再否認犯行，態度惡劣，依對受監督、照護之人利用權勢、機會性交罪，處有期徒刑3年，這名狼父不服上訴二審。\n台中高分院審理時，辯護律師拿出性交影片，表示小芸性交過程和結束都是開心的，不過法官認為性侵屬實，且性侵行為由4次增加為7次，依利用權勢、機會性交罪，共7罪，各處1年6月徒刑，合併應執行3年6月。\n☆尊重身體自主權，遇到性騷擾勇於制止、勇敢說不，請撥打113、110☆\n☆現代婦女基金會 性侵害防治服務專線02-7728-5098分機7☆",
-      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678832",
-      "published": "Sun, 20 Dec 2026 23:58:47 +0800",
+      "content": "逾7.7萬人大型研究：單身不必羨慕有伴侶 平淡感情反比單身更不快樂\n一項涵蓋逾7.7萬名年齡介於18至102歲成年人的大型研究指出，擁有伴侶對生活滿意度僅帶來微幅優勢，一段平淡無奇的普通感情都可能讓人比單身時更不快樂。（路透檔案照）\n一項涵蓋逾7.7萬名年齡介於18至102歲成年人的大型研究指出，單身人士羨慕有伴侶者的理由，其實比想像中少得多。研究發現，擁有伴侶對生活滿意度僅帶來微幅優勢，即使只是處於一段平淡無奇的普通感情中，都可能讓人比單身時更不快樂。\n衛報報導，這篇發表於「歐洲人格期刊」（European Journal of Personality）的論文，堪稱迄今探討感情狀態與生活滿意度關聯最全面的研究。受試者除接受人格特質與19項細部特徵評估外，研究團隊也分析與幸福感相關的基因資訊，並比對逾5600對在相同家庭長大、但感情狀態不同的手足。此外，團隊並未單憑受試者自評，還邀請其親友共同評估幸福程度。\n研究第一作者、愛丁堡大學（University of Edinburgh）博士生鄧曉慧（Xiaohui Deng，音譯）表示，排除有伴侶者可能較快樂的其他因素後，「我們發現在每10組比對中，僅約6組顯示有伴侶者較快樂，其餘4組反而是單身者對生活更滿意。」\n她指出，有伴侶者的平均生活滿意度僅略高一些，且兩大族群高度重疊，「許多單身人士的生活滿意度，都高於條件相當的有伴侶者。」\n來自蘇格蘭的52歲律師麥肯齊（Katy Mckenzie）直言，無論重來幾次都會選擇單身，「單身讓我更快樂，因為我擁有自由、時間與空間，去打造想要的生活」。她批評社會對人們施加尋找伴侶的壓力，尤其是女性，強調不應為了迎合「必須成雙成對」的觀念，而犧牲快樂、平靜、自信與人生。\n臨床心理師魯斯特－帕爾（Kärt Lust-Paal）稱許這項研究樣本異常龐大且方法嚴謹，與她的臨床觀察高度共鳴。她指出，社會正逐漸轉變，不再把戀愛關係視為充實人生的先決條件，而是視為替本就有意義的生活錦上添花的機會。\n愛丁堡大學人格心理學教授莫圖斯（René Mõttus）指出，單身與否其實出乎意料地難以反映一個人的快樂程度，人與人之間生活滿意度的差異，主要仍取決於人格特質。他表示，研究最令人矚目的發現是：「唯有對伴侶高度或極度滿意的人，生活滿意度才高於單身者。簡言之，隨便找個伴並不會比沒有伴來得好。」\n研究同時呈現幾項整體趨勢，包括有伴侶對男性生活滿意度的拉抬幅度大於女性；在無子女族群中，有伴侶者的滿意度明顯高於單身者，但在身為父母的族群裡，有伴侶者僅略高於單身者。\n莫圖斯認為，這項結果應可讓擔心錯失幸福的單身族寬心，顯示談戀愛雖對部分人稍具意義，但差距並不足以令人過度焦慮，「簡言之，唯有身處一段良好的感情中，才能帶來滿意度紅利」。",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5678850",
+      "published": "Mon, 21 Dec 2026 02:15:10 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
-      "id": "https://news.ltn.com.tw/news/politics/breakingnews/5678829",
+      "id": "https://news.ltn.com.tw/news/world/breakingnews/5678847",
       "source": "自由時報",
       "category": "綜合即時",
-      "title": "李四川第3位副市長曝光 傳鎖定雲林縣長張麗善",
+      "title": "俄軍情局重金收買烏克蘭青少年塗鴉波蘭紀念碑 藉二戰傷痕挑撥波烏關係",
       "original_title": "",
       "summary": [],
-      "content": "李四川第3位副市長曝光 傳鎖定雲林縣長張麗善\n李四川第3位副市長傳鎖定雲林縣長張麗善（左）。（資料照，記者羅國嘉攝）\n新北市長當選人李四川日前公布小內閣，但副市長僅有2位，包括朱惕之和民眾黨秘書長周榆修，第3位副市長懸缺，傳出可能是即將卸任的雲林縣長張麗善，由於是女性首長，且有縣政治理經驗，可與李四川互補。對此，準新聞局長吳亮賢說，第3位副市長人選靜待後續公布。\n張麗善曾擔任立法委員以及2屆雲林縣長，累積8年地方治理的行政經驗，選前3天，張麗善特地北上，深入三重、蘆洲綠營票倉，替李四川輔選。當時張麗善表示，李四川與雲林鄉親關係緊密，更有「海口人的氣魄」，三重、蘆洲及新莊都是早期雲林鄉親北上打拚、落地生根的重要地區，她到三蘆地區感到格外親切，張期待李以專業和行政經驗，未來繼續照顧在新北打拚的雲林鄉親。\n旅居新北的雲林鄉親多達80萬人，比雲林縣的人口規模更大，新北雲林同鄉會的組織具有一定的地方影響力與號召力，會員間建立綿密的社會網絡和人際關係，連結出外遊子的情感，每逢選舉成為藍、綠陣營兵家必爭之地。\n據了解，張麗善近日曾到新北市與李四川詳談，雙方建立默契，若張麗善加入李四川團隊，有助於藍營跨縣市政治整合，強化地方執政力量的跨域連結，張麗善雖然卸任雲林縣長，但可以藉由新北副市長的身分，再次服務雲林鄉親，累積政治能量。\n李四川目前發布的25位局處首長共有10位女性，佔比高達4成，未來張麗善加入團隊後，可兼顧女性人才參與市政決策及團隊性別平衡，展現李四川「海納百川」、用人唯才的哲學。",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678829",
-      "published": "Sun, 20 Dec 2026 23:41:06 +0800",
+      "content": "俄軍情局重金收買烏克蘭青少年塗鴉波蘭紀念碑 藉二戰傷痕挑撥波烏關係\n波蘭波茲南、格但斯克與華沙等地的戰爭紀念碑及猶太人大屠殺紀念碑，接連遭噴漆塗鴉，寫上頌揚二戰時期屠殺逾10萬名波蘭平民的「烏克蘭反抗軍」（UPA）標語。（歐新社檔案照）\n波蘭波茲南（Poznan）、格但斯克（Gdansk）與華沙（Warsaw）的戰爭紀念碑及猶太人大屠殺紀念碑，上月接連遭噴漆塗鴉，寫上頌揚二次世界大戰時期屠殺逾10萬名波蘭平民的「烏克蘭反抗軍」（UPA）標語，遭捕嫌犯多為烏克蘭青少年。\n在烏克蘭極度仰賴波蘭運送軍援之際，波蘭情報事務部長西莫尼亞克（Tomasz Siemoniak）受訪揭露，這波蓄意撕裂波烏關係的挑釁行動，「全由俄羅斯情報機構幕後指使」。\n紐約時報報導，西莫尼亞克指出，當局鑑識5名17至21歲被捕烏克蘭籍嫌犯的手機並經訊問後，查證他們是受俄羅斯軍事情報局（GRU）上線指使，每幅塗鴉可獲200至500美元（約新台幣6624至1萬6560元）加密貨幣報酬。\n華沙市長佐薩斯科斯基（Rafal Trzaskowski）也指各地塗鴉模式一致，絕非偶發事件；俄羅斯外交部發言人沙卡洛娃（Maria Zakharova）則斥此指控為「恐俄歇斯底里」。\n報導指出，儘管塗鴉不若上月3枚俄國飛彈落入波蘭東南部，或去年鐵路遭放置爆裂物般具有立即危險，但均屬莫斯科長達3年破壞與恐嚇行動的一環。俄方透過加密通訊軟體Telegram與中間人掩人耳目，波蘭至今已記錄逾50起俄國相關破壞案，幾乎全由廉價「免洗特工」執行，早期多為缺錢的年輕烏克蘭難民，近1年則日益轉向具縱火、爆破能力的罪犯。\n例如，波蘭檢方上週起訴2名自德國引渡、隸屬「達爾頓幫」（Daltons）的土耳其籍男子，指控他們9月縱火焚毀華沙南部的「星鏈」（Starlink）地面站，隨後保加利亞與立陶宛的星鏈設施也遭攻擊。波蘭國內安全局已警告，受雇塗鴉恐涉間諜罪而面臨無期徒刑。\n俄羅斯總統普廷（Vladimir Putin）本月一方面炫耀核武庫，一方面宣稱歐洲密謀奪取夾在波蘭與波羅的海間的俄國飛地加里寧格勒（Kaliningrad）。西莫尼亞克透露，波茲南塗鴉案前夕，情報單位曾截獲俄方計畫派兵偽裝烏軍，從加里寧格勒越境的「假旗行動」訊號，雖最終未發生，仍令歐洲高度戒備。",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5678847",
+      "published": "Mon, 21 Dec 2026 02:13:17 +0800",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HMER5QzNsUXdabFFob1Y1NkI5LVROSHg5bDU5Y1E1Y0JoXzFRa2o5dENGWFJJaDJYVV9mTXl3VnpWMHFVS0J3ZWxfWmxEd0hp0gFWQVVfeXFMUHRZb0FuS295RjV1ZFZ6VlAxMnp3NmFkRElHYXY2bUNHcmp4M2NEbFpxNUJXWmVIdFRCOThVR1QtRUNUZl80VmdwbUwtU0oydEJpYUFQOEE?oc=5",
@@ -500,46 +500,18 @@
       "fetched_at": "2026-12-21 00:55"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yOFFfbkZDZFUwcnhieUpNejBDZ2JqeTVtOF94M0hKVmVPMVliZ3lnbnZlUlpkaHc4R21uVE9UcWlHRXB4Q0wzZ3pZek1OQ3Fm?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4MnJFa2M5djdKV1NHQTRFdFI1dzMwaENvVXRxVnpQRjFWOHNvc3B3Q1F2elY2cFY3c2VKY3hKdTBrTnJselZodUh5VVZQN2ZN?oc=5",
       "source": "聯合新聞網",
       "category": "綜合即時",
-      "title": "尊界V800風波沉冤得雪 曾被網暴「天殘腳」踢爆者懂車帝：唉 - udn",
+      "title": "打臉記憶體價格見頂 調研機構上調明年DRAM漲幅 - UDN",
       "original_title": "",
       "summary": [],
-      "content": "尊界V800風波沉冤得雪 曾被網暴「天殘腳」踢爆者懂車帝：唉\n尊界V800煞車踏板斷裂風波歷時73天，終於迎來官方定論。三部門聯合調查確認，事故主因是制動踏板支架結構強度設計存在問題。當初發布測試影片的內地汽車媒體「懂車帝」測試負責人東門健男，也因調查結果獲得網民聲援，不少人留言「贏了」、「沉冤得雪」，他僅以一個「唉」字回應。\n綜合明報、財經會議圈報導，事件始於10月8日，懂車帝發布測試視頻，三台全新尊界V800在100km/h到靜止的連續緊急制動測試中，剎車踏板支架先後斷裂。視頻一出迅速衝上熱搜，輿論立刻分裂。\n尊界第一時間回應，稱車輛在真實用戶場景中沒有出現同類故障，測試屬於非標準極端工況，同時拿出第三方檢測報告證明踏板靜態載荷達標，3000N加載下未見裂紋。\n爭議發酵的關鍵節點，是10月15日三部門官宣成立聯合調查組。當晚，余承東在朋友圈表態：「正義可能會遲到，但永遠不會缺席！」」這句話，在隨後兩個多月裡被反覆討論。\n調查結果公布後，東門健男成為網民關注焦點。測試影片發布後，他曾遭受大量質疑與網絡攻擊，被嘲諷「天殘腳」、「大力金剛腳」，甚至被指收取競爭對手黑錢、刻意做空江淮汽車。他的社交帳號也已停更兩個月。如今官方通報未對懂車帝測試作出負面認定，網民紛紛留言替他抱不平，稱他承受了不必要的壓力。\n站在終點回望，當初余承東那句「正義可能會遲到，但永遠不會缺席」，如今有了具象的價格標籤。正義到來的同時，企業付出了巨額市值代價，也啟動大規模召回補償。",
-      "url": "https://udn.com/news/story/7332/9951312",
-      "published": "Sun, 20 Dec 2026 06:22:00 GMT",
+      "content": "打臉記憶體價格見頂 調研機構上調明年DRAM漲幅\n近來DRAM現貨價格下滑，但市場研究機構Omdia仍調升明年展望，估計南韓三星電子與SK海力士的主力記憶體產品DRAM，明年價格將年增逾40%，且全球DRAM市場規模將首度突破1兆美元。\n據Omdia 20日發布的最新報告，明年DRAM的平均銷售價格（ASP），估計為每「十億位元」（Gb）2.36美元，較今年的1.67美元漲價40.9%。新數據較該機構9月估計的31.5%增幅，高了9.4個百分點。\nOmdia新分析顯示，雖然出現記憶體榮景觸頂的說法，但實際上DRAM明年或許有更大的價格漲勢。\n以現貨價格交易的DRAM僅占整體市場約10%。其餘DRAM以固定合約價格交易，這類買賣方式是三星電子、SK 海力士、美光（Micron）等記憶體廠與大型科技企業買家簽約，依議定價格交易。\n因此就算DRAM現貨價下挫，只要固定合約價攀高，均價仍會走揚。而且為期三到五年的長期協議（LTA），比重日增，也降低了合約價格的波動性。\n至於DRAM價格將在何時開始反轉向下？Omdia說，時間點將在2028年，估平均售價會降至2.21美元。2029年預測進一步降至1.68美元，2030年走低到1.44美元，跌幅逐年擴大。\n儘管如此，整體DRAM營收在未來一段時間將持續成長。Omdia表示，明年DRAM營收有望首破1兆美元，達到1.1428兆美元，較今年的6,850億美元激增66.8%。到2030年時，DRAM營收預計為1.2748兆美元。由2025年至2030年，每年複合成長率達52.7%。",
+      "url": "https://udn.com/news/story/6811/9951686",
+      "published": "Sun, 20 Dec 2026 09:36:59 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-20 19:43"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMRzdCTmFTZks5Q0JZV0pNNEwtZFdpamV3UU04amRoOW0wWXdRVC1tSjlhbnRqSGtQVUFNeWpYa0VCQ3ZqQ0oyaWxrSE9wQWV10gFWQVVfeXFMTU1pdVRyYlNJNlhMSU95YWlsUS14SWtZZ1o3LUtNbVJXMzRhTTRpbHNyekFoS2o4NDZTRlFPekFJNzEzYXN1TWlVb3hiMC1ZYlFxZDh5MHc?oc=5",
-      "source": "聯合新聞網",
-      "category": "綜合即時",
-      "title": "MLB／狄馬喬高居史上十大紀錄之首 鈴木一朗單季262安另獲肯定 - udn",
-      "original_title": "",
-      "summary": [],
-      "content": "MLB／狄馬喬高居史上十大紀錄之首 鈴木一朗單季262安另獲肯定\n大聯盟官網今天列出史上十大紀錄，洋基隊傳奇球星狄馬喬（Joe DiMaggio）1941年締造的連續56場比賽安打紀錄，被喻為至今仍是體壇最難以追上的成就之一。\n狄馬喬在1941年5月15日到7月16日寫下高難度障礙，官網指出，「洋基快艇」狄馬喬（Joe DiMaggio）在那個夏天兩個輝煌的月份，締造史上最令人驚嘆的連續場次安打紀錄，這段期間打擊率高達4成08，並轟出15支全壘打，深深吸引正處於第二次世界大戰邊緣的美國民眾，至今仍是體壇最偉大成就之一。\n官網列出史上十大紀錄還包括邦茲（Barry Bonds）2001年73轟、邦茲生涯762轟、小瑞普肯（Cal Ripken Jr.）連續出賽2632場、羅斯（Pete Rose）生涯4256支安打、塞揚（Cy Young）生涯511勝、萊恩（Nolan Ryan）生涯5714次奪三振、韓德森（Rickey Henderson）生涯1406次盜壘成功、威廉斯（Ted Williams）1941年打擊率4成06、吉布森（Bob Gibson）1968年防禦率1.12。\n官網也列出其他十項高水準紀錄、值得特別點名肯定的表現，率先提到鈴木一朗2004年破紀錄單季262支安打，以及威爾森（Hack Wilson）1930年191分打點、史坦奈特（Rennie Stennett）1975年單場正規9局比賽7支安打、切斯伯（Jack Chesbro）1904年41勝、韓德森（Rickey Henderson）1982年130次盜壘成功、老塔提斯（Fernando Tatis Sr.）1999年單局兩支滿壘全壘打、萊恩（Nolan Ryan）生涯7場無安打比賽、郝西瑟（Orel Hershiser）1988年連續59局未失分、李維拉（Mariano Rivera）生涯652次救援成功。\n這十項經典紀錄有一項是4人共同保持，就是單場20次奪三振，克萊門斯（Roger Clemens）投過兩場，伍德（Kerry Wood）、強森（Randy Johnson）、薛則（Max Scherzer）各有一場。",
-      "url": "https://udn.com/news/story/6999/9951595",
-      "published": "Sun, 20 Dec 2026 08:30:56 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:55"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40enV6QmliS053YW85aTFUZ09OSDRielZoTHFzSWlXdy1CV1RMcUlXUnVacjNmN21iZ2F5X1hGOHVQbDF2VzJXMG4wOWJYSDhRNTNr0gFYQVVfeXFMUE0yc1M1aU5YZXg0dC1BV3h0RklINVg3UDVTZTA1SUdvdVRaVGxUUUFXR2pNbU84RkV4SzdoTkxxN0RBSHFpYnRoQnFpYnBIcUlBd0VIYy1GQw?oc=5",
-      "source": "聯合新聞網",
-      "category": "綜合即時",
-      "title": "在野16當選縣市議員羈押中…羅智強批司法成綠營武器 稱已做好坐牢準備 - udn",
-      "original_title": "",
-      "summary": [],
-      "content": "在野16當選縣市議員羈押中…羅智強批司法成綠營武器 稱已做好坐牢準備\n國民黨立委羅智強日前預告，若民進黨2028年執政過半，許多人恐怕要到土城相見，並稱自己已做好坐牢準備。羅智強今天再指，25日宣誓就職的地方公職當選人中，有16人仍遭羈押，其中國民黨9人、無黨籍7人，民進黨則是零。他質疑，檢調已淪為民進黨的司法武器，將向法務部提出書面質詢，並反問「今年是16比0，2028年又會是幾比0？」\n羅智強在臉書發文表示，他昨天才說，現在的檢調只辦在野黨、不辦執政黨，中央社隨即刊出13名議員、3名鄉鎮長當選人仍在押的新聞，他看了這16人的黨籍，發現國民黨有9人、無黨籍7人，民進黨則掛零。\n羅智強指出，民主政治最核心的價值就是制衡執政者，因為掌握權力及資源的人才有能力濫權、貪汙舞弊，但如今執政的是民進黨，檢調抓的卻全是非民進黨籍人士；大罷免期間，國民黨從南到北的黨部遭搜索，許多黨職幹部、志工遭約談、羈押及起訴，但他親綠罷團也有瑕疵連署，檢調卻不查不辦。\n羅智強說，國民黨團54位立委中，民進黨立委范雲稱有17人遭司法列案，將近三分之一，反觀民進黨遭司法偵辦的立委卻寥寥可數。他也舉新竹市長高虹安、監察院前秘書長李俊俋助理費案及公務車使用爭議為例，質疑檢調辦案標準不一，甚至涉及光電、疫苗、毒品、詐欺、走私菸等弊案，只要碰到執政黨就無疾而終。\n羅智強表示，2026年大選後，各地朋友向他反映，今年是近年來賄選最嚴重的一年。他質疑，檢調四處查辦賄選，為何賄選反而更加嚴重？答案就在於「辦在野不辦執政」，變相助長賄選歪風。他認為，檢調若成為選舉武器，只要在選前約談、交保甚至羈押民調領先的在野黨候選人，就可能重創其選情，甚至影響地方正副議長選舉，「若在野黨議員因遭羈押無法投票，進而改變議長選舉結果，即便日後獲判無罪，議長選舉難道會重來嗎？」\n羅智強批評，司法介入政治最可怕的地方，就是不必判一個人有罪，只要在關鍵時刻讓其失去自由，就足以改變政治結果；他將向法務部提出書面質詢，要求公布此次九合一選舉各政黨候選人遭檢舉、搜索、約談、聲押、羈押及起訴的完整統計。",
-      "url": "https://udn.com/news/story/125082/9951047",
-      "published": "Sun, 20 Dec 2026 04:48:14 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 13:56"
+      "fetched_at": "2026-12-21 04:28"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12SXZ1Q2tMMTdzcG91VWZNeDNabkNndHJ6QVo0N29MM0VVYVZXdFBTVG1sMXUwLS1GVG10NXFhNVk1cjJKZXpUV3JNSE9aY0Nf?oc=5",
@@ -570,6 +542,34 @@
       "fetched_at": "2026-12-20 19:43"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkd21iamZXemZPbFRtamcwb2t0a1ppRm03bW1peUdnR1JobUpFSVVhbEVoQjZXSXRoc2FkY3VhMzdVSHh2WlBSWDNic1V1cVFx0gFWQVVfeXFMUG1RTkVReWFnVVNUeEI0c3E2bzdEVkRSVkpLU2RQYWRGaUVpcjUzWW95YVRQVExiQUpaS2xUem8yRTZEcURYU2QtdVF2d01WX2l4TFNOeFE?oc=5",
+      "source": "聯合新聞網",
+      "category": "綜合即時",
+      "title": "1219隨機攻擊案周年…民眾獻花悼念勇者余家昶遭收走 北捷回應了 - UDN",
+      "original_title": "",
+      "summary": [],
+      "content": "1219隨機攻擊案周年…民眾獻花悼念勇者余家昶遭收走 北捷回應了\n北捷隨機攻擊事件釀3死，包含捷運台北車站見義勇為殉難的余家昶。今天是事發一周年，不少民眾特地到事發地捷運台北車站的紀念碑獻花悼念，卻被台北捷運公司收走，引發輿論，有人直呼「這行為很無情。」北捷回應，已指示立即擺放回原處，尊重民眾紀念表達方式。\n余家昶2025年12月19日傍晚在捷運台北車站，面對隨機攻擊事件挺身而出，奮力阻止犯案者引燃更多爆裂物，使現場眾多旅客免於更大傷亡。余有因此遭受致命攻擊，不幸罹難。\n北捷為感念余家昶去年12月19日捨己救人的崇高精神，今年1月在捷運台北車站B1層通往M8出口的通道牆面，設置永久紀念牌，表達對他最深的敬意與懷念。紀念牌材質以不鏽鋼設計製作，象徵余先生永垂不朽的精神。\n隨機攻擊事件今滿周年，有民眾在Threads發文提到，一名婦人前來獻花致意，不久後花束就遭北捷人員收走，也有不少人路過停下閉目哀悼。婦人獻花完還在旁邊停留，一個不注意花束就被快速撿走了，自己全程目睹她露出訝異的表情。\n前往致意的民眾點名北捷，悼念余先生是違法的嗎？也認為，有些人要一直記得，才有人知道他們在世界上活過，活著的人只能以花致意。\n另一名民眾上午也有去致意，結果只是去旁邊星巴克買杯咖啡，買完就不見他的花；目擊民眾說，這位民眾離開後，花束馬上就被收走了。\n有民眾質疑北捷，這些花束被移往何處？為何不能給予民眾合理的悼念時間？公共悼念不只是個人情感的表達，更是公民社會保存集體記憶的方式。其他人認為，若僅以維護動線為由，難道在週年追思的這一天，連提供一個讓市民表達心意的暫時空間或妥善引導都做不到嗎？也有民眾觀察，今天M8來往的人很多，建議還是快速拍照就離開。\n台北捷運公司回應，車站人員發現後花束後，考量恐影響通行，確實曾移至詢問處並回報；經請示討論處理情形後，即依指示立即擺放回原處，捷運公司尊重民眾紀念表達方式，並對余家昶先生英勇事蹟表達敬佩之意。此為民眾自發性活動，若花束過多而影響通行，將會視狀況處理。",
+      "url": "https://udn.com/news/story/6656/9950547",
+      "published": "Sat, 19 Dec 2026 09:52:52 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90UUkwcWJzSy0tSVNYU09kY2hjeHV6SncxMTRtSGxHUG1NYk9fbkxXbTNrLUktNzdMd2dtMVNVQlYwSTRSRjhSMmlUWUZVaHZZbUww0gFYQVVfeXFMT0lFajdad0tuMGctbThVYkVQTWtuVkdKc0pRV2U4VVQ4OTU0UFp1TnYybGQxdzR5enB0c3dscHpHWmNSVEdBVXdHcncxbW1zQU9HV1QySVlQYQ?oc=5",
+      "source": "聯合新聞網",
+      "category": "綜合即時",
+      "title": "美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」 - udn",
+      "original_title": "",
+      "summary": [],
+      "content": "美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」\n美國總統川普稱，若美國對輝達執行長黃仁勳太苛刻，恐把這名AI科技天才推向中國大陸。彭博指出，類似情況早有歷史先例，被譽為「中國航太之父」的錢學森，1955年因美國國內的反共浪潮遭到驅逐，返抵中國後成為發展太空及核武計畫的關鍵人物。如今，黃仁勳醜聞在美國國會掀起新一波反中浪潮，彭博警告，華府若未經審慎考量便採取行動，恐重蹈歷史覆轍，傷及美國自身利益。\n錢學森是20世紀中葉的頂尖航太工程師，也是美國噴射推進實驗室（JPL）的創始團隊成員之一。這座位於加州的研究中心曾打造美國第一顆人造衛星，如今隸屬美國國家航空暨太空總署（NASA）。\n然而，錢學森在聯邦參議員麥卡錫（Joseph McCarthy）掀起的反共浪潮下成為打擊對象，1950年遭美國政府撤銷安全許可並軟禁，直到1955年9月才遭驅逐出境。根據美國海軍學會記載，錢學森返回中國後，在中國太空及核武計畫的發展中扮演關鍵角色。時任美國海軍部長金博爾（Dan Kimball）曾痛批：「這是我們國家做過最愚蠢的事。他跟我一樣不是共產黨員，而我們卻逼他離開。」\n彭博指出，姑且不論黃仁勳事件本身，歷史經驗顯示，華府一旦受到特定政治氛圍左右，便可能採取適得其反的行動。1940至1950年代，美國對任何同情社會主義的跡象都極為敏感；如今，一股強大的反中浪潮正在美國成形。\n彭博分析，黃仁勳12月接連出席國會聽證會，意外促成原本高度對立的美國國會凝聚共識，共和、民主兩黨議員的不滿正加速推動一系列對中強硬法案。\n政治風險顧問公司Teneo中國政治風險分析師維爾道（Gabriel Wildau）指出，黃仁勳醜聞已改變華府出口管制議題的政治格局，但若美國通過新的嚴格管制措施，中國「幾乎肯定」會採取報復行動。\n懷爾道表示，北京可能鎖定美國擴建AI資料中心所需的關鍵設備光收發模組（optical transceivers）祭出限制。彭博指出，美國聯邦通訊委員會（FCC）今年稍早正是考量到這項風險，未對這類設備祭出限制。\n彭博認為，這類潛在的報復行動應提醒美國國會，欠缺周全考量的管制措施可能反過來傷害美國，而比科技產品更重要的恐怕是人才。\n彭博也點出川普政策的矛盾之處。川普一方面呼籲美國留住出生於台灣的黃仁勳，另一方面卻大幅收緊移民政策。川普第一個總統任期內推動、鎖定涉嫌經濟間諜活動的華裔科學家及學者的「中國行動計畫」，未查獲多少間諜，卻留下寒蟬效應。與此同時，北京正積極透過各項優惠措施招攬海外科技人才。\n彭博直言，美國長期受惠於外籍人才，黃仁勳正是最佳例證。對華府而言，設法扭轉過去幾年的反移民政策，或許比研擬新的出口管制措施更為重要。",
+      "url": "https://udn.com/news/story/125066/9951290",
+      "published": "Sun, 20 Dec 2026 04:03:44 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKYW9VZ3p6OGxvbkpmYV9UM2MzRWw1SkNKZW5fM3NyeDdhNDZIdndIUmFnVjBUVVpFR0tXZWN3Zk9BLTVnb3VxN0pmUUxxT0R5dW53VF94azNBZTV0T1HSAUtBVV95cUxQSTl4eEs3UVJLQ21FZXB5Q2VTWUVMek1Vd19PMTVicFNoVE1zYWVQWHZXSnZBcHVLcWpkM1JjZUhyRXlEaFM3RGY0MW8?oc=5",
       "source": "ETtoday 新聞雲",
       "category": "綜合即時",
@@ -582,6 +582,20 @@
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-20 19:43"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjWUdoLTBIWmxkREdkSEQ1M3hEeS1KRXV4ZTAwRFUzZ19FWThEcXJ6djF4bllZUWxRSWYyc3E4LTEyT08tczVmWlNBX3ZYT0tZX0VGbjJjZw?oc=5",
+      "source": "ETtoday 新聞雲",
+      "category": "綜合即時",
+      "title": "ETtoday新聞雲 | Today is my day - ETtoday新聞雲",
+      "original_title": "",
+      "summary": [],
+      "content": "ETtoday新聞雲 | Today is my day  ETtoday新聞雲",
+      "url": "https://www.ettoday.net/news/20121009/112332",
+      "published": "Sun, 20 Dec 2026 05:16:11 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uR2tlQ2ZRY050cGNfRFJ5Z05sRGt4TzFVemlmdElhM2Q4aUFPVFlXWnAyUU1DY0ZITjNrUVNRT2IwWW1YM0hBd3NCeEQ2OTMxNDlMSUtJMDRFTDFrU0HSAUtBVV95cUxQY3RlVjZoWlJRLWlQSTV0ZXZpSlpsNGJmcnAzUFBhM2JBdDYxWTJrdERQTDBtNE1GUGxqczhHaHdyaDJDVlRPd25FTFE?oc=5",
@@ -609,7 +623,7 @@
       "published": "Sat, 19 Dec 2026 11:22:15 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1UFJMYTVjMkZSbU1TN1V3WkpyQzd4TUMwZnJzcFlaN2o2OXhaeFRjRnRRMG5vZmw3R0xfMmlFd19lUjh2VE1jNGNNb3JydGRfazRUT0FTTFcxamVmS1HSAUtBVV95cUxOaGhGd3ZLdm1LV2N3QVVreGdFM3FDTDVrNWpTNjZTVWJjS25IYWh2cUpfRmROY3lFRjcwOVVfQ2FEVnRRU2VoM3M2V0E?oc=5",
@@ -626,6 +640,34 @@
       "fetched_at": "2026-12-20 13:56"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fblNuNkJZSnY0RGlPOERIVU5Wc0tBamUxaElOaWV0TFFsMTg5bVRyUEs4dDBUTm1XV1otNmg4RXhPVkxvT3oydUs4Z2lpSU5IaXBSSjRSWlYtMjlEVnlLNGdIaldjUQ?oc=5",
+      "source": "ETtoday 新聞雲",
+      "category": "綜合即時",
+      "title": "新聞總覽 - ETtoday新聞雲",
+      "original_title": "",
+      "summary": [],
+      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
+      "url": "https://www.ettoday.net/news/news-list-2026-12-21-0.htm",
+      "published": "Sun, 20 Dec 2026 16:00:41 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqX1lvMWcwUlBoa3V6TmFPVXRLOThPN1hIdGRraXpNdkJzUy1IV01pazJ0cFF3ajZVbzVsSi1PejlKZnR0ZlFFU2pJSnAwcllXRGFsSkU2dHlYQS1wMm9jZ3BmQXUzQ0phSEEyV0gyQ25DeTVNcndUcUdB0gGHAUFVX3lxTE40ZnlZRk5rSWhCczJpSzVLcDJwd25PNTFxVVBEMlVFQURnQnFkRFY1clBTZExTMkdBcTlRVlRIanlLNjRvRFp5VzlBcG9xYzRvdVhva2R3ZkxFWjhkRWZiLVZYWmdqVFFKYnBPalFiSEdQTGZKRWtsbzU3c1N3NXFUR0Vjb2JhSQ?oc=5",
+      "source": "ETtoday 新聞雲",
+      "category": "綜合即時",
+      "title": "Toyz大放閃！曬合照篠崎泫「三生有幸」　粉絲超鬧：無獄警發文 - ETtoday新聞雲",
+      "original_title": "",
+      "summary": [],
+      "content": "網紅Toyz（劉偉健）因販售大麻菸彈服刑2年半，3日假釋後遭遣返回港，15日首度開直播談獄中生活與近況。被問及是否會再回台，他說許多事已不執著，最放不下交往3年多的女友篠崎泫，並感嘆兩人開始異地戀「真的累」。他17日則突然貼出和女友合照，配上超簡單4字「三生有幸」大放閃，吸引粉絲熱論。\n2026-11-18 09:05\n香港網紅Toyz因販售大麻菸彈服刑2年半，3日假釋後遭遣返回港，15日首度開直播談獄中生活與近況，人數飆破14萬人，許多網友留言，歡迎他回來，直播約2小時就收到超過36萬元抖內，下播後抖內金額持續增加，至今已高達39萬元。網友驚呼，「比他在監獄兩年半的薪水還要高！」\n2026-11-16 11:06\n網紅Toyz（劉偉健）因販毒遭判刑4年2個月，在服刑約2年半獲准假釋，被驅逐出境回港。Toyz今（15）日在Instagram宣布，將於今晚8點開啟直播，YouTube頻道也同步釋出名為「點名」的直播預告，背景還有黃仁勳的照片，消息一出立刻吸引大量粉絲關注，「終於等到了」、「真正的流量鬼才來了」。\n2026-11-15 11:58\n知名實況主Toyz（劉偉健）因販賣大麻菸彈遭判刑4年2個月，服刑約2年半後獲准假釋，昨（3日）遭強制出境返回香港。才剛恢復自由身，他便在Threads寫下「報數」二字，引發大批粉絲關注，更被發現已取消IG入獄告別貼文的置頂設定，讓外界猜測他是否準備重返直播圈。而先前與他傳出登記結婚的女星篠崎泫，也因遲遲未對此事表態，遭網友質疑是否正在觀望風向，沒想到她罕見現身留言區，親自回應了。\n2026-11-04 18:31\n因販賣大麻菸彈在2024年5月經法院判處4年2月入獄的香港網紅劉偉健（Toyz），台中高分院10月20日裁定假釋，檢察官則下令以驅逐出境代替保護管束，出境作業交給移民署中區事務大隊所轄彰化縣專勤隊辦理，彰化縣專勤隊3日上午8點派員到彰化監獄押解Toyz出監，並帶他到機場辦理強制出境，劉男在13時10分搭機離台返港，知情人士透露，劉偉健在台犯下販售毒品重罪，未來若要依規定申請入境來台發展恐有難度。\n2026-11-03 16:43",
+      "url": "https://www.ettoday.net/news/tag/%E5%81%87%E9%87%8B%E8%BF%94%E6%B8%AF/",
+      "published": "Sun, 20 Dec 2026 15:25:10 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tX2JGWjd2WWFULWtlaTF1OUprZC1hZlhEM3RxOC1NVXFkd3Nfd0NTbHRYY2NtUGZjNWJQX2o4R0Fqa0s2bHNBWXNPRmpIbnZpVC1jclZxRTN3c3R0bHfSAUtBVV95cUxNYVZpeE9BYjBBcVdUNGdtS2JtOVkzWjh4U1VvR0VjSF9nRk5meHpTdjE1cnZkWTdHR1VSTmVLcFEySEVHSnBTcXRuUlE?oc=5",
       "source": "ETtoday 新聞雲",
       "category": "綜合即時",
@@ -638,20 +680,6 @@
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-19 21:53"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Wm41WTVlQy1WTE05MDdZWmtqbk1CZ1UwR3R4VFFxdGU1bERPWFhHN1RFYy1GRDluTjlBeW1TTFI0eE01UTVfWG1ENVpuRTZSWEhuUWdvVW4zVC1qSzllNU43X3hyZw?oc=5",
-      "source": "ETtoday 新聞雲",
-      "category": "綜合即時",
-      "title": "新聞總覽 - ETtoday新聞雲",
-      "original_title": "",
-      "summary": [],
-      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://www.ettoday.net/news/news-list-2026-12-21-1.htm",
-      "published": "Sun, 20 Dec 2026 16:40:59 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:55"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kNWdvbW1ITTNncVFpRDdONVF4R0JhdVliSFJoNElJd0lydGFwaUQ3RF8zUW1Udmg2aFhNYV92cDV3MFduWi1peUhzcTYwVUVQYU16cjZySGNyN1JydlHSAUtBVV95cUxNOWNhNEd3WDQ4R2JNNXZpX2FyaUw4QS1YRndOam51TEcxbUc3cnJ5UHRDc1czeGN4WE9HMExTWU02cXNXTGduOEpfZmc?oc=5",
@@ -668,20 +696,6 @@
       "fetched_at": "2026-12-21 00:55"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mU0tXelVXeV9ZTWQwdkUwME5tME11Vm9Jb3YtQ0J6NjQ3U2FVY0tDSHJHbm9fLWZvZkdVQnIxLWlxUzQwaUhCOGJGdUlqZXgzMDN0Y0hWei1zcWp1RTVoMVljUHY3Zw?oc=5",
-      "source": "ETtoday 新聞雲",
-      "category": "綜合即時",
-      "title": "新聞總覽 - ETtoday新聞雲",
-      "original_title": "",
-      "summary": [],
-      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://www.ettoday.net/news/news-list-2026-12-20-1.htm",
-      "published": "Sat, 19 Dec 2026 16:00:34 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:55"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XeVBCcGp0OV9mWnFQdHRraTVEOElMX2RvZmJoY0FkX2RNYzJhRTBuMlhzQnhIOU9MNEF1X3BqUmtFODNEbk9oUy05bDhteW_SAVxBVV95cUxNekoweEdvTDFqdGlnZFZqYjlsZ0I3UEVwUEpCNnN0bjFEOHdSVnFCUzk5TEJBeWI4UHN2X1pXM3JQQzdzOG9kMGZYNjF1dnVRbzFic09scDIxLVRjNg?oc=5",
       "source": "ETtoday 新聞雲",
       "category": "綜合即時",
@@ -694,20 +708,6 @@
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-21 00:55"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oS2Z5S1d6LVc2dEtsUjVkZGxSUEx6RThRYi1OeU5kYXRYdUkzX3F2S09EazFaQzdESDZpRnVJMERxNjJ2eVNGVE5BZ19PNkhpbHc4Ym80alJ3V3FhWVFuZk82NjhRazlzQ2Flb0Fn0gF7QVVfeXFMUDRwenZ3VHBrV2RlZVpldElFOG1DNXR1bEhZazJfazcyVHZ1Q1d5c2t1WENxRkJVQnNRZEtuNmxjbk1MaHM5ZGFDWENnRi1vSm5oUHRGbFZ4aW5udTlvTVhfWXd1VS1XMnc4RHZrSkl6eGo4SEI3SmlTQUxN?oc=5",
-      "source": "ETtoday 新聞雲",
-      "category": "綜合即時",
-      "title": "才性侵女學生判1年半！大咖音樂教父又自爆酒駕黑歷史全被挖 - ETtoday新聞雲",
-      "original_title": "",
-      "summary": [],
-      "content": "南韓63歲已婚「音樂劇教父」南京柱爆出涉嫌利用教授身分及社會影響力性侵女學生，遭法院判處有期徒刑1年6個月，沒想到案件審理期間又意外爆出酒駕。他在法庭上坦承案發時曾喝酒，檢方更公開監視器畫面，拍下他事後親自開車離開工作室的過程，過去多次酒駕、無照駕駛紀錄也跟著被挖出。\n2026-12-03 11:54\n南韓「音樂劇教父」南京柱（又譯：南慶周）涉嫌以社會影響力、利用教授職權性侵徒弟，他雖全面否認性侵罪嫌，但法院一審1日結果出爐，他被判入獄1年半，接受40小時性教育治療課程，3年內不得在與兒童、青少年有關的機構任職。他犯下惡行震撼全韓，但妻女在法庭上替他求情，交出請願書透露，南京柱連遺書都寫好了，「跪在我和女兒面前請求原諒」，盼法官寬恕。\n2026-12-01 17:10\n南韓「音樂劇教父」南京柱（又譯：南慶周）2025年對女徒弟伸出魔爪性侵，他否認犯案並主張無罪，然而隨著國審法庭上內容曝光，他雖矢口否認犯案，但國民法官一致認爲「有罪」，一審判決於1日出爐，他遭處以1年半有期徒刑，接受40小時性教育治療課程，3年內不得在與兒童、青少年有關的機構任職。另外，《驅魔麵館》劉俊相過去曾為他求情，1日也緊急切割「沒有更慎重地了解案件，是我的失責。」\n2026-12-01 11:46\n南韓63歲已婚「音樂劇教父」南京柱爆出涉嫌利用教授身分及社會影響力性侵女學生，遭檢方起訴。案件27日首度進行國民參與審判。沒想到庭上公開的監視器畫面中，竟拍到南京柱與女學生A女擁抱、親吻的畫面，對此南京柱卻表示兩人是「浪漫又親密的男女關係」，引發關注。\n2026-11-27 20:08\n南韓63歲「音樂劇教父」南京柱3月爆出涉嫌利用教授身分及社會影響力性侵女學生，遭檢方起訴。今（27日）案件進入審判，庭上不僅播放案發前後的監視器畫面，還公開被害人事後與友人通話的錄音檔，她在電話中哭著表示：「我明明說不喜歡」、「我真的說了不要」，引發譁然。\n2026-11-27 15:47",
-      "url": "https://www.ettoday.net/news/tag/%E5%8D%97%E4%BA%AC%E6%9F%B1/",
-      "published": "Sat, 19 Dec 2026 19:24:13 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 05:54"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rVklDMkR6SjJlZk1SWkEtLUdhXzROWlVmVHl1RzdGT0liYkRSOXJUcU0wc0locVJPVjQxdzFEZThudnhnZTlfYzRSNGszRDA?oc=5",
@@ -738,6 +738,20 @@
       "fetched_at": "2026-12-20 13:56"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56UkJDdGEwQ2N3ZGQ2cE1LdDJLOHc4aGwwNHh6VmFob3dIcXRNZG9jSXh3MHR5LVBSM2dfUUlkYjU5OGdoQjQ3WWxVZWE4QQ?oc=5",
+      "source": "TVBS 新聞網",
+      "category": "綜合即時",
+      "title": "影音／侵權來函 ！ 台南車站鋼琴「限演危機」 網：只能彈兩隻老虎？ - TVBS新聞",
+      "original_title": "",
+      "summary": [],
+      "content": "台南車站鋼琴爆紅，吸引不少旅客即興演奏，還被網友封為「台南國家音樂廳」，近日卻因歌曲授權問題引發討論。中華音樂著作權協會發函提醒站方，彈奏流行歌曲可能涉及侵權疑慮，車站也設置告示，請民眾演奏前自行確認已取得授權。消息曝光後，網友忍不住問：「難道只能彈兩隻老虎嗎？」站方則表示，相關提醒出現後，鋼琴使用次數已相對減少。\n這架設置在台南車站的鋼琴，過去經常吸引大小旅客駐足，無論小朋友或家長，都有人上前小試身手，琴聲也讓其他民眾停下腳步聆聽。不過，台南火車站站長吳文傑表示，中華音樂著作權協會近日寄來正式函文，提醒演奏流行歌曲可能有觸犯著作權法的疑慮，讓這處受到旅客喜愛的演奏空間，面臨曲目授權問題。\n距離鋼琴不到一公尺處，如今可見提醒告示，內容指出，為尊重智慧財產權，請民眾彈奏前務必自行確認已取得授權。一名彈琴民眾坦言，先前沒有注意到這個問題，之後會盡量避免，若未來不能彈奏，會覺得很可惜。另有旅客認為，只要沒有涉及營利，應該就能演奏，也對可能限制彈琴一事表達惋惜。\n相關消息在網路上引起熱議，有人打趣，未來難道只能彈古典名曲或〈兩隻老虎〉，也有人質疑，若在家練琴的聲音傳到電梯等公共空間，是否也得購買授權；還有網友拿公園、廣場播放音樂跳舞的情況比較，對公共空間使用音樂的授權界線提出疑問。從旅客即興彈琴到網友討論，這架鋼琴也讓音樂著作權議題受到關注。\n對此，律師李茂增指出，若演奏的是受著作權保護的歌曲，可能涉及《著作權法》第92條公開演出的相關規定，建議以不受著作權保護的曲目為限。中華音樂著作權協會創立於1999年，主要替詞曲創作者統一處理授權事宜，管理範圍包括公開演出、公開播送及公開傳輸。這次發函提醒，讓部分民眾開始留意曲目授權，也引發對車站鋼琴使用方式的不同看法。",
+      "url": "https://news.tvbs.com.tw/life/4068000",
+      "published": "Sun, 20 Dec 2026 08:48:00 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yRVBoTEIzMnRhX3NQNEdZRkxZajhnaWQ3aW9Rc3UzYWFFdlVaeUJxRW9ZWlBUZDdQU2NYSzdRX3BzVXV5VF9FN1RoQkdiZDg?oc=5",
       "source": "TVBS 新聞網",
       "category": "綜合即時",
@@ -766,20 +780,6 @@
       "fetched_at": "2026-12-21 00:55"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2a0gyRkxUem02RDFVcFVvTUVGdWpEOHhjVjBIaU43UVAtY1E4RmpkYk5ET1FoZzhDdWdOTkd3NjNMMkFSd0c4VlZnamo1Q1htLVFCMDl3?oc=5",
-      "source": "TVBS 新聞網",
-      "category": "綜合即時",
-      "title": "華碩董作尾牙前受訪 出軌風波力挺黃仁勳｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網 - TVBS新聞",
-      "original_title": "",
-      "summary": [],
-      "content": "2026 © TVBS Media Inc. All Rights Reserved. 台北市內湖區瑞光路451號 | 聯利媒體股份有限公司",
-      "url": "https://news.tvbs.com.tw/videos/StAs1nv4gOU",
-      "published": "Sun, 20 Dec 2026 13:47:27 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:55"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DcERqZm5aQTR6YTd4VTBqeWNuNFFBVHRwb2JMSUV1OUo3ZjFLSVBNemZsdVlMRUhUU1dBTnB2TFV2VXV6RGxJOWwyU0pTYjJVcjBkRWpUU0FlNkphNUlpaVlTNExxVHhJWmp4eTI3ZGJ4S3FP?oc=5",
       "source": "TVBS 新聞網",
       "category": "綜合即時",
@@ -789,6 +789,20 @@
       "content": "2026 © TVBS Media Inc. All Rights Reserved. 台北市內湖區瑞光路451號 | 聯利媒體股份有限公司",
       "url": "https://news.tvbs.com.tw/videos/qLmw5fNJ-AI?playlist=PLRQdwxcnvmEk",
       "published": "Sun, 20 Dec 2026 00:13:30 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 00:55"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2a0gyRkxUem02RDFVcFVvTUVGdWpEOHhjVjBIaU43UVAtY1E4RmpkYk5ET1FoZzhDdWdOTkd3NjNMMkFSd0c4VlZnamo1Q1htLVFCMDl3?oc=5",
+      "source": "TVBS 新聞網",
+      "category": "綜合即時",
+      "title": "華碩董作尾牙前受訪 出軌風波力挺黃仁勳｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網 - TVBS新聞",
+      "original_title": "",
+      "summary": [],
+      "content": "2026 © TVBS Media Inc. All Rights Reserved. 台北市內湖區瑞光路451號 | 聯利媒體股份有限公司",
+      "url": "https://news.tvbs.com.tw/videos/StAs1nv4gOU",
+      "published": "Sun, 20 Dec 2026 13:47:27 GMT",
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-21 00:55"
@@ -836,20 +850,6 @@
       "fetched_at": "2026-12-20 19:43"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wZExWVHVPSTNsWVFkZU9KbXZOZU9RR3pSSkxUQVRVS3ZmbkxMUkxWMVhsOVM1NjU0a3VBaWpDd2dzdEpSUng0RDBzcE0wWlFISDFhLU5B?oc=5",
-      "source": "TVBS 新聞網",
-      "category": "綜合即時",
-      "title": "以國爆發反政府示威 規模大! 縱火癱瘓交通｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網 - TVBS新聞",
-      "original_title": "",
-      "summary": [],
-      "content": "2026 © TVBS Media Inc. All Rights Reserved. 台北市內湖區瑞光路451號 | 聯利媒體股份有限公司",
-      "url": "https://news.tvbs.com.tw/videos/Q3ALDwsTTVE",
-      "published": "Sun, 20 Dec 2026 00:45:31 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 13:56"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xV2QzaVlzNjZKMXE4SXJDQ2dHRlJSLWx4NU5hZ3ZWWW5RMWdQV1VaaHRaTVJxWkctTjZOMXp3QXFQX1RVR1JLRdIBTEFVX3lxTE5zbjB1RVVLMFVEVGlfcE95V1lYOFRuSDUyTE5Qc2ZVSURpMUY4UHhYb2RqNW0wT2pRVXVNaWtKZk9HTmp5cTVnb2tVYWQ?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
@@ -878,116 +878,116 @@
       "fetched_at": "2026-12-20 13:56"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82QUdSZkFXWVdnQ0xKZElvbkJCZmI0dkE4UkIwcXRmY0R5Z3lseXAtaVRrSURtVm1mVTJhMEdXeU1BZkl6cmJISQ?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpU21JdlBOb1NPeGt0bzRYUUs2Mjc3S0pwUTRETjg5Q0lZZDZCbHJsb3Vmb2hZLWhuMGRJRlFvWUhnRmlNMWg1SA?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
-      "title": "宗教權勢相關報導 - 三立新聞網SETN.com",
+      "title": "DanielSparks魏哲家相關報導 - 三立新聞",
       "original_title": "",
       "summary": [],
-      "content": "色胚佛堂講師猥褻女信徒辯「按摩推拿」\n新北市一名佛堂講師阿德（化名）利用他的身分，在2022年間先後2次在車內對一名女信徒阿春（化名）解開上衣猥褻，還觸碰阿春多個私密部位，並侵犯得逞。阿春因害怕阿德講師地位不敢反抗，但事發不久後，她仍向友人訴說遭遇，全案才曝光。而阿德到案後辯稱是為了替阿春按摩、緩解不適，但法院審理認定，他利用宗教權勢侵犯信徒，因此依利用權勢猥褻罪判處7個月及5個月有期徒刑，其中5個月部分可易科罰金。\n1小時前",
-      "url": "https://www.setn.com/klist/812272",
-      "published": "Sun, 20 Dec 2026 15:20:17 GMT",
+      "content": "台積電不香了？ADR最慘恐跌破300美元\n台積電近期營收與獲利表現強勁，但ADR股價自高點回檔。分析師指出，儘管目前本益比約18倍不算貴，且預期3年後ADR有望上看450美元，但最大隱憂在於AI支出未來可能降溫及海外廠成本拉低毛利率。在悲觀情境下，股價恐面臨跌破300美元風險，因此建議投資人審慎評估報酬風險比。\n1小時前",
+      "url": "https://www.setn.com/klist/811414",
+      "published": "Sun, 20 Dec 2026 19:10:49 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12QlYwMnVneWdUclR2b2EtZnV3SUIxc09QWkNDMWJITGM1WnZHUzM2ZEJ6OGNkR2Vfcy1PeVdXSUU0dEM2VFc2Rw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqSmpfUHdLanNUdXZHd1loWDIzbmFZUjdjdjE0OXZCZGNfNUpKVTJrN0J5MU11ZVFpNHRJUVVGdnFpVm9WNC1DOQ?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
-      "title": "誘拐少女相關報導 - 三立新聞網SETN.com",
+      "title": "IC轉單相關報導 - 三立新聞",
       "original_title": "",
       "summary": [],
-      "content": "日本又傳少女誘拐！29歲男帶走女網友\n日本又傳未成年少女遭誘拐！日本岩手縣警方指出，1名住在名古屋的29歲男子涉嫌帶走1名居住在岩手縣的10多歲少女，兩人透過社群媒體認識，少女被帶走後，家屬急報警，所幸少女並未受傷。\n1小時前",
-      "url": "https://www.setn.com/klist/812277",
-      "published": "Sun, 20 Dec 2026 15:27:40 GMT",
+      "content": "這大廠上AI光通訊列車　明年EPS衝10.5元\n封測廠頎邦受惠AI高速光通訊與美系手機備貨潮，第3季獲利優於預期。展望未來，除第4季營收持穩且光通訊動能延續外，法人更看好2027年1.6T光通訊市場擴張、薄膜鈮酸鋰量產及韓系轉單效益發酵，推升光通訊營收占比上看兩成，全年每股純益預估達10.5元，營運成長動能十分強勁。\n2小時前",
+      "url": "https://www.setn.com/klist/811689",
+      "published": "Sun, 20 Dec 2026 18:00:13 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wamkyMG0xZTV4Z2VoLUdkSVVDbklVQjZQeW1VdzNGWGMyTXc2TDh3TzBTSXN5NlVLUzNwMklqdkRGTnZKa1dvWg?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQUzBmcWxVQjFNVlFwaEZmcWVxQnBQXzg1Q3d5OEU1VERTY29HQnRZZG1IdVlIbHp2U1MxQ0YxS1Nxc3NWSG52Uw?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
-      "title": "整理格局相關報導 - 三立新聞網SETN.com",
+      "title": "抗震股相關報導 - 三立新聞",
       "original_title": "",
       "summary": [],
-      "content": "台股能否站上40K？　明開盤前3風險\n美股受AI投資疑慮減輕影響連續三天強彈，道瓊與標普指數皆墨。台股週五則開高震盪。法人指出短線跌深反彈格局雖有望延續，但上檔下降趨勢線壓力沉重，成交量須逐步放大才有機會突破弱勢整理。盤面結構以電子權值股與IC設計、機器人等族群較有表現，金融與部分傳產則維持弱勢整理。\n2小時前",
-      "url": "https://www.setn.com/klist/811950",
-      "published": "Sun, 20 Dec 2026 14:58:09 GMT",
+      "content": "台股強弱勢股一次看！法人聯手買超這4檔\n台股上周盤中跌破35000點後強勢反彈，單周大漲1622.99點！鑫永洋、系微等資安股領漲，PCB、記憶體遭調節，廣達、緯創、華航、凱基金4檔法人關注股曝光。（記者唐家興）\n2小時前",
+      "url": "https://www.setn.com/klist/812305",
+      "published": "Sun, 20 Dec 2026 18:03:23 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:55"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05RDh5MHY4Rmx6QTB3MUdzbGFualpaNXFpVlpNQ0F2WVpjQzVBQ0JIcVB6bmJETXpkWVYxRUNid3llRzVsRS1JRA?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlWlRZLURfUEpqTmh1UzFiQTY1c2N1NVNObms5SDhHVFN0cGZtVWstMGlZT0hLZ2Y2Y205N3ZCdzVhZDRpU2NsaA?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
-      "title": "閃婚騙局相關報導 - 三立新聞網SETN.com",
+      "title": "KY營收相關報導 - 三立新聞網SETN.com",
       "original_title": "",
       "summary": [],
-      "content": "新娘住2晚閃人　男驚覺是第8任丈夫\n山東38歲張姓男子急婚，透過媒人借高利貸籌措巨額聘金，與貴州陳姓女子閃電登記結婚，未料新娘僅同住2晚便人間蒸發。法院調查驚揭，陳女近三年內竟有高達8次結婚登記紀錄，且曾因詐欺罪入獄，懷疑涉及惡意騙婚。雖然陳女主動訴請離婚並辯稱歷任丈夫有家暴或外遇，法院仍認定其行為涉嫌重大詐欺，當場駁回離婚訴訟，並將全案移送警方偵辦。\n1小時前",
-      "url": "https://www.setn.com/klist/812268",
-      "published": "Sun, 20 Dec 2026 15:12:19 GMT",
+      "content": "這大廠Q4毛利率估28%　目標價上看615元\nPCB龍頭廠臻鼎-KY公布11月營收257.45億元，年增42%，稅後純益暴增201%至23.74億元，EPS達2.1元。受惠AI伺服器、光模組與IC載板三大成長引擎驅動，法人預估第四季營收將挑戰歷史新高，全年獲利翻倍成長。展望後市，高階AI產品導入與IC載板漲價效應將推升毛利率，中長期業績目標有望提前在2028年達標，投顧給予買進評級。\n2小時前",
+      "url": "https://www.setn.com/klist/811667",
+      "published": "Sun, 20 Dec 2026 17:30:39 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNQzlkWm4wUTYzTDNyaFRWYmdLckdxMU9mQVpYMGVyWXA5bnlrRzktc216dHdIbWxBb2tSc1dMOU1fcXZ4Qk5Mdw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51Y2h3cm9GY0IyN2czSWFxeF9ub0Nhdktud1VqWHQ3Z1RIUmpCQWNwQTQyZWRCaXJoQV92R01XQWN3S2s3a1pPeA?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
-      "title": "視力惡化相關報導 - 三立新聞網SETN.com",
+      "title": "戈蘭相關報導 - 三立新聞網SETN.com",
       "original_title": "",
       "summary": [],
-      "content": "長輩沉迷AI短劇　王必勝示警：增失智風險\nAI短劇近期在網路爆紅，前衛福部政務次長王必勝發文示警，指其誇張且模板化的劇情讓人欲罷不能，並點出過度沉迷恐造成破壞睡眠、加速視力老化、引發肌少症與提高失智風險等4大健康危害。醫師呼籲長輩追劇應掌握半小時休息原則，避免減少真實人際互動而影響心理健康。\n3小時前",
-      "url": "https://www.setn.com/klist/629753",
-      "published": "Sun, 20 Dec 2026 13:45:06 GMT",
+      "content": "以色列爆示威衝突　新總理批已跨越紅線\n以色列政權更迭後，國內對立情勢急劇升溫。數千名右翼示威者19日湧上特拉維夫（Tel Aviv）街頭，抗議新任總理艾森科特（Gadi Eisenkot）組建的聯合政府。現場爆發嚴重警民衝突，造成29名員警受傷、20人遭逮捕。剛在上週因國會表決下台的前總理納坦雅胡（Benjamin Netanyahu），則持續號召支持者上街，揚言抗爭到新政府垮台為止。\n5小時前",
+      "url": "https://www.setn.com/klist/812264",
+      "published": "Sun, 20 Dec 2026 15:51:21 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81M0pac2lHbjNuTzZEQ3FRbkg5anVYckxsM1lUeGhLc3B2UXRLdjE0b0s0c0xEVk1EQUc4cXBFSVpfUm5xbnRvSA?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12UTFybFdBeHVYcEVITzgxQjZpX3gtM3oxeHRfa25sbUM4cmlocFlPQWI3bmZGMjhTWnFwMEIwd3BiaEhBVEYzeg?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
-      "title": "Gadi Eisenkot相關報導 - 三立新聞網SETN.com",
+      "title": "第8任丈夫相關報導 - 三立新聞網SETN.com",
       "original_title": "",
       "summary": [],
-      "content": "以色列爆示威衝突　新總理批已跨越紅線\n以色列政權更迭後，國內對立情勢急劇升溫。數千名右翼示威者19日湧上特拉維夫（Tel Aviv）街頭，抗議新任總理艾森科特（Gadi Eisenkot）組建的聯合政府。現場爆發嚴重警民衝突，造成29名員警受傷、20人遭逮捕。剛在上週因國會表決下台的前總理納坦雅胡（Benjamin Netanyahu），則持續號召支持者上街，揚言抗爭到新政府垮台為止。\n1小時前",
-      "url": "https://www.setn.com/klist/812263",
-      "published": "Sun, 20 Dec 2026 15:05:35 GMT",
+      "content": "新娘住2晚閃人　男驚覺是第8任丈夫\n山東38歲張姓男子急婚，透過媒人借高利貸籌措巨額聘金，與貴州陳姓女子閃電登記結婚，未料新娘僅同住2晚便人間蒸發。法院調查驚揭，陳女近三年內竟有高達8次結婚登記紀錄，且曾因詐欺罪入獄，懷疑涉及惡意騙婚。雖然陳女主動訴請離婚並辯稱歷任丈夫有家暴或外遇，法院仍認定其行為涉嫌重大詐欺，當場駁回離婚訴訟，並將全案移送警方偵辦。\n5小時前",
+      "url": "https://www.setn.com/klist/812270",
+      "published": "Sun, 20 Dec 2026 15:50:01 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PeXZRODg2Wlg2UlNNUnI1SzJ0LWJqcmNNR2U4Vm1rVWRlQk1ZVVptbzBlSUhlekkwX2NNNzVOdElialNLWjF6Tw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWZ1NqU3EydDdYQlg2VEVyVk1nWnh1RUxpSTFPeVFZdW9DNU9IaXoxWWhTZERLRzVIbjdYbk9GR2h4WHM1UHBkYw?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
-      "title": "街頭公演相關報導 - 三立新聞網SETN.com",
+      "title": "砸店衝突相關報導 - 三立新聞網SETN.com",
       "original_title": "",
       "summary": [],
-      "content": "韓團大雨中信義街頭演出　苦練中文寵台粉\n韓國新生代樂團Hi-Fi Un!corn台北演唱會門票完售，昨今兩天接連帶來信義區街頭快閃與專場演出，吸引大批粉絲不畏風雨到場支持。五位成員不僅展現精彩的音樂實力，更挑戰全中文與歌迷互動，並驚喜演唱多首經典歌曲與聖誕組曲。團體預計12月底再度訪台擔任拼盤演唱會嘉賓，讓台灣粉絲直呼過癮。\n2小時前",
-      "url": "https://www.setn.com/klist/812261",
-      "published": "Sun, 20 Dec 2026 14:54:00 GMT",
+      "content": "細漢達達遭狙殺　疑與7月酒店遭砸有關\n高雄街頭驚傳槍擊命案，40歲角頭「細漢達」今（20）日下午在苓雅區福德一路準備上車時，遭槍手近距離連開數槍轟殺身亡，涉案車輛隨後更被棄置於屏東縣萬丹鄉公墓旁焚毀滅證。地方與道上揣測，這起疑似預謀的狙殺行動，恐與今年7月新興區「御13」酒店遭砸店衝突有關，背後牽涉昔日飆車族兄弟反目、網路互嗆，以及人脈角力引發的心結。\n3小時前",
+      "url": "https://www.setn.com/klist/812301",
+      "published": "Sun, 20 Dec 2026 17:02:01 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UTGdiaFRoX01kTlFBOHR1VERGOVlCRktabWVoUlc5TFNQaFVFVDR5WTVIc1JYd3R6VnFxRzhja0NmUWROenFQRw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xY21BNVZ2UVBSZzRIY1l3eXczS3VPZFhMeGdGVlBVcXBnc0wxUzlmdlR6QVZ6TU5nU2Y4eUtHMlRYbGNkd0ZrTg?oc=5",
       "source": "三立新聞網",
       "category": "綜合即時",
-      "title": "熱豆漿相關報導 - 三立新聞網SETN.com",
+      "title": "散熱元件相關報導 - 三立新聞網SETN.com",
       "original_title": "",
       "summary": [],
-      "content": "冬天沒多吃卻變胖？醫揭「隱形熱量」陷阱\n冬天即使三餐正常仍可能發福，中醫師康涵菁指出，「液態隱形熱量」是主因，如熱豆漿、芝麻糊、薑汁甜湯與火鍋等皆藏高熱量。氣溫下降會刺激食慾並減少活動量，導致體重失控。建議透過補充水分、減少零食誘惑、做好保暖與增加活動量、不過度節制飲食及維持充足睡眠等五招，有效遠離冬季發福危機，守護健康。\n2小時前",
-      "url": "https://www.setn.com/klist/812254",
-      "published": "Sun, 20 Dec 2026 14:22:02 GMT",
+      "content": "這大廠散熱占比逼近5成　目標價曝光\n散熱元件廠一詮日前召開法說會，本土投顧指出在ASIC業者需求帶動下，Q4營收有望回升。雖然Rubin均熱片出貨機率下滑，目標價由265元下修至175元，但因應強勁拉貨並積極研發新品，評等仍維持「買進」。展望未來，隨著產能持續擴增與新產品量產，營運成長動能可期。\n3小時前",
+      "url": "https://www.setn.com/klist/811657",
+      "published": "Sun, 20 Dec 2026 17:00:38 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UZ1RBSFZUUVBFU1hjMl84b0hiVjhZa2d4Ukw0WUZGUHFIeC1XMUVERS16b3NDSWhDU0ZSYWRqU0ZsXzhQZWo5YU5YX2o1aFRtMEdEQWlNX1dIYmhxRTZMV0FibGs4UQ?oc=5",
@@ -1032,20 +1032,6 @@
       "fetched_at": "2026-12-20 19:44"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XMkNiRThYeUN3dHJDT1d6RFAyOVNlUlIwTkNfS3RkT2p0c0lQUnl3QUJUaTMxSU1WT2NON1FBSExOV0F4MnJuSHdVdko4bElNdF9ZY2ZjWTZWdw?oc=5",
-      "source": "鏡週刊",
-      "category": "綜合即時",
-      "title": "精選專區 / 冬至爆棚老滋味 - 鏡週刊Mirror Media",
-      "original_title": "",
-      "summary": [],
-      "content": "客服信箱 MM-onlineservice@mirrormedia.mg\n客服電話 02-6633-3966\n服務時間 週一至週五上午10時至下午6時",
-      "url": "https://www.mirrormedia.mg/topic/tai-itangyuan",
-      "published": "Sun, 20 Dec 2026 06:08:00 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 19:44"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MNk9GeXAzdkEzbGZ4NldaQUpxaEVNV1FSVmZnX3BUWEV5aTdpUEpEUTYyZXExVnpPZ1EwYnNSc193RW9GTjF4ak9tdXNYeWNZMmRxekl2SHpxNDdmZnhOODJsd3JvMktXT2c?oc=5",
       "source": "鏡週刊",
       "category": "綜合即時",
@@ -1055,6 +1041,20 @@
       "content": "客服信箱 MM-onlineservice@mirrormedia.mg\n客服電話 02-6633-3966\n服務時間 週一至週五上午10時至下午6時",
       "url": "https://www.mirrormedia.mg/topic/familiesofthe%20condemned",
       "published": "Sat, 19 Dec 2026 02:40:42 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-20 19:44"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XMkNiRThYeUN3dHJDT1d6RFAyOVNlUlIwTkNfS3RkT2p0c0lQUnl3QUJUaTMxSU1WT2NON1FBSExOV0F4MnJuSHdVdko4bElNdF9ZY2ZjWTZWdw?oc=5",
+      "source": "鏡週刊",
+      "category": "綜合即時",
+      "title": "精選專區 / 冬至爆棚老滋味 - 鏡週刊Mirror Media",
+      "original_title": "",
+      "summary": [],
+      "content": "客服信箱 MM-onlineservice@mirrormedia.mg\n客服電話 02-6633-3966\n服務時間 週一至週五上午10時至下午6時",
+      "url": "https://www.mirrormedia.mg/topic/tai-itangyuan",
+      "published": "Sun, 20 Dec 2026 06:08:00 GMT",
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-20 19:44"
@@ -1088,20 +1088,6 @@
       "fetched_at": "2026-12-20 19:44"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ub2NXXzJnVTIzYzJwWGhzd3dNSVQ4bl9FNFZPcW5RMVRkQkV2Y3lWYjl3ZmliczQyZ2poTnNERU5UWmlrSExHNUt3M0VOdDZRc2xqc0lMQkpFQUJCWkIxb3B6UWJBQQ?oc=5",
-      "source": "鏡週刊",
-      "category": "綜合即時",
-      "title": "雨天驚魂埔里台14線釀災 大客車失控打滑動彈不得 - 鏡週刊Mirror Media",
-      "original_title": "",
-      "summary": [],
-      "content": "雨天驚魂埔里台14線釀災 大客車失控打滑動彈不得\n埔里鎮台14線62公里處發生一起自大客車自撞事故，49歲游姓駕駛今（20日）上午，行經埔里鎮台14線62K路段時，疑因雨天路面濕滑，車輛失控向右打滑，造成右側輪胎卡入路旁水溝動彈不得，所幸未造成人員傷亡。\n警方表示，游姓駕駛行經該路段時，疑因雨天路面濕滑，車輛失控滑入路旁水溝，所幸當時車上並無乘客，駕駛也未受傷。警方到場處理，經實施酒測，駕駛酒測值為0。因車輛右側輪胎卡入水溝無法移動，警方立即實施交通管制，並協助聯繫拖吊業者排除。\n警方呼籲，近期天候不穩、路面濕滑，尤其行經山區道路應減速慢行、保持安全距離，並隨時注意路況及車輛動態，以確保行車安全。",
-      "url": "https://www.mirrormedia.mg/story/20261220-171soc-195957",
-      "published": "Sun, 20 Dec 2026 11:59:00 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:56"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fSU1qWi1iNHFOczNwUUR6UV9MejdkQnpZY3NTbTVrTWVITW5SNUx0aWFoNGprR2lRVUFlZ1E2ajdYM3h3cGpHMElkTkM4WTQ2Y0hBa1lpWFRKSmQ5UE5mYjNyN1RmQQ?oc=5",
       "source": "鏡週刊",
       "category": "綜合即時",
@@ -1130,44 +1116,16 @@
       "fetched_at": "2026-12-21 00:56"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yb3dMY0wtclYwSW5BX0RTZ1p3WWFsU0VxMlk1cjVZallFckw1S0JVTFVRejV5RHR0cjZocWhfbzhTaHJhRlQ0MTRYZUJXc0U3VElsY3U4UHAwVENCV3N5WQ?oc=5",
-      "source": "民視新聞",
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ub2NXXzJnVTIzYzJwWGhzd3dNSVQ4bl9FNFZPcW5RMVRkQkV2Y3lWYjl3ZmliczQyZ2poTnNERU5UWmlrSExHNUt3M0VOdDZRc2xqc0lMQkpFQUJCWkIxb3B6UWJBQQ?oc=5",
+      "source": "鏡週刊",
       "category": "綜合即時",
-      "title": "國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住 - 民視新聞網",
+      "title": "雨天驚魂埔里台14線釀災 大客車失控打滑動彈不得 - 鏡週刊Mirror Media",
       "original_title": "",
       "summary": [],
-      "content": "國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住  民視新聞網",
-      "url": "https://www.ftvnews.com.tw/news/detail/2026C20W0264",
-      "published": "Sun, 20 Dec 2026 05:59:42 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:56"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DSGtQdWJ3c3N1VVUzdHVrSGpZZEFIUTVabk5TMEhSVTZCV3Q2cW5FdExtSm1VTmdJcFFLV1BYSm1GcnJBSm1aMmtQdTlzYU5yVDVTVm1YeTl6eEYyYkhncg?oc=5",
-      "source": "民視新聞",
-      "category": "綜合即時",
-      "title": "台南議長大位誰來坐？驚傳2大派系再交鋒！陳亭妃表態了 - 民視新聞網",
-      "original_title": "",
-      "summary": [],
-      "content": "台南議長大位誰來坐？驚傳2大派系再交鋒！陳亭妃表態了  民視新聞網",
-      "url": "https://www.ftvnews.com.tw/news/detail/2026C19W0206",
-      "published": "Sat, 19 Dec 2026 03:24:13 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:56"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLLXhDbXBXNDAtUS1Zc1RySWZwSUY5WVl5WWxvOW9IQkRMel8xd2JQc1hKbUZaQmlFRGpDaXB4QVlHYmZkbjFIbS0yOXM1bU1LSFNqTjdCN3BnZEtpdHBOMw?oc=5",
-      "source": "民視新聞",
-      "category": "綜合即時",
-      "title": "楊智伃成新北青年局長！前藍發言人1質疑被翻 網：公務員小心 - 民視新聞網",
-      "original_title": "",
-      "summary": [],
-      "content": "楊智伃成新北青年局長！前藍發言人1質疑被翻 網：公務員小心  民視新聞網",
-      "url": "https://www.ftvnews.com.tw/news/detail/2026C20W0468",
-      "published": "Sun, 20 Dec 2026 12:30:41 GMT",
-      "extracted_ok": false,
+      "content": "雨天驚魂埔里台14線釀災 大客車失控打滑動彈不得\n埔里鎮台14線62公里處發生一起自大客車自撞事故，49歲游姓駕駛今（20日）上午，行經埔里鎮台14線62K路段時，疑因雨天路面濕滑，車輛失控向右打滑，造成右側輪胎卡入路旁水溝動彈不得，所幸未造成人員傷亡。\n警方表示，游姓駕駛行經該路段時，疑因雨天路面濕滑，車輛失控滑入路旁水溝，所幸當時車上並無乘客，駕駛也未受傷。警方到場處理，經實施酒測，駕駛酒測值為0。因車輛右側輪胎卡入水溝無法移動，警方立即實施交通管制，並協助聯繫拖吊業者排除。\n警方呼籲，近期天候不穩、路面濕滑，尤其行經山區道路應減速慢行、保持安全距離，並隨時注意路況及車輛動態，以確保行車安全。",
+      "url": "https://www.mirrormedia.mg/story/20261220-171soc-195957",
+      "published": "Sun, 20 Dec 2026 11:59:00 GMT",
+      "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-21 00:56"
     },
@@ -1183,7 +1141,49 @@
       "published": "Sun, 20 Dec 2026 09:39:32 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yb3dMY0wtclYwSW5BX0RTZ1p3WWFsU0VxMlk1cjVZallFckw1S0JVTFVRejV5RHR0cjZocWhfbzhTaHJhRlQ0MTRYZUJXc0U3VElsY3U4UHAwVENCV3N5WQ?oc=5",
+      "source": "民視新聞",
+      "category": "綜合即時",
+      "title": "國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住 - 民視新聞網",
+      "original_title": "",
+      "summary": [],
+      "content": "國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住  民視新聞網",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C20W0264",
+      "published": "Sun, 20 Dec 2026 05:59:42 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DSGtQdWJ3c3N1VVUzdHVrSGpZZEFIUTVabk5TMEhSVTZCV3Q2cW5FdExtSm1VTmdJcFFLV1BYSm1GcnJBSm1aMmtQdTlzYU5yVDVTVm1YeTl6eEYyYkhncg?oc=5",
+      "source": "民視新聞",
+      "category": "綜合即時",
+      "title": "台南議長大位誰來坐？驚傳2大派系再交鋒！陳亭妃表態了 - 民視新聞網",
+      "original_title": "",
+      "summary": [],
+      "content": "台南議長大位誰來坐？驚傳2大派系再交鋒！陳亭妃表態了  民視新聞網",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C19W0206",
+      "published": "Sat, 19 Dec 2026 03:24:13 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLLXhDbXBXNDAtUS1Zc1RySWZwSUY5WVl5WWxvOW9IQkRMel8xd2JQc1hKbUZaQmlFRGpDaXB4QVlHYmZkbjFIbS0yOXM1bU1LSFNqTjdCN3BnZEtpdHBOMw?oc=5",
+      "source": "民視新聞",
+      "category": "綜合即時",
+      "title": "楊智伃成新北青年局長！前藍發言人1質疑被翻 網：公務員小心 - 民視新聞網",
+      "original_title": "",
+      "summary": [],
+      "content": "楊智伃成新北青年局長！前藍發言人1質疑被翻 網：公務員小心  民視新聞網",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C20W0468",
+      "published": "Sun, 20 Dec 2026 12:30:41 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9va1laWE1IcGZjRlltYnFBVzB0S1hXZ1kzLW5BWFpQNFhZT2pXU0hMdFg0LXhUd3R3LU9yVm1ETEZ5V1JERzlvVklqZVcyeVZfRHRrS3JnS0pHMjNsWV9TdQ?oc=5",
@@ -1197,7 +1197,7 @@
       "published": "Sat, 19 Dec 2026 08:14:37 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zRnNfbzdZT0pYZkcxaU1TbkEzR3pOMGxDN21xVHRRTS1hZ2QtZHFNU3RlenFkQnU1clJUcVVTWXV0bERBejl6ZUZKMUhVQUx0dFU5aEZEQnVVbTMxWU15Zg?oc=5",
@@ -1211,7 +1211,7 @@
       "published": "Sat, 19 Dec 2026 12:48:26 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSEdjYm8wZ2NCYTBEc3RBTnktSWZKRjdnUDJIY3FuTXBaUzYyN1dRU3l6RWlfRlFVRlhBMWVmS2tYQTJ5NV9uNjRLbjFKVmwwemF3WGsyOEdRUklHRFViNw?oc=5",
@@ -1225,7 +1225,7 @@
       "published": "Sat, 19 Dec 2026 12:52:00 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2QTI1QUZtUWZrMk9PRXRadWYxWkp6TTVsa2Utc09xRFNBQjFnWXdlZ2FhM3Z5UlNBck1mMUZSSXhydlN6Y3JYRWNfUG96dXVSdFVCbWQtTlNnZUxQc0hCbw?oc=5",
@@ -1239,7 +1239,7 @@
       "published": "Sun, 20 Dec 2026 09:03:46 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kQk5NSG1GbGJKQloxdXRRV0ppaTZDaFhnTFIxVFA1aUUwT3Q2SGdBVm5rcGpwVTJQaVRDUGRFQk9PdVA4RFB3ZURkWFVqbjNvNjdldUdpS0tLdFJUU04tcw?oc=5",
@@ -1253,7 +1253,7 @@
       "published": "Sat, 19 Dec 2026 02:54:44 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPRTA2NXhxb2Y5czY4NW9PZncyV1F6Y1hNS2NKSXBJRHdhTFR0clNJWld4WjFaV0I5VUVvUkl0S1NiN2wtQy1yTzh4QTBaUENYOEJDY0xSZzNlMFpHZ1Myag?oc=5",
@@ -1267,7 +1267,7 @@
       "published": "Sat, 19 Dec 2026 11:56:22 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtamsza1NKb05NQ2h4SGhUM1FBSzNINUdDczdyZk1TWTFpeHhkMnlzM3JPU1ZGTmpyNldPa1VFS3VXSDcwU1gtTVlqSG5XZC1tdVJCRTVXUUNFeFdEMHlZSnMySXZPTHU3bmU1bHY4UGE?oc=5",
@@ -1309,7 +1309,7 @@
       "published": "Sun, 20 Dec 2026 10:20:00 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iZjlJTDc1cXlqc3BvcWNyYzZfenZnNXVLamk1TWJXM3ByQWkyOTVWMWFXRG0xR3pyS3FoSUZTc3JyUUlhbnBtcUJOdEt2OXBjRXJoWmRLTmI5bGZ0Mm1ZanNBSWI2R05vZUtic2R3?oc=5",
@@ -1337,7 +1337,7 @@
       "published": "Sun, 20 Dec 2026 00:55:00 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zRkNCOVFTM0l0anBMSnRiUDQ3bTQxQzI0Nnl6OWUybURveXhmcVpYSDY4dHk3SnR2Z3BGVkJLVG5fUWxzYVRFdVZUNWhKZUlSZFYzOU1yS29qQ0RmbUsxX0ZxX3E3d1E4cmJmV0JnZnk?oc=5",
@@ -1351,7 +1351,21 @@
       "published": "Sun, 20 Dec 2026 06:15:00 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PNWZUX1lCRUs2eC0yZ2wtVG5kRGpCRUlYVEEyYnZtZnV1N0NqRFVZZl9mT3E0LXdXQm1veTZTYmpZNU5yelJQRmZZTTRQRWs3WkJpaHdKbDhDS2lOSmI2LXZjbzFBc2JjdGluSk5FQjI?oc=5",
+      "source": "華視新聞",
+      "category": "綜合即時",
+      "title": "入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫- 氣象 - 華視新聞網",
+      "original_title": "",
+      "summary": [],
+      "content": "入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫- 氣象  華視新聞網",
+      "url": "https://news.cts.com.tw/cts/weather/202612/202612203113900.html",
+      "published": "Sun, 20 Dec 2026 04:10:00 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XRWdZeXBYUTRsalFxcE5BcGM4WG5Jb1Z1RkN6WnkwMXdjRGpVT0J1V0dIX0ZONGJSNnpvSVJwVnZMbFUzcVB6VUtIMXZ2YUZFanhsSVI0RmhKS05OMjdMbUJfTnJWTFBKeEJnQmRB?oc=5",
@@ -1368,20 +1382,6 @@
       "fetched_at": "2026-12-20 02:09"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PNWZUX1lCRUs2eC0yZ2wtVG5kRGpCRUlYVEEyYnZtZnV1N0NqRFVZZl9mT3E0LXdXQm1veTZTYmpZNU5yelJQRmZZTTRQRWs3WkJpaHdKbDhDS2lOSmI2LXZjbzFBc2JjdGluSk5FQjI?oc=5",
-      "source": "華視新聞",
-      "category": "綜合即時",
-      "title": "入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫- 氣象 - 華視新聞網",
-      "original_title": "",
-      "summary": [],
-      "content": "入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫- 氣象  華視新聞網",
-      "url": "https://news.cts.com.tw/cts/weather/202612/202612203113900.html",
-      "published": "Sun, 20 Dec 2026 04:10:00 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:56"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vUi16dDlrWFp2VUg3Y0dNR0hOa2tSUE4zRllVb2duS21FUlJFWHNZd1NMYUNvZy16YjRpYmxCMEZVeTNkTnI3U3JWSlE4SHZ6U01rS2tiYlBNeTF6ckhmSTduaXZGT1pQTmZIVnM5TWs?oc=5",
       "source": "華視新聞",
       "category": "綜合即時",
@@ -1393,7 +1393,7 @@
       "published": "Sun, 20 Dec 2026 10:20:00 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQdi14UXY2S1c5NHIyS3VuQ0hnYmwyZnltRGR2UWNNXy1SeWJWUVpmbmpQYTI0WVFDdWF1RzlNWlFISldPX2RLbUdCVGluNWc5M01oeTlGalJ6ckRNSWpyZGpXUVlEYVRKNV9YaHNVakY?oc=5",
@@ -1407,7 +1407,7 @@
       "published": "Sun, 20 Dec 2026 09:35:00 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:56"
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VNzBuckw2WlZaalJsbTVSZzRFMHBRajlIWUFTb1BpUXZmX01faWlLSV9FcHN0M01UQXh5N3FpSGIwQnFGNlRvODVoeFZfZmNhTkE?oc=5",
@@ -1466,20 +1466,6 @@
       "fetched_at": "2026-12-20 02:10"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YaW15RVdKZmwwaW1DU2YwQlJibjFRa05zNGN5WWRpejg4ZG5TeVd3aEc2ZlduNEV2c0lSTVdmWXRiby1DZUdsTTNKcEVnTm9TLUdidDVSMA?oc=5",
-      "source": "台視新聞",
-      "category": "綜合即時",
-      "title": "中國新疆爆3例MERS確診「1人死亡」！疾管署升旅遊疫情警示 - 台視新聞網",
-      "original_title": "",
-      "summary": [],
-      "content": "中國新疆烏魯木齊市疾病預防控制中心18日公布資料，證實發現3例不明原因肺炎個案，經實驗室檢驗，確診為中東呼吸症候群冠狀病毒感染症（MERS），其中1例死亡、1例已治癒、1例病情好轉。考量個案感染源及流行病學關聯性尚未釐清，疾管署經風險評估，即日起將中國新疆之MERS國際旅遊疫情建議等級提升至第一級「注意」。\n疾管署說明，依據世界衛生組織（WHO）今年12月3日公布之監測資料，全球自2012年至今年11月底累計通報2,646例MERS確診病例，其中966例死亡，病例死亡率為36.5%，以沙烏地阿拉伯病例數最多，占全球病例約84%。\nWHO指出，自2020年起全球MERS通報病例數已明顯下降，惟MERS病毒仍持續於中東及非洲地區單峰駱駝族群中循環，並造成零星人類感染，且仍有病例跨國移入及醫療院所群聚感染之風險。考量目前尚無持續性人際傳播之證據，WHO於今年10月15日公布之風險評估，維持全球及區域公共衛生風險為「中度」。\n疾管署提到，MERS為人畜共通傳染病，主要透過直接或間接接觸受感染的單峰駱駝或其分泌物而感染，亦可經由人際密切接觸傳播，過去人際傳播主要發生於醫療照護環境及家庭密切接觸者間。\n該病毒潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，部分個案可能出現腹瀉等腸胃道症狀，嚴重者可能發生肺炎、呼吸衰竭、腎衰竭，甚至死亡，高齡者、慢性疾病患者及免疫功能低下者為重症高風險族群，目前尚無核准上市之疫苗及特異性治療藥物，臨床治療以支持性療法為主。\n疾管署進一步提及，我國於2012年將MERS列為第五類法定傳染病，並建立病例通報、實驗室檢驗、邊境檢疫及醫療院所感染管制等防疫機制，迄今尚無MERS本土或境外移入確診病例。\n為因應此次中國新疆疫情，疾管署已於12月18日晚上，依據「海峽兩岸醫藥衛生合作協議」以電子郵件，詢問中國有關新疆烏魯木齊3名病例MERS相關問題，包括有無國外旅遊史，是否為境外移入病例，是否已知感染來源等，將持續掌握個案感染來源與密切接觸者追蹤情形，以及加強邊境檢疫及醫療院所疑似病例監測等。\n最後，疾管署提醒，民眾如前往中國新疆或中東等MERS疫情地區，應落實手部衛生及呼吸道衛生，不食用駱駝等動物生肉或生飲動物奶，並避免非必要前往當地醫療院所。入境時如出現發燒、咳嗽或呼吸困難等症狀，應主動告知機場或港埠檢疫人員；返國後14天內如出現上述症狀，應佩戴口罩儘速就醫。\n編輯／黃于庭",
-      "url": "https://news.ttv.com.tw/news/11512190000700W",
-      "published": "Sat, 19 Dec 2026 04:57:53 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-19 21:55"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1bnFpTlJpako4VGNVbHMzZF9xYXptd2hJanlTc2J1bE9NaUd1ZW1scVNBc2xnZDM3b1lxNFItWURTalQ2Zy1pY25NSXBuNzVmd1E?oc=5",
       "source": "台視新聞",
       "category": "綜合即時",
@@ -1506,6 +1492,20 @@
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-21 00:56"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YaW15RVdKZmwwaW1DU2YwQlJibjFRa05zNGN5WWRpejg4ZG5TeVd3aEc2ZlduNEV2c0lSTVdmWXRiby1DZUdsTTNKcEVnTm9TLUdidDVSMA?oc=5",
+      "source": "台視新聞",
+      "category": "綜合即時",
+      "title": "中國新疆爆3例MERS確診「1人死亡」！疾管署升旅遊疫情警示 - 台視新聞網",
+      "original_title": "",
+      "summary": [],
+      "content": "中國新疆烏魯木齊市疾病預防控制中心18日公布資料，證實發現3例不明原因肺炎個案，經實驗室檢驗，確診為中東呼吸症候群冠狀病毒感染症（MERS），其中1例死亡、1例已治癒、1例病情好轉。考量個案感染源及流行病學關聯性尚未釐清，疾管署經風險評估，即日起將中國新疆之MERS國際旅遊疫情建議等級提升至第一級「注意」。\n疾管署說明，依據世界衛生組織（WHO）今年12月3日公布之監測資料，全球自2012年至今年11月底累計通報2,646例MERS確診病例，其中966例死亡，病例死亡率為36.5%，以沙烏地阿拉伯病例數最多，占全球病例約84%。\nWHO指出，自2020年起全球MERS通報病例數已明顯下降，惟MERS病毒仍持續於中東及非洲地區單峰駱駝族群中循環，並造成零星人類感染，且仍有病例跨國移入及醫療院所群聚感染之風險。考量目前尚無持續性人際傳播之證據，WHO於今年10月15日公布之風險評估，維持全球及區域公共衛生風險為「中度」。\n疾管署提到，MERS為人畜共通傳染病，主要透過直接或間接接觸受感染的單峰駱駝或其分泌物而感染，亦可經由人際密切接觸傳播，過去人際傳播主要發生於醫療照護環境及家庭密切接觸者間。\n該病毒潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，部分個案可能出現腹瀉等腸胃道症狀，嚴重者可能發生肺炎、呼吸衰竭、腎衰竭，甚至死亡，高齡者、慢性疾病患者及免疫功能低下者為重症高風險族群，目前尚無核准上市之疫苗及特異性治療藥物，臨床治療以支持性療法為主。\n疾管署進一步提及，我國於2012年將MERS列為第五類法定傳染病，並建立病例通報、實驗室檢驗、邊境檢疫及醫療院所感染管制等防疫機制，迄今尚無MERS本土或境外移入確診病例。\n為因應此次中國新疆疫情，疾管署已於12月18日晚上，依據「海峽兩岸醫藥衛生合作協議」以電子郵件，詢問中國有關新疆烏魯木齊3名病例MERS相關問題，包括有無國外旅遊史，是否為境外移入病例，是否已知感染來源等，將持續掌握個案感染來源與密切接觸者追蹤情形，以及加強邊境檢疫及醫療院所疑似病例監測等。\n最後，疾管署提醒，民眾如前往中國新疆或中東等MERS疫情地區，應落實手部衛生及呼吸道衛生，不食用駱駝等動物生肉或生飲動物奶，並避免非必要前往當地醫療院所。入境時如出現發燒、咳嗽或呼吸困難等症狀，應主動告知機場或港埠檢疫人員；返國後14天內如出現上述症狀，應佩戴口罩儘速就醫。\n編輯／黃于庭",
+      "url": "https://news.ttv.com.tw/news/11512190000700W",
+      "published": "Sat, 19 Dec 2026 04:57:53 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-19 21:55"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHa253c1ctT1BBcV9VcXBxRjg4RW9UUWFHdHJULWt1Mkd3MXhnLXNwV3pSV0FWMjk5VFBPZzRFV1BQLXhWUHVjSUtCZG5vdGR2NzVMZU9UMA?oc=5",
@@ -1564,20 +1564,6 @@
       "fetched_at": "2026-12-20 19:45"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPdW1IaktxSmZtb2sxd3F1UjBuamx3ZnBzclBKTGdHdTFRdGx3a0pobnZJLV8tSDh3SnVEQUZRRC10RTBqTVNvbjRCalA5b3FFV1NkTQ?oc=5",
-      "source": "東森新聞",
-      "category": "綜合即時",
-      "title": "獨家／25億空中鳳城沒人逛！民眾圖停車1天50元 - 東森新聞",
-      "original_title": "",
-      "summary": [],
-      "content": "高雄鳳山車站斥資25億元打造的「空中鳳城」，招商卻四度失利，站內目前僅有台鐵便當主題展館，假日人潮也相當有限。反倒是後站停車場，汽車一天最高只收50元，吸引不少在地人特地繞過來停車省錢。隨著明年三井LaLaport即將開幕，冷清的空中鳳城再度受到討論，如何吸引人潮、活化空間，成為一大難題，否則砸下25億元打造的空中鳳城，恐怕真成了「汽機車旅館」。\n高雄鳳山車站旁的雙棟空中鳳城，當初斥資25億元打造，如今招商卻四度失利，站內目前唯一的活動，就是以台鐵便當為主題的展館。\n這座體驗館堪稱觀光工廠的前哨站，假日偶爾會有親子客前來參觀，不過逛完展館後，周邊幾乎沒有其他去處，整體吸引力明顯不足。\n有鳳山在地人坦言，知道這個地方，但平常就會吃台鐵便當，附近也有其他選擇，因此不會特地前來。\n空中鳳城乏人問津，後站停車場反而成為亮點。記者實際在週六下午直擊，停車場大約只有兩到三成滿，汽車一天最高收費50元，機車半小時5元、當日最高20元。\n相較之下，附近其他停車場一天可能要200多元，價差超過150元，讓在地人把這裡當成省停車費的好去處，甚至特地繞過來停車。\n不過，超低廉的停車費也凸顯周邊停車需求有限，空中鳳城本身卻缺乏足夠吸引力，才會出現停車場有人使用，商城卻沒什麼人逛的情況。\n隨著明年3月鳳山三井LaLaport即將開幕，外界原本期待能帶動周邊商機，但新百貨旁邊就有捷運站，交通更加便利，空中鳳城未必能因此受惠。\n有停車民眾認為，還是要看空中鳳城有沒有值得參觀的內容，商人也會優先選擇更有賺錢機會的地點。也有人直言，附近停車場一天收費200多元，這裡只要50元，但招商始終不順利，來逛的人也很少。\n後站停車場收費便宜，成了鳳山在地人的小確幸，卻也讓斥資25億元打造的空中鳳城，被戲稱是「汽機車旅館」。原本期待帶動車站周邊商業發展，如今卻面臨招商不順、人潮不足的困境。\n隨著三井LaLaport即將開幕，空中鳳城如何找出自身特色、吸引消費者停留，將是後續活化的重要考驗。否則投入大筆經費打造的空間，恐怕難以發揮原本預期的效益。",
-      "url": "https://news.ebc.net.tw/news/living/586509",
-      "published": "Sat, 19 Dec 2026 12:45:00 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 02:10"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vZnoxeWlPeWpxRzhXX1ZqS1lCSWtSV1p3ZW9MN1E0RkRKcWJEQUJLRUlNYzVmZDg0WjEzYXRXNnVPd2hFNWh0WHMzV3NKSHRiX0Zlag?oc=5",
       "source": "東森新聞",
       "category": "綜合即時",
@@ -1590,6 +1576,20 @@
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-20 05:55"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPdW1IaktxSmZtb2sxd3F1UjBuamx3ZnBzclBKTGdHdTFRdGx3a0pobnZJLV8tSDh3SnVEQUZRRC10RTBqTVNvbjRCalA5b3FFV1NkTQ?oc=5",
+      "source": "東森新聞",
+      "category": "綜合即時",
+      "title": "獨家／25億空中鳳城沒人逛！民眾圖停車1天50元 - 東森新聞",
+      "original_title": "",
+      "summary": [],
+      "content": "高雄鳳山車站斥資25億元打造的「空中鳳城」，招商卻四度失利，站內目前僅有台鐵便當主題展館，假日人潮也相當有限。反倒是後站停車場，汽車一天最高只收50元，吸引不少在地人特地繞過來停車省錢。隨著明年三井LaLaport即將開幕，冷清的空中鳳城再度受到討論，如何吸引人潮、活化空間，成為一大難題，否則砸下25億元打造的空中鳳城，恐怕真成了「汽機車旅館」。\n高雄鳳山車站旁的雙棟空中鳳城，當初斥資25億元打造，如今招商卻四度失利，站內目前唯一的活動，就是以台鐵便當為主題的展館。\n這座體驗館堪稱觀光工廠的前哨站，假日偶爾會有親子客前來參觀，不過逛完展館後，周邊幾乎沒有其他去處，整體吸引力明顯不足。\n有鳳山在地人坦言，知道這個地方，但平常就會吃台鐵便當，附近也有其他選擇，因此不會特地前來。\n空中鳳城乏人問津，後站停車場反而成為亮點。記者實際在週六下午直擊，停車場大約只有兩到三成滿，汽車一天最高收費50元，機車半小時5元、當日最高20元。\n相較之下，附近其他停車場一天可能要200多元，價差超過150元，讓在地人把這裡當成省停車費的好去處，甚至特地繞過來停車。\n不過，超低廉的停車費也凸顯周邊停車需求有限，空中鳳城本身卻缺乏足夠吸引力，才會出現停車場有人使用，商城卻沒什麼人逛的情況。\n隨著明年3月鳳山三井LaLaport即將開幕，外界原本期待能帶動周邊商機，但新百貨旁邊就有捷運站，交通更加便利，空中鳳城未必能因此受惠。\n有停車民眾認為，還是要看空中鳳城有沒有值得參觀的內容，商人也會優先選擇更有賺錢機會的地點。也有人直言，附近停車場一天收費200多元，這裡只要50元，但招商始終不順利，來逛的人也很少。\n後站停車場收費便宜，成了鳳山在地人的小確幸，卻也讓斥資25億元打造的空中鳳城，被戲稱是「汽機車旅館」。原本期待帶動車站周邊商業發展，如今卻面臨招商不順、人潮不足的困境。\n隨著三井LaLaport即將開幕，空中鳳城如何找出自身特色、吸引消費者停留，將是後續活化的重要考驗。否則投入大筆經費打造的空間，恐怕難以發揮原本預期的效益。",
+      "url": "https://news.ebc.net.tw/news/living/586509",
+      "published": "Sat, 19 Dec 2026 12:45:00 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-20 02:10"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1LTJZYU1rb1NhQ1N6dXY0dFJkblVxbXFnTUYzaHhvWkwydHJsUzl6WUxpT0hHOUJGUEFscnZKN3dwYVBSOEdBU3RtUXl5ZjBmMmd0UA?oc=5",
@@ -1662,20 +1662,6 @@
       "fetched_at": "2026-12-21 00:57"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuLWF1OXU0YjJONXpWMFdjeUZxWDltOUZPY3l2ZDJBYkhGeTA3OURuWW1DZm02MVNHMFVyU202Z3dqMnZZZk9xSXFqUTI5NWpQRjdn?oc=5",
-      "source": "東森新聞",
-      "category": "綜合即時",
-      "title": "黑海3商船遭無人機攻擊 羅馬尼亞總統控俄羅斯幕後操縱 - 東森新聞",
-      "original_title": "",
-      "summary": [],
-      "content": "羅馬尼亞總統達恩今天表示，3艘商船昨天在黑海羅馬尼亞領海內或附近遭無人機攻擊，俄羅斯「無疑」是幕後黑手。歐洲聯盟理事會主席柯斯塔對俄國此舉嚴厲譴責。\n路透社報導，其中兩艘船在羅馬尼亞領海內遇襲，船上火勢已撲滅，船員均安。第3艘船在領海外1海里處遭擊中，船長失蹤，另有一名船員受傷。\n達恩（Nicusor Dan）今天聽取安全簡報後表示：「昨天擊中商船的無人機，無疑來自俄羅斯，是從克里米亞半島（Crimean Peninsula）朝這些船隻發射。」\n「無人機的飛行路徑就能證實這一點。此外，針對過去在黑海發生的事件，檢驗無人機殘骸後也取得了科學證據。自今夏以來，這類事件明顯增加。」\n達恩指出，這些都是莫斯科對全歐洲發動混合戰的一環。\n聯盟理事會主席柯斯塔（Antonio Costa）在社群平台X表示：「這些魯莽行徑嚴重威脅黑海的海上安全與航行自由。」他強調，歐盟領袖已「明確表明，俄羅斯必須同意讓民用船隻安全通行黑海」。\n自10月以來，已有18艘船在北大西洋公約組織（NATO）成員國羅馬尼亞及保加利亞外海遇襲。俄烏海上衝突持續升高，引發外界對北約東翼安全的憂慮。",
-      "url": "https://news.ebc.net.tw/news/world/586554",
-      "published": "Sun, 20 Dec 2026 01:09:00 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:57"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQQ1d4T3lsdVcwNTh1NF9FMDBOX2RKaDZvc0M5ZmltdUlBUlFibHhnUkpYVTlmVkFIZmdkWnIxM3lVaWdjeVFleXJhaVZMeU1palRz?oc=5",
       "source": "東森新聞",
       "category": "綜合即時",
@@ -1688,6 +1674,20 @@
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-21 00:57"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBValNabjAwOFR6clJid1pFLXhtN0xoWFZXbE5qdVhlOG5VazZDX2YtcVNNRnNEY0pyd0toblY0UDVzZ20yellVdGNBZDhya0IwY2Jj?oc=5",
+      "source": "東森新聞",
+      "category": "綜合即時",
+      "title": "東京女議員拍泳裝寫真 盼年輕人關注政治 - 東森新聞",
+      "original_title": "",
+      "summary": [],
+      "content": "日本東京都港區議會最年輕議員、現年33歲的新藤加菜，近日在雜誌上推出泳裝寫真，還發行個人數位寫真，引發不小爭議。有人質疑她身為民意代表，拍攝泳裝寫真根本是不務正業。不過，新藤加菜表示，希望運用自己原本的網紅背景，吸引對政治冷漠的日本年輕族群，進一步關注公共事務。\n日本東京都港區議員新藤加菜現年33歲，曾就讀早稻田大學法學部，從政前當過模特兒，也曾擔任國會議員秘書。2023年，她以無黨籍身分當選港區議員，成為當地最年輕的議員之一。\n新藤加菜平時關注動物保護、教育及女性安全等議題，除了在議會質詢，也經常透過直播與選民交流，分享政策及公共事務相關內容，讓民眾了解她的問政方向。\n這次新藤加菜以現任議員身分登上知名周刊《FRIDAY》，推出泳裝寫真特輯及個人數位寫真集，引發不同看法。過去她也曾以模特兒身分參與時尚走秀及同人誌活動，從政後仍維持與傳統政治人物不同的公開形象。\n對於外界質疑，新藤加菜表示，推出寫真是經過深思熟慮後的選擇，希望運用自身網紅背景創造話題，吸引平時對政治較不關心的年輕族群，進一步關注公共事務，打破年輕世代對政治的冷漠。",
+      "url": "https://news.ebc.net.tw/news/world/586620",
+      "published": "Sun, 20 Dec 2026 10:15:00 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:29"
     },
     {
       "id": "https://news.pts.org.tw/article/840799",
@@ -1841,7 +1841,7 @@
       "published": "Sun, 20 Dec 2026 05:19:00 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ick9mMFRhclNEVXR6TTVpZ0E2SFdYQ09jZW1vampQT0pMNXJMSmNhMl9CZTBHN0dFTjlmSmpWVUlzLWRMWXU3bUZpakNEOTR5LXpFUzFFQTVmT1ltYy1hM3lrVi1SN2h0aEhxenpJV0tjSFZxODZ0OXJvQ3Q2X1U?oc=5",
@@ -1855,35 +1855,7 @@
       "published": "Sun, 20 Dec 2026 04:47:14 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTmZYQmNta1d6ZHFaRHJhdkR4cElpWHc5WmZMcTdwUmFNS0NNRUVwZzNRQTdUcFZQbXU3aTNaN3N4NGhBN2RtMDRobV9XOV9uNEVXcG1MWllxX0JoTWZDLQ?oc=5",
-      "source": "中央廣播電臺",
-      "category": "公共深度",
-      "title": "《X的眼淚》18 - Rti 中央廣播電臺",
-      "original_title": "",
-      "summary": [],
-      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://www.rti.org.tw/programnews?uid=4&pid=120254",
-      "published": "Sun, 20 Dec 2026 16:09:56 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:57"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QRDRidkZ4VDN0ejZTM1dSTHBsbmJSZF9ZcWpreWlYX2tfdGRrNHZxaG53RWdGUFo5R3QxM2VhM1pmZ1JlNXZJbFpmd1VyQ3NIazVZQklUT1JuZm9nSWVkTEZ3TUxDYXZYUlFlWW9mVHhSMGUyRnR4NG5CTk81enc?oc=5",
-      "source": "中央廣播電臺",
-      "category": "公共深度",
-      "title": "#PHP - Rti 中央廣播電臺",
-      "original_title": "",
-      "summary": [],
-      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://www.rti.org.tw/newskeywordsearchlist?keywordId=101589&uid=3&page=1",
-      "published": "Sun, 20 Dec 2026 13:48:12 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fdE5qNUUzTFFGSThaZGNmM2dmeXFSSVpIbUhMaHJvNFdiLUQ3YXhJdjdSbnl6MWNIbmlEQlFIcGYwNFlSZEJpLUt1YlBQbE44SW1NbUJwNEc?oc=5",
@@ -1897,7 +1869,7 @@
       "published": "Sat, 19 Dec 2026 22:55:27 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fbHpaa21fUHF5ZnpyMkU2d04tMWFFVWQxaExXZXY2S0FiQlB3YWNvaF9rWWY5dW92eHJ5WHd1c1VKUlIzQWtMNGRTcWdITXJBWVJ6NFQ2TmEzOUNmdFNJNQ?oc=5",
@@ -1911,35 +1883,77 @@
       "published": "Sat, 19 Dec 2026 22:30:00 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEN2VCZVJhQ0wyeXVkT1BpZ1M3RldVYVhDeWpxWG5ObTlHS3hWSzBPYV9Sc1NsZFpERG5LYjJoTGZVN2ZyUXcwY0xNSkZuSWZWYkVic0I1azdweHNTSWpvU0xmZzdyMzNIQm1pSTBIaEpfbENmdEZuazdOVHp1dw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTmZYQmNta1d6ZHFaRHJhdkR4cElpWHc5WmZMcTdwUmFNS0NNRUVwZzNRQTdUcFZQbXU3aTNaN3N4NGhBN2RtMDRobV9XOV9uNEVXcG1MWllxX0JoTWZDLQ?oc=5",
       "source": "中央廣播電臺",
       "category": "公共深度",
-      "title": "#金正恩訪中 - Rti 中央廣播電臺",
+      "title": "《X的眼淚》18 - Rti 中央廣播電臺",
       "original_title": "",
       "summary": [],
       "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://www.rti.org.tw/newskeywordsearchlist?keywordId=21040&uid=3&page=2",
-      "published": "Sun, 20 Dec 2026 15:44:15 GMT",
+      "url": "https://www.rti.org.tw/programnews?uid=4&pid=120254",
+      "published": "Sun, 20 Dec 2026 16:09:56 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15eUY0OFhFMGYwRXRiN0VTZzdwdGdlcGdqQ2gxS01NSzlTUmdXTWVSby0tMzU0ekVlQnkzOEhxaElNYVpVVFJMY0MzTG5feW44dUdIVC1ZUzVCQ3VTdGNrZWhtUUk1QXFscWYyRXdMMl9MUlY1eU5BOGNTMzU?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44Uk1nUFNIR3EwR1RweWpvMXFrTUNlZUtBXzZFREZUZ1RIVV93cTRiaGNZdUF1WWViN3NPOS1JamlON3ozWm02NE51R252YnI0bkFtWEoxNXNkM2VKUzFVUEpSV0lOMU1faEJSQndxRlMzaWlGNVE?oc=5",
       "source": "中央廣播電臺",
       "category": "公共深度",
-      "title": "#松山機場 - Rti 中央廣播電臺",
+      "title": "#詐保 - Rti 中央廣播電臺",
       "original_title": "",
       "summary": [],
       "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://www.rti.org.tw/newskeywordsearchlist?keywordId=4858&uid=3&page=3",
-      "published": "Sun, 20 Dec 2026 15:45:02 GMT",
+      "url": "https://www.rti.org.tw/newskeywordsearchlist?keywordId=101782&uid=3",
+      "published": "Sun, 20 Dec 2026 17:47:55 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSVHgxLXk1UGl2dGp5bk9IU3hqU1l1WFpYR2lLc0lQVkRyalNBYkpuNEpJZmZwa0JleUFoMHhZVG9UbGFSUVJFNVpLTk84YlA3TTBRWDBtOU54VDZKaVJHajdXUmlIYVRvQWY0Tk9zb0ZWZkJVZjdnc0R3di1aWkU?oc=5",
+      "source": "中央廣播電臺",
+      "category": "公共深度",
+      "title": "#能源危機 - Rti 中央廣播電臺",
+      "original_title": "",
+      "summary": [],
+      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
+      "url": "https://www.rti.org.tw/newskeywordsearchlist?uid=3&keywordId=42247&page=12",
+      "published": "Sun, 20 Dec 2026 17:45:17 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fb1lCUGh6OVhzbGc1aTJpdlR4QTdyNmR5RklBMXoxaDg1SjBiNVg0b2FZaXpfYWdUZGZBb0JlcFU4bFdtNjdmejJJS2xuVU9TN0lXTXJLaXJITS00ZkJfanczbnFLTlRRN2g5Z0xya1dwQnBUS3M5Vm5IWlp4cGs?oc=5",
+      "source": "中央廣播電臺",
+      "category": "公共深度",
+      "title": "#桃園市長選戰 - Rti 中央廣播電臺",
+      "original_title": "",
+      "summary": [],
+      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
+      "url": "https://www.rti.org.tw/newskeywordsearchlist?keywordId=100171&uid=3&page=5",
+      "published": "Sun, 20 Dec 2026 18:46:57 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14NUVDQU9qaXFhb1ZEMGxraFkxWHlmWkl5NFlaTkVlU2FvbFh2bXZSMXpVZ0FkMGlqTkxSaXJUZk55Q2UyZ3FaYzZBWmxxdzFKYjZnWXpULW5YUEVKYTUzajA2MVRKM2JzZVdmTTlOOWFqUnZZZUE?oc=5",
+      "source": "中央廣播電臺",
+      "category": "公共深度",
+      "title": "#CTC2.0 - Rti 中央廣播電臺",
+      "original_title": "",
+      "summary": [],
+      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
+      "url": "https://www.rti.org.tw/newskeywordsearchlist?keywordId=101692&uid=3",
+      "published": "Sun, 20 Dec 2026 17:15:12 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BX2pvdU0xaExiZXRyckZCT0p1b1JnWUJ3OEtuWXR1MTFSV2tia3J6SHVPaXYyR3lVOG5qZm8xMHJqZ3ZQTjI4bmk1b2NjZk54UlVNV0dFa0lKeDZvWEEwWXUxZUFFd2Y3dzFXLVo5ZnNtMElMWnoyYjF1NHRSZw?oc=5",
@@ -1953,21 +1967,7 @@
       "published": "Sun, 20 Dec 2026 05:55:44 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rNU5xUU5CcC1QVElmX2FsWHlQNEZCU285ZDJXWFgzXzJrX1Z1aWktN1g0Rk1maVN0M0NlODhvRXZ0d3A5QVNKeGtuRTJUTTZiY0hURzRfOWZjdVZKbDdwVHVsZjBCMVBtbXVSRFY4Qms?oc=5",
-      "source": "中央廣播電臺",
-      "category": "公共深度",
-      "title": "王育偉 - Rti 中央廣播電臺",
-      "original_title": "",
-      "summary": [],
-      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://www.rti.org.tw/newsauthorlist?uid=3&editorId=57&page=12",
-      "published": "Sun, 20 Dec 2026 15:44:16 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-jensen/",
@@ -2390,20 +2390,6 @@
       "fetched_at": "2026-12-18 14:20"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYl9fUGIyWFVBNjVFc0ZQSXZTT3picF9CUGx2WTFHdUdHWFRUZWFCU19mTnJaUFNsb0F3TkxDQVNTekZKN2tQaFZHX2VjcWdrN0Rkb0J2RXZFd9IBX0FVX3lxTFBKRUJXaXF4SWcxeUIwN1JHSi1rZUw2VTdLUklxVmIwUzdzVDE5UDlDUTJzRW5yal9Yd3N5R3prcm5Nc2pkYmVscHhYZUxQa0xsUGFadGJDQVVudER4QkZJ?oc=5",
-      "source": "經濟日報",
-      "category": "財經科技",
-      "title": "國泰世華銀遭外部攻擊！銀行啟動緊急應變 客戶自保方法一次看 - 經濟日報",
-      "original_title": "",
-      "summary": [],
-      "content": "本文共638字\n國泰世華銀行20日傳出資安異常事件，多名客戶在未操作網銀的情況下，接連收到智能助理發送的身分驗證簡訊，甚至有客戶發現境外IP嘗試登入帳戶。國泰世華銀行證實，網路銀行及智能助理阿發服務出現外部異常嘗試行為，已即時啟動安全應變機制，暫時關閉涉及異常情形的部分身分驗證功能，並阻擋攻擊來源侵入。\n20日上午陸續有民眾在社群平台Threads、PTT反映，明明未操作網銀App，卻接連收到國泰世華銀行智能助理發送的身分驗證動態密碼（OTP）簡訊，有民眾不到一小時收到六封驗證簡訊，更有民眾查詢帳戶登入紀錄後，發現來自日本、美國、印度、紐西蘭及中國大陸等地的境外IP嘗試登入。由於客服電話一度難以接通，引發客戶對帳戶安全的疑慮。\n對此，國泰世華銀行表示，透過資安監控機制，偵測到網路銀行及智能助理阿發服務出現外部異常嘗試行為，導致部分客戶的網銀用戶代號或密碼遭系統鎖定，或部分客戶收到非本人發起智能助理服務的驗證簡訊。\n國泰世華銀行指出，已即時啟動安全應變機制，暫時關閉涉及異常情形的部分身分驗證功能與阻擋攻擊來源侵入，並同步加強資安監控及防護措施。\n國泰世華銀行提醒客戶，如收到非本人發起的驗證簡訊，請勿輸入、回覆或提供驗證碼予他人。如遇上述非本人發起的驗證狀況，可於第一時間先透過CUBE App「其他—帳戶安全健檢狀態—查看登入紀錄」確認帳戶情形。\n國泰世華銀行表示，亦已加派客服專線（02-2383-1000）服務能量，持續監控相關情形，並於確認相關功能符合安全運作條件後，儘速恢復服務。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
-      "url": "https://money.udn.com/money/story/5613/9951363",
-      "published": "Sun, 20 Dec 2026 04:59:52 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 19:45"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcjktTF9iNmdKMFNDQjRuLTZseHhyZjMySEgwRVpiNExLem1jd3RFOTZBdHdOdENtS1JwS1hlSFpXRTJCSnVzbFR0SGxkZ1hyQktoTWJ6WjlaZ9IBX0FVX3lxTE05XzgtOUZ0MDFhV0d2RDBBNktfZExwQVEybkxudGVHNHF6Um9vRmpRZXpDVzNkZU1NVjB2WGZuWnBEOXZtTVNSYUZoYkpiVTlPZmJMVHJfcGxHaVEzaUJF?oc=5",
       "source": "經濟日報",
       "category": "財經科技",
@@ -2418,6 +2404,62 @@
       "fetched_at": "2026-12-21 00:57"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYl9fUGIyWFVBNjVFc0ZQSXZTT3picF9CUGx2WTFHdUdHWFRUZWFCU19mTnJaUFNsb0F3TkxDQVNTekZKN2tQaFZHX2VjcWdrN0Rkb0J2RXZFd9IBX0FVX3lxTFBKRUJXaXF4SWcxeUIwN1JHSi1rZUw2VTdLUklxVmIwUzdzVDE5UDlDUTJzRW5yal9Yd3N5R3prcm5Nc2pkYmVscHhYZUxQa0xsUGFadGJDQVVudER4QkZJ?oc=5",
+      "source": "經濟日報",
+      "category": "財經科技",
+      "title": "國泰世華銀遭外部攻擊！銀行啟動緊急應變 客戶自保方法一次看 - 經濟日報",
+      "original_title": "",
+      "summary": [],
+      "content": "本文共638字\n國泰世華銀行20日傳出資安異常事件，多名客戶在未操作網銀的情況下，接連收到智能助理發送的身分驗證簡訊，甚至有客戶發現境外IP嘗試登入帳戶。國泰世華銀行證實，網路銀行及智能助理阿發服務出現外部異常嘗試行為，已即時啟動安全應變機制，暫時關閉涉及異常情形的部分身分驗證功能，並阻擋攻擊來源侵入。\n20日上午陸續有民眾在社群平台Threads、PTT反映，明明未操作網銀App，卻接連收到國泰世華銀行智能助理發送的身分驗證動態密碼（OTP）簡訊，有民眾不到一小時收到六封驗證簡訊，更有民眾查詢帳戶登入紀錄後，發現來自日本、美國、印度、紐西蘭及中國大陸等地的境外IP嘗試登入。由於客服電話一度難以接通，引發客戶對帳戶安全的疑慮。\n對此，國泰世華銀行表示，透過資安監控機制，偵測到網路銀行及智能助理阿發服務出現外部異常嘗試行為，導致部分客戶的網銀用戶代號或密碼遭系統鎖定，或部分客戶收到非本人發起智能助理服務的驗證簡訊。\n國泰世華銀行指出，已即時啟動安全應變機制，暫時關閉涉及異常情形的部分身分驗證功能與阻擋攻擊來源侵入，並同步加強資安監控及防護措施。\n國泰世華銀行提醒客戶，如收到非本人發起的驗證簡訊，請勿輸入、回覆或提供驗證碼予他人。如遇上述非本人發起的驗證狀況，可於第一時間先透過CUBE App「其他—帳戶安全健檢狀態—查看登入紀錄」確認帳戶情形。\n國泰世華銀行表示，亦已加派客服專線（02-2383-1000）服務能量，持續監控相關情形，並於確認相關功能符合安全運作條件後，儘速恢復服務。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
+      "url": "https://money.udn.com/money/story/5613/9951363",
+      "published": "Sun, 20 Dec 2026 04:59:52 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-20 19:45"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TLUtXalVuQ0NwNHNXSlpyMlJPS0tlWFJfWkJ2Y1o4dy03RjBIWVNQak5SNjZsU1N1Nkh6QXFrZVhYc25KTFhmYm1LVGlNS25MN2Iwdlh0YkJuUdIBX0FVX3lxTFA1YWtpU2dISkw2ZDh0eWRLdWwzM2plQlJLVWxhRGtaOFV4bkpXTHRYTEFkZXJTUzhEQThGZFlJNGl2ZWhTdTR3VXp5X19sQXVrT3dlNzkyNjdqN3VTMXE0?oc=5",
+      "source": "經濟日報",
+      "category": "財經科技",
+      "title": "華碩董事長施崇棠信心足 明年 AI 伺服器營收拚增三位數 - 經濟日報",
+      "original_title": "",
+      "summary": [],
+      "content": "本文共922字\n華碩（2357）董事長施崇棠昨（20）日表示，因應美國政策，華碩AI伺服器已暫停出貨東南亞，但因需求很強，訂單與客戶持續增長，將轉到歐美市場，明年AI伺服器營收維持三位數成長目標不變。\n華碩昨天舉行旺年會，施崇棠出席並受訪，他強調，近期AI市場面臨短期波動，雲端巨頭的資本支出節奏可能出現高低起伏，華碩有信心度過周期波動，繼續參與AI發展。\n針對東南亞AI伺服器被禁止出貨，他說，針對D1組的國家，華碩已主動暫停出貨，並申請核准，惟客戶需求仍強，華碩將供貨優先安排給歐美雲端算力客戶，並且會遵循美國商務部監管措施。\n談到輝達改採租賃GPU商業模式，施崇棠認為，輝達改採租賃模式，相關安排較可能先用於東南亞等地，而非美國市場。過去出售設備後，輝達已完成銷售；現在改採租賃後，則要等終端客戶使用並回饋，還要承擔設備折舊，商業模式更複雜。\n至於新雲端業者（Neocloud）訂單是否改變？他說，重大科技革命初期，常出現投資回報與泡沫化疑慮，若AI能帶來實際價值，選擇有實力競爭的客戶，風險便較可控。華碩有客戶進入「白金」層級，華碩也是唯一後來進入該層級的業者，訂單與客戶仍在快速擴大，對未來營運成長有高度信心。\n輝達執行長黃仁勳近期風波不斷，施崇棠則肯定黃仁勳的前瞻策略與多年來對產業生態系的巨大貢獻，他說，突破性科技浪潮影響力擴大後，資源限制、法遵合規與社會價值平衡都是必經課題，「水能載舟亦能覆舟」，所有產業參與者都須共同擔當責任以確保科技向善，相信以輝達與黃仁勳的深厚底蘊與智慧，定能持續精進並進化為更全面的企業。\n施崇棠指出，AI是不可逆轉的結構性變革，正重塑軟體架構並大幅提升生產力，而遞迴自我改進技術（RSI）的進展更讓超級人工智慧（ASI）出現曙光。華碩將持續貫徹All-in on AI策略，結合內化多年的設計思維與從論文到產品的底層研究精神，在高度變動的AI新世代中開創新局。\n華碩昨天旺年會席開800多桌，施崇棠勉勵同仁，全球AI發展達到了前所未有的高峰，然而在AI急劇擴張的同時，也迎來像海嘯一般席捲而來的產業動盪，期勉員工時刻保持警覺，才不會被AI的巨浪所吞沒，在風浪中成為真正能夠馭浪前行的領航者。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
+      "url": "https://money.udn.com/money/story/5612/9952122",
+      "published": "Sun, 20 Dec 2026 18:00:25 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxWWVpRXJtQnV4MGhnYUswSDFaTFZvdDhqdHo3Ulp3OEJIN3NoUDczTFZPNzZSRFN1djFIdTVaOXZiZk5WTlVNV2Z5dXNtX3JCMmF5VVB5M3JBZ9IBX0FVX3lxTE9LT1E1NlVjTXdjcng0ZXRpWmg4R3AxM3lqN0pUMXdmWnpLSHdmdktDbllocThBU3hKZTBIam1uQnhicHcwcktNZXJMVVVlVDQ4cDlxUHdid1lTUG1MQ3dR?oc=5",
+      "source": "經濟日報",
+      "category": "財經科技",
+      "title": "東元、華城 認購帶勁 - 經濟日報",
+      "original_title": "",
+      "summary": [],
+      "content": "本文共785字\n東元（1504）與華城在股價已被壓抑一段期間之後，近期在年底展開反彈；權證發行商表示，伴隨其各具業績題材，股價具表現空間，可挑相關認購權證短線操作。\n東元與CIP緊密合作，東元自2019年起連續取得五起陸上變電站統包工程，在台市占率超過35%，這次也是繼彰芳西島、中能及渢妙一號後，與CIP在台第四度攜手，渢妙一號陸上變電站已於9月完成送電。渢妙二號總建置成本逾1,600億元，將籌措約1,400億元債務融資，目標2027年6月底前完成融資到位，且企業購電合約洽談與售價均優於一號；CIP也持續評估在台投資大型儲能及資料中心等基礎建設。\n業務2027年成長重心進一步轉向本業，Dynaciate併表強化東南亞MEP、MDC工程能力，馬來西亞及泰國AIDC貢獻搭配美國大馬達及配電盤、GIS、Busway自製比重提高。近兩年獲利預估上修，海外AIDC與高毛利設備提高中長期成長能見度。\n美國地區變壓器老舊，加以AI資料中心如火如荼地興建，目前變壓器需求仍是供不應求，華城已接2029-2030年訂單，台中廠擴新廠訂單也已接滿。華城的AI資料中心客戶交期在兩年以內，2025年占營收比重10%，2026年達17-18%、2027年22%、2028年可達25%。\n2027年第2季以後已無關稅干擾發生，原物料上漲會陸續反映在產品報價上揚：2026年預計將收到美國關稅退稅4億元，部分已在第3季認列，部分在第4季認列，第2季之後出貨的產品已採用新合約，關稅由客戶負擔。\n華城2027年再有一座新廠投產，訂單已接滿。新廠觀音三B廠2026年第2季起投產；台中廠擴建預計2027年第2季投產，這兩座新廠完工後，隨著產能逐步爬坡，觀音三B廠2026年營收貢獻可達10億元，預估2027年可達30億元，2028年可達40-50億元；台中廠目前營收可達70億元，新產線完工投產後，滿載下營收可翻倍。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
+      "url": "https://money.udn.com/money/story/5739/9951823",
+      "published": "Sun, 20 Dec 2026 16:38:39 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5VHRmdlNkczZjNEtGS1VHSy1IQnNkajJiQkVid2NZeWYzLWw5NmhNbUdyYmJ3ZEpBbnhXYV9SS3RaNmFuOU9HWmxJdTJmRHd1dGlZeUJKWDV2d9IBX0FVX3lxTE1IeTJUbWVNYzBGVVJBVmNUVkIydUZYTmZxcEJEQXE5ZTE3andRYm9QNXhqMnZVVlZZQUZEYnhXM01qLV94NlYwYWR1T2FzS0V4bHBUTXotb1NPYTlhbnZZ?oc=5",
+      "source": "經濟日報",
+      "category": "財經科技",
+      "title": "PQC 之後 QKD 有望躍資安明日之星 聯亞、華星光等光通訊廠發達了 - 經濟日報",
+      "original_title": "",
+      "summary": [],
+      "content": "本文共1297字\nAI與量子運算浪潮引爆資安防護商機，繼PQC（後量子密碼學）引爆熱潮後，國際大廠與歐洲正積極投入QKD（量子金鑰分發）技術，躍資安明日之星。QKD高度結合光通訊、低軌衛星，QKD有望成為下世代資安防護要角，光通訊與低軌衛星廠商將大啖新商機。\nQKD是「Quantum Key Distribution」的縮寫，中文譯為「量子金鑰分發」，是一種利用光的量子特性，讓通訊雙方安全取得加密金鑰的技術。\n簡單來說，QKD是透過單顆光子或極微弱的雷射脈衝傳遞訊號，並利用光學元件控制光子的偏振方向，將不同的光子狀態轉換為數位資訊，藉此建立加密金鑰。由於光子的量子特性，第三方若試圖攔截或竊聽訊號，就可能留下可被通訊雙方察覺的痕跡。\n業界看好，隨著QKD技術逐步走向商用化，可望帶動雷射光源、單光子偵測器及高階濾光片等光學元件需求，台廠中，雷射光源相關供應鏈聯亞（3081）、華星光（4979）、威世波及光環（3234），已布局量子金鑰分發相關光學次模組的光聖（6442），以及深耕光學鍍膜及濾光片的統新（6426）、東典光電（6588）等，均有望掌握新興應用商機。\n業界指出，PQC透過導入可抵抗量子電腦攻擊的密碼演算法，加強資料保護能力；QKD則利用光的量子特性安全分發加密金鑰，並偵測傳輸過程中的竊聽行為，進一步提高資料傳輸的安全性，隨著衛星光通訊技術發展，未來有望突破地面光纖傳輸距離限制，擴大QKD應用範圍。\n看好QKD應用在資安的潛力，歐洲已開始重兵部署。歐美研究機構與一些科技業者今年11月完成建立8,000公里混合式抗量子（Quantum-safe）網路展示，橫跨芝加哥、荷蘭阿姆斯特丹與西班牙畢爾包，結合QKD與PQC技術。\n日商NEC本月也宣布，透過具高抗噪能力的連續變數量子金鑰分發（CV-QKD）技術，搭配高速轉向反射鏡進行光束修正，在白天戶外、無須光纖的環境下，完成約340公尺的量子金鑰分發實驗。\n低軌衛星也是QKD未來重要發展方向之一，隨著低軌衛星密度增加，透過衛星搭載量子光源及光學通訊設備，可與地面接收站進行量子金鑰分發。\n無論是透過光纖還是低軌衛星傳輸，光通訊都是QKD系統的關鍵，依不同技術路線，涉及各類雷射光源、光偵測器及濾光片等元件。\n其中，QKD在建立密鑰的過程中，需使用到雷射及濾光片，台廠聯亞、華星光、威世波及光環皆已布局雷射光源生產，統新及東典光電則是老牌濾光片大廠，深耕光學鍍膜與濾光片領域，有望迎來新商機。\n聯亞受惠AI基建需求，積極擴張上游雷射磊晶片產能。\n華星光、光環也布局雷射晶片加工及光電元件生產，包含切割、鍍膜、測試等。華星光產能則緊跟聯亞腳步，年產能持續翻倍。\n威世波異軍突起，不僅自主開發CW Laser產品，今年更是投入4.5億元建置中壢新廠，切入後段封裝測試，未來隨著QKD技術逐步商用化，相關雷射光源廠商也有機會搶攻新興應用市場商機。\n統新及東典光電也積極掌握地面及衛星光通訊商機，隨著光通訊傳輸規格提升，以及低軌衛星部署規模擴大，高階濾光片需求可望持續成長。未來若QKD技術加速導入地面及衛星通訊網路，也有望為具備高階光學鍍膜及濾光片技術的台廠開拓新商機。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
+      "url": "https://money.udn.com/money/story/5612/9952187",
+      "published": "Sat, 19 Dec 2026 08:00:00 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92eHpDUElfYkZTbTNlQWhEaDAyQXZ5ckJnOHlJeGxWT1BQTEFPRWNYVjB3YzBHemhpNElwUHpwZkU2MUlXYWtPTmxmRmdEX3YtTVYtNlNRZktfd9IBX0FVX3lxTE1PRTNRU2lsczR6NEFGS3pKTXpnNFd3SGRDdjJIVXRlOG5qWmczVVhuLWxoblIxMXVuYk9DdEluN0xMRlUxUU5NeG1nNFUxaG9QOHdYY0p3TzRSSi1fWU8w?oc=5",
       "source": "經濟日報",
       "category": "財經科技",
@@ -2427,20 +2469,6 @@
       "content": "本文共697字\n全球科技股歷經評價修正與AI獲利疑慮的連番夾擊，12月16至18日強勢反攻，費城半導體指數兩三累計上漲逾15%。根據Bloomberg統計顯示，費半近一月報酬由16日的負2.5%，一天之內翻正為上漲5.6%，那斯達克、南韓KOSPI與日經225指數的近一月報酬也同步由負轉正；台股加權指數已連續三個交易日收紅，但盤中震盪幅度仍大。\n野村全球品牌基金經理人呂丹嵐表示，有時股市大幅修正，不一定代表經濟或金融體系出問題。目前全球經濟尚未出現明顯衰退跡象，近期防禦型與高品質股票補跌、機構法人部位相對乾淨，顯示市場可能已反映相當程度的負面消息，較傾向解讀為修正進入末跌段。不過美國散戶看多情緒再度升溫、籌碼尚未完全沉澱，這波反彈是正面訊號，但還不宜直接認定股市已經完成築底反彈。\n呂丹嵐以電影《玩命關頭》形容當前市場，AI大幅提升研究效率，ETF則加速資金流動，使股市呈現F3特徵：更快速（Fast）、更集中（Focused）、更猛烈（Furious）。AI需求仍強，但市場焦點已轉向企業能否將需求兌現為營收與獲利。隨報酬愈趨集中於少數領先股，主動投資關鍵不再只是選股勝率，而是提高高信念持股的報酬貢獻，並透過停損紀律與合理評價控管下檔風險。\n主動野村亞洲科技ETF（00420A）經理人王柏強表示，亞洲是全球AI硬體供應鏈的心臟，晶圓代工、伺服器、記憶體到設備材料各有關鍵角色，費半反彈對亞洲科技股的帶動也最直接。不過，美光（Micron）公布財報後股價盤後走低，提醒市場已從買題材走向驗獲利，即使同一產業，個股表現也將明顯分化；選股將聚焦訂單能見度高、具定價能力的龍頭企業，並隨財測與評價變化靈活調整。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
       "url": "https://money.udn.com/money/story/5607/9951754",
       "published": "Sun, 20 Dec 2026 10:42:48 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 19:45"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RTZvcEFXS2FMMnA4Q0g5RDR5WTdCZnRmcG9qdTY3YkY2ak9Ubm1OZHZ4R3llbm5Zd3NVbjZjWTZKOUtab0xoWXdqRUZsX21CdUtobnhYaFhOZ9IBX0FVX3lxTE9TZkxXWi1hOTl0ZUpqRmxlWEp0OXIzUTFWRjdnNGFFb1VzaGotVnU1QnFISktBcV9vWW44OEswQzhMOXlnOE9UOWFXRWpDdTFNZHdkYmRhb0NvbTRVTG9F?oc=5",
-      "source": "經濟日報",
-      "category": "財經科技",
-      "title": "華碩董座施崇棠：AI 伺服器持續三位數成長 力挺黃仁勳為 AI 關鍵領袖 - 經濟日報",
-      "original_title": "",
-      "summary": [],
-      "content": "本文共937字\n  AI重點\n    施崇棠表示明年AI伺服器仍維持3位數成長目標。    東南亞出貨暫停但需求強勁，訂單將轉向歐美市場。    他力挺黃仁勳是全球AI關鍵領袖，華碩持續All-in on AI  \n華碩（2357）董事長施崇棠20日晚間表示，明年人工智慧（AI）伺服器維持三位數成長目標不變，東南亞市場已經暫停出貨，但因為需求很強，訂單與客戶持續增長，將轉到歐美市場，並為輝達（NVIDIA）執行長黃仁勳抱屈，力挺黃仁勳是全球AI產業的關鍵領袖。\n華碩今天舉行旺年會，席開800多桌，現場並有汽車抽獎，還有加碼抽獎。施崇棠在會前接受媒體訪問時，作出以上表示。針對近期AI市場的雜音與波動？他說，這是短期波動，雲端巨頭的資本支出節奏可能高低起伏，華碩有信心度過周期波動，繼續參與AI發展。\n東南亞AI伺服器暫停出貨 華碩轉向歐美市場供貨\n針對東南亞AI伺服器被禁止出貨，他說，針對D1組的國家，華碩已主動暫停出貨，並申請核准。但是客戶需求仍強，華碩將供貨優先安排給歐美雲端算力客戶，並表示會遵循美國商務部BIS監管措施。\n針對輝達改採租賃GPU商業模式，他說，輝達改採租賃，相關安排較可能先用於東南亞等地，而非美國市場。過去出售設備後，輝達已完成銷售；現在改採租賃後，則要等終端客戶使用並回饋，還要承擔設備折舊，商業模式更複雜。\n至於新興雲端供應商（Neoclound）訂單是否改變？他說，重大科技革命初期常出現投資回報與泡沫化疑慮；若AI能帶來實際價值，選擇有實力競爭的客戶，風險便較可控。華碩有客戶進入「白金」層級，華碩也是唯一後來進入該層級的業者，華碩的訂單與客戶仍在快速擴大，對未來營運成長有高度信心。\n施崇棠力挺黃仁勳 AI長期發展趨勢不變\n施崇棠肯定黃仁勳的前瞻策略與多年來對產業生態系的巨大貢獻，並指出在突破性科技浪潮影響力擴大後，資源限制、法遵合規與社會價值平衡都是必經課題。他認為，水能載舟亦能覆舟，所有產業參與者都須共同擔當責任以確保科技向善，同時，相信以輝達與黃仁勳的深厚底蘊與智慧，定能持續精進並進化為更全面的企業。\n施崇棠深信，AI是不可逆轉的結構性變革，正重塑軟體架構並大幅提升生產力，而遞迴自我改進技術（RSI）的進展更讓超級人工智慧（ASI）出現曙光。華碩將持續貫徹All-in on AI策略，結合內化多年的設計思維與從論文到產品的底層研究精神，在高度變動的AI新世代中開創新局。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
-      "url": "https://money.udn.com/money/story/5612/9951729",
-      "published": "Sun, 20 Dec 2026 10:13:14 GMT",
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-20 19:45"
@@ -2460,6 +2488,20 @@
       "fetched_at": "2026-12-20 19:45"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RTZvcEFXS2FMMnA4Q0g5RDR5WTdCZnRmcG9qdTY3YkY2ak9Ubm1OZHZ4R3llbm5Zd3NVbjZjWTZKOUtab0xoWXdqRUZsX21CdUtobnhYaFhOZ9IBX0FVX3lxTE9TZkxXWi1hOTl0ZUpqRmxlWEp0OXIzUTFWRjdnNGFFb1VzaGotVnU1QnFISktBcV9vWW44OEswQzhMOXlnOE9UOWFXRWpDdTFNZHdkYmRhb0NvbTRVTG9F?oc=5",
+      "source": "經濟日報",
+      "category": "財經科技",
+      "title": "華碩董座施崇棠：AI 伺服器持續三位數成長 力挺黃仁勳為 AI 關鍵領袖 - 經濟日報",
+      "original_title": "",
+      "summary": [],
+      "content": "本文共937字\n  AI重點\n    施崇棠表示明年AI伺服器仍維持3位數成長目標。    東南亞出貨暫停但需求強勁，訂單將轉向歐美市場。    他力挺黃仁勳是全球AI關鍵領袖，華碩持續All-in on AI  \n華碩（2357）董事長施崇棠20日晚間表示，明年人工智慧（AI）伺服器維持三位數成長目標不變，東南亞市場已經暫停出貨，但因為需求很強，訂單與客戶持續增長，將轉到歐美市場，並為輝達（NVIDIA）執行長黃仁勳抱屈，力挺黃仁勳是全球AI產業的關鍵領袖。\n華碩今天舉行旺年會，席開800多桌，現場並有汽車抽獎，還有加碼抽獎。施崇棠在會前接受媒體訪問時，作出以上表示。針對近期AI市場的雜音與波動？他說，這是短期波動，雲端巨頭的資本支出節奏可能高低起伏，華碩有信心度過周期波動，繼續參與AI發展。\n東南亞AI伺服器暫停出貨 華碩轉向歐美市場供貨\n針對東南亞AI伺服器被禁止出貨，他說，針對D1組的國家，華碩已主動暫停出貨，並申請核准。但是客戶需求仍強，華碩將供貨優先安排給歐美雲端算力客戶，並表示會遵循美國商務部BIS監管措施。\n針對輝達改採租賃GPU商業模式，他說，輝達改採租賃，相關安排較可能先用於東南亞等地，而非美國市場。過去出售設備後，輝達已完成銷售；現在改採租賃後，則要等終端客戶使用並回饋，還要承擔設備折舊，商業模式更複雜。\n至於新興雲端供應商（Neoclound）訂單是否改變？他說，重大科技革命初期常出現投資回報與泡沫化疑慮；若AI能帶來實際價值，選擇有實力競爭的客戶，風險便較可控。華碩有客戶進入「白金」層級，華碩也是唯一後來進入該層級的業者，華碩的訂單與客戶仍在快速擴大，對未來營運成長有高度信心。\n施崇棠力挺黃仁勳 AI長期發展趨勢不變\n施崇棠肯定黃仁勳的前瞻策略與多年來對產業生態系的巨大貢獻，並指出在突破性科技浪潮影響力擴大後，資源限制、法遵合規與社會價值平衡都是必經課題。他認為，水能載舟亦能覆舟，所有產業參與者都須共同擔當責任以確保科技向善，同時，相信以輝達與黃仁勳的深厚底蘊與智慧，定能持續精進並進化為更全面的企業。\n施崇棠深信，AI是不可逆轉的結構性變革，正重塑軟體架構並大幅提升生產力，而遞迴自我改進技術（RSI）的進展更讓超級人工智慧（ASI）出現曙光。華碩將持續貫徹All-in on AI策略，結合內化多年的設計思維與從論文到產品的底層研究精神，在高度變動的AI新世代中開創新局。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
+      "url": "https://money.udn.com/money/story/5612/9951729",
+      "published": "Sun, 20 Dec 2026 10:13:14 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-20 19:45"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ENDh3c2pUbUwyaUV1RTlWTEdtSVBkUzZhRlhKMThYMnZmNGE4alBJQ05BV2JYRGp5OG9QQm9zQ1RUeXA4RUV3UmRGM2NDWmhnbmc4a2pJSXN0UdIBX0FVX3lxTFBhcEdPUERLRE9sXzFWWkdXamtJVHdBQUV6N213VkxNdkZfdTRkLUtzOWFUZVBxQ0NSd0JZUDNzdGs2RFM2LVVhME9jRExWZkJwTjVJaTJnSjVlQ3lIVXBJ?oc=5",
       "source": "經濟日報",
       "category": "財經科技",
@@ -2474,60 +2516,18 @@
       "fetched_at": "2026-12-20 13:58"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLWjE1enpndjVXdjZzbmN2MGJBSS1uSEVpeWxxMUdVX3FxNnliem9fM1pNVnZUUHNKbGpsaXdLeWtfSDJEWnBXZ0E0Y21hT3R6bnVXcFNCR1B6dw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14WkdPa3NzMUJHODh2TmFhOWhCSU9HenlGZDFqbWdGUUllUkNoU0ZmMC1RdjhMbE9HMWptQ2k2Qjh3WW1wX3diREctVUM2cFp5TnJheTVMWVZjZnPSAWBBVV95cUxNMlpRNXpfZ0RoZF9UY1VqZWxLVWZYNFd1TUpUUWxud0tKRWZQQy1MaDhkS1JkSUVHQUJ2VHk3MnpoTHg1bjBXS3RoQ0gxQm9zeDJzdnpuWXcxamc1cThVcF8?oc=5",
       "source": "經濟日報",
       "category": "財經科技",
-      "title": "泰鼎-KY 泰國一廠驚傳火警無人員傷亡 預期不影響整體生產及出貨安排 | 產業熱點 | 產業 - 經濟日報",
+      "title": "美時期保證金調高 - 經濟日報",
       "original_title": "",
       "summary": [],
-      "content": "本文共258字\n台商泰國第一大PCB廠商泰鼎-KY（4927）今日說明，公司之泰國重要子公司 Apex Circuit (Thailand) Co., Ltd. 泰國一廠於115年12月20日當地時間12時30分發生火災，經消防單位協助，火勢已於1個小時內迅速撲滅，無人員傷亡。\n泰鼎指出，公司廠房及生產設備均已投保火險，目前正進行相關設備損害評估及後續理賠作業。受影響之產能可透過其他廠區彈性調度，預期不影響整體生產及出貨安排。經初步評估，本事件對公司財務及業務尚無重大影響。後續將配合相關單位釐清起火原因，並持續強化廠區安全管理。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
-      "url": "https://money.udn.com/money/story/5612/9951954",
-      "published": "Sun, 20 Dec 2026 13:39:27 GMT",
+      "content": "本文共96字\n臺灣期貨交易所公告，今（21）日盤後將調高美時期貨（SAF）保證金為現行所屬級距適用比例的1.5倍，期交所依規定自12月21日一般交易時段結束後起實施，並於12月24日一般交易時段結束後恢復。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容\n前往頁面",
+      "url": "https://money.udn.com/money/story/11112/9951927",
+      "published": "Sun, 20 Dec 2026 16:23:07 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HVUszNnlKOHd2dzc3T1RrTTZ2c200VDg1d2xoaTY2U3lmd3J3TlYxMkVBRm95by0xMHd1ZFpRbUt3Q3FEZlRWd3pZMlBrVlZPZnpoVHpFUHgtQdIBX0FVX3lxTE5sTjdqQlo3MmxCa2piQ01SS1p5RFl1R1dvd1RQQWdMMDlJRjdRX01hT0pnd283NkFtNkk1eU1yVEYtWnVZbXR5R3VwVkZ4OTN5Qnh2RnpfX3pmS1phM2dz?oc=5",
-      "source": "經濟日報",
-      "category": "財經科技",
-      "title": "美認定違規轉供先進半導體、AI 伺服器 國安黑名單驚見十家台廠 - 經濟日報",
-      "original_title": "",
-      "summary": [],
-      "content": "本文共954字\n據聯邦公報18日公布的28頁文件，負責監督出口管制的美國商務部以國安及技術轉移風險疑慮為由，將47個對象列入出口管制實體清單。台灣共十家企業與兩名個人入列。\n根據美國商務部工業暨安全局（BIS）公告，台灣上榜的12個實體中，包括台灣天虎國際物流、飛虎智能、華運國際物流、長頴國際貿易、商富、德晉科技（3466）、塞席爾商速朋科技及優必達台灣八家企業，以及彭志龍（Peng Zhilong）、王凱平（Wang Kai-Ping）兩名個人。其中上櫃股票德晉強調，是受前員工波及。\n美方認定，這十個台灣實體及三家日本企業，涉及將用於開發尖端超級智慧（SI）技術的先進半導體及伺服器轉供未經授權的最終使用者。\n新增對象買任何受美國《出口管理條例》（EAR）規範的物品，都要先取得許可，而且審查時預設是拒絕批准，基本上被禁止取得美國的先進技術。\n另外兩家上榜的台灣企業為Alprotek Technology Limited及瑞仕通科技。美方認定，這些企業存在將先進運算品項轉供中國研發超級智慧的不可接受風險，且在最終用途查核期間，就美國原產物項的進口情況有拖延、規避或誤導行為。這二家企業也被加註「註腳4」，適用更嚴格的外國直接產品規則（FDPR）。\n新增對象包括印尼、巴西、中國大陸、法國、日本、馬來西亞、巴基斯坦、新加坡、南韓、台灣、泰國及阿拉伯聯合大公國，共12個國家和地區，其中有三家陸企。\n新加坡雲端服務業者Megaspeed的印尼子公司Megaspeed International Indonesia等多家區域性雲端服務業者被列入實體清單，理由是這些企業涉及或未來可能涉及將先進運算商品轉供「令人關切的最終用途與最終使用者」風險重大，包含向令人關切的遠端最終使用者提供大量算力。對此，Megaspeed尚未置評。\n值得注意的是，美方原本有一條「關聯企業規定」：被列入清單的公司持股50%以上的子公司，會受到同樣限制。不過這條規定目前暫停適用。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
-      "url": "https://money.udn.com/money/story/5612/9950775",
-      "published": "Sat, 19 Dec 2026 17:33:48 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:57"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55ZFZTSnRUTjFDNk16NGVrU3A2NlBpQlFSem9JbHBZbDM3bVg0VmNSdVlZVHFKM0hGZGd4bHQ2bnVrSFpQRXpTTWxPTmNxUmRaLUxHN3ltV3FfM1nSAWBBVV95cUxQYzRLWFlzM3d5enNsM1pSUktwUjEyLTJaeDVwM19GUzlNRUl0NU9xei0tNlN6c2VpWVBWRTI5d0NORkl4NEZGZ3dWSG9tX1JaTU9yMkoyUlJlZ3MwMFI1NVg?oc=5",
-      "source": "經濟日報",
-      "category": "財經科技",
-      "title": "期交所調高美時期貨保證金 - 經濟日報",
-      "original_title": "",
-      "summary": [],
-      "content": "本文共209字\n台灣期貨交易所12月21日調高美時（1795）期貨（SAF）保證金為現行所屬級距適用比例的1.5倍。\n本次調高係美時經證交所於12月17日公布為處置有價證券，處置期間為12月18日至12月24日，期交所依規定自12月21日一般交易時段結束後起實施，並於證券市場處置期間結束後，於12月24日一般交易時段結束後，恢復為調整前保證金。\n參照證券市場處置措施，調整期間如遇休市、有價證券停止買賣、全日暫停交易，則恢復日順延執行。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容",
-      "url": "https://money.udn.com/money/story/11112/9951543",
-      "published": "Sun, 20 Dec 2026 07:24:45 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 19:45"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hak5zbFhTTXFVZ05YeHhqZjllR2M3bmQ1bnU0VWpSeGZFTldiSWRxWkcwenlWcTg3OGtNZWc2V2hKaHVWdEV2QlFyeGxxZFg5N0F0c01mZjh6UdIBX0FVX3lxTE5TR3U5U3huWURZQl9YQk9fQWZvNV9waUNObzlXd0ZDYWlWTWFEWFBfWkdyZ19IMzREQWhRRDBUVzJXeWJpUGpTd2dGV3NZUlptN2NtUFdCZUhnSkd6VUtj?oc=5",
-      "source": "經濟日報",
-      "category": "財經科技",
-      "title": "匯市最前線／台幣32.9~33.2元整理 - 經濟日報",
-      "original_title": "",
-      "summary": [],
-      "content": "本文共111字\n國際美元自高檔回落，加上台股延續反彈、央行升息半碼，新台幣上周五（18日）收在33.105元，小升1.5分，不過上周新台幣匯價全周累計貶值0.9分，貶幅0.03%。匯銀人士認為，短線匯價預估在32.9至33.2元區間整理。\n※ 歡迎用「轉貼」或「分享」的方式轉傳文章連結；未經授權，請勿複製轉貼文章內容\n前往頁面",
-      "url": "https://money.udn.com/money/story/5612/9950756",
-      "published": "Sat, 19 Dec 2026 17:43:00 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://ent.ltn.com.tw/news/breakingnews/5678824",
@@ -2698,20 +2698,6 @@
       "fetched_at": "2026-12-20 19:45"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VaGs5MmZja3dfYTl1Q05qUFIwRzluVnZjclJoNm1WbkNJWmduRzhmVTlsOU5SVjVELU1BaHZLWlhZYTM5VjhrdjNHRFJfd9IBTEFVX3lxTE02dldTbFpHaG9xcVQ1ZG13N3VKQ1FPT0UwX0w4a2hCRzBCR0h3MFhSaFpvZmNaRnc2bS03d1FmTUhzZVBnTi00eXVhVFQ?oc=5",
-      "source": "ETtoday 星光雲",
-      "category": "娛樂焦點",
-      "title": "童年神作回來了！《家庭教師》宣布製作全新動畫　5原班聲優登台 - ETtoday星光雲",
-      "original_title": "",
-      "summary": [],
-      "content": "記者陳芊秀／綜合報導\n日本經典動漫《家庭教師HITMAN REBORN！》回來了！今年適逢電視動畫播出20週年，官方今（20日）在「Jump Festa 2027」活動中宣布啟動全新動畫企劃。原作者天野明也特別繪製全新插畫，感性表示：「動畫《REBORN！》再度開始跳動了。」\n▲日本經典動漫《家庭教師》宣布將製作全新動畫。（圖／翻攝自X）\n製作全新動畫！5名原班聲優登台\n《家庭教師HITMAN REBORN！》20日在千葉幕張展覽館舉行的「Jump Festa 2027」活動中，正式宣布製作全新動畫，並邀請當年替里包恩、澤田綱吉、獄寺隼人、山本武及六道骸配音的NEEKO、國分優香里、市瀨秀和、井上優、飯田利信等5位聲優登台。這也是該作品繼2009年後，睽違17年再度於「Jump Festa」官方舞台舉辦專屬活動。\n天野明親繪全新插畫 感謝粉絲支持\n為紀念新動畫啟動，原作者天野明特別繪製全新插畫，並發表感言：「這次又能夠製作動畫了，我真的非常開心！這一切也都多虧了一直以來支持我們的粉絲們。」她也不忘感謝當年參與動畫製作的工作人員，打造出至今仍受到粉絲喜愛的作品。\n▲《家庭教師》漫畫家天野明親筆信感謝粉絲支持。（圖／翻攝自X）\n官方公開特報影片\n天野明透露，目前全新動畫企劃仍有許多準備工作，需要再等待一段時間，感性表示：「既然動畫《REBORN！》再度開始跳動了，我希望能和大家一起懷抱著興奮的心情等待。」官方YouTube頻道也同步公開特報影片，至於動畫形式、播出時間及聲優陣容等詳細資訊，將於日後陸續揭曉。\n▲《家庭教師》5位聲優在「Jump Festa 2027」合體。（圖／翻攝自X）\n經典動漫回歸 明年舉辦首場Live活動\n《家庭教師HITMAN REBORN！》由天野明創作，2004年至2012年於《週刊少年Jump》連載，電視動畫則於2006年至2010年播出，講述平凡國中生澤田綱吉遇見嬰兒殺手里包恩後，被培育成黑手黨彭哥列家族第10代首領候選人的成長故事，台灣則是於2007年播出動畫版。如今除了全新動畫，官方也宣布將於2027年9月4日在東京舉辦作品首場座談暨Live活動，演出名單將另行公布。",
-      "url": "https://star.ettoday.net/news/3291887",
-      "published": "Sun, 20 Dec 2026 05:16:00 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 19:45"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92RU53cDMwUS1KNk4wSUVwZExCazJSbEVabFg3VWpqNGJkMzJwb2x2NEhGblp3MnlxM1liY0JBdUNCMFVJTjktdExGOEM4Z9IBTEFVX3lxTE0xSzhJdEZRdDZUcmJOUl83c3N3elloeWxxU1JrOFpmUjBFZS02WUJrUFlsSS0xZl9jR3h6Z1hBM2FSSnlxM1M0enJ1NHI?oc=5",
       "source": "ETtoday 星光雲",
       "category": "娛樂焦點",
@@ -2726,18 +2712,18 @@
       "fetched_at": "2026-12-20 19:45"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOckJrYmd1dFREdktLTG1Hc3Z0QXlRcUNId0R5Y1hDSnBDZ0trQUVZa1U5d0d6RmJvZjE4eVpSay1fR1ZYS3dUNnA1QTZVQdIBTEFVX3lxTE83aEFLNUY3Q0lyQnppdUN3RlNoOWc4b1J1aWx3S0lDQ3dtNW94RUdJWFdPV3o3bEZRY2pOSHBtSzVSZ0MxcjNRNmJXazU?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VaGs5MmZja3dfYTl1Q05qUFIwRzluVnZjclJoNm1WbkNJWmduRzhmVTlsOU5SVjVELU1BaHZLWlhZYTM5VjhrdjNHRFJfd9IBTEFVX3lxTE02dldTbFpHaG9xcVQ1ZG13N3VKQ1FPT0UwX0w4a2hCRzBCR0h3MFhSaFpvZmNaRnc2bS03d1FmTUhzZVBnTi00eXVhVFQ?oc=5",
       "source": "ETtoday 星光雲",
       "category": "娛樂焦點",
-      "title": "直擊／田馥甄演唱會水池真的有錢！抖內大戶是她...鏡頭一拍全場暴動 - ETtoday星光雲",
+      "title": "童年神作回來了！《家庭教師》宣布製作全新動畫　5原班聲優登台 - ETtoday星光雲",
       "original_title": "",
       "summary": [],
-      "content": "記者蔡琛儀／台北報導\n田馥甄12日起在台北小巨蛋橫跨2週，連開6團舉辦「要去什麼地方」演唱會，帶領近7萬名「團員」朝聖這趟感動的旅程。田馥甄這次為演唱會打造獨有的水池舞台，除了全新的「有時高有時長」古董刺繡手工蕾絲拼接無性別服裝，還換上「有時光有時亮」馭水則發銀光閃閃女神造型，深情演唱〈懸日〉、〈靜脈〉、〈坍塌〉令人聽得揪心，蛋頂更特別製作了巨大的「田之穹頂」，光芒隨著田馥甄歌聲穿透天際，呈現視覺張力。\n▲田馥甄穿上全新的「有時高有時長」古董刺繡手工蕾絲拼接無性別服裝。（圖／何樂音樂提供）\n不過她笑說，昨天自己說這個池子是許願池，沒想到真的有人丟銅板進來，「好啦算是給領隊表現好的小費，我昨天算21元，今天好像有比較多欸。」隨後驚呼裡面竟然有50元銅板，「天啊這位大德，50元的銅板欸，謝謝，這個抖內非常感謝。」\n而抖內50元的「大戶」就是今晚已經第五刷的「老婆」Selina，鏡頭一拍到在搖滾區笑得花枝亂顫的Selina，全場立刻爆出熱烈尖叫聲，田馥甄幽默說：「Selina是富婆啦，謝謝這位大德。」又表示坐在Selina後面的女子是Selina的財務會計師，「不知道會不會跟我們申請50元發票？不會吼？這是抖內吼？」或許是即將下班，她今天心情相當不錯，又是跳舞，又是接受觀眾點歌唱了〈靈魂伴侶〉、〈餘波盪漾〉、〈花花世界〉等，寵粉無極限。\n▲▼田馥甄發現Selina在台上的水池投了50元硬幣。（圖／何樂音樂提供、讀者提供）\n田馥甄形容，這個場景落下的水滴讓她想到每個現場觀眾，也都帶著自己的故事來到演唱會現場，「他們各自落下，各自泛起了漣漪，漣漪互相交會、相融，我覺得很美，就像我們今天一樣，我相信生命是會影響生命的。」她分享前陣子聽到自己長期合作的按摩師的女友抗病多年離世，對方按摩時邊向田馥甄訴說這件事，當場情緒潰堤落淚。\n她跟對方說：「我說我覺得她還在耶，因為你的雙手在幫我緩解疲憊時，你那雙手是曾經牽過她的手、擁抱過她的手，我感覺到她跟你還在一起，甚至還在我的身上緩解那些疲憊，我覺得她還在欸，這就是生命會影響生命的感覺。」她感性說：「一個曾經溫暖過每個人，她活在未來你善待別人的溫柔裡面，就是這個感覺，希望今天每個人在這裡聽歌也好，看漂亮的風景也好，我們互相交會，消融之後散開，每個人在自己的生活、生命能有個美好的感染。」\n▲田馥甄「要去什麼地方」演唱會迎接最終場。（圖／何樂音樂提供）",
-      "url": "https://star.ettoday.net/news/3292063",
-      "published": "Sun, 20 Dec 2026 13:15:00 GMT",
+      "content": "記者陳芊秀／綜合報導\n日本經典動漫《家庭教師HITMAN REBORN！》回來了！今年適逢電視動畫播出20週年，官方今（20日）在「Jump Festa 2027」活動中宣布啟動全新動畫企劃。原作者天野明也特別繪製全新插畫，感性表示：「動畫《REBORN！》再度開始跳動了。」\n▲日本經典動漫《家庭教師》宣布將製作全新動畫。（圖／翻攝自X）\n製作全新動畫！5名原班聲優登台\n《家庭教師HITMAN REBORN！》20日在千葉幕張展覽館舉行的「Jump Festa 2027」活動中，正式宣布製作全新動畫，並邀請當年替里包恩、澤田綱吉、獄寺隼人、山本武及六道骸配音的NEEKO、國分優香里、市瀨秀和、井上優、飯田利信等5位聲優登台。這也是該作品繼2009年後，睽違17年再度於「Jump Festa」官方舞台舉辦專屬活動。\n天野明親繪全新插畫 感謝粉絲支持\n為紀念新動畫啟動，原作者天野明特別繪製全新插畫，並發表感言：「這次又能夠製作動畫了，我真的非常開心！這一切也都多虧了一直以來支持我們的粉絲們。」她也不忘感謝當年參與動畫製作的工作人員，打造出至今仍受到粉絲喜愛的作品。\n▲《家庭教師》漫畫家天野明親筆信感謝粉絲支持。（圖／翻攝自X）\n官方公開特報影片\n天野明透露，目前全新動畫企劃仍有許多準備工作，需要再等待一段時間，感性表示：「既然動畫《REBORN！》再度開始跳動了，我希望能和大家一起懷抱著興奮的心情等待。」官方YouTube頻道也同步公開特報影片，至於動畫形式、播出時間及聲優陣容等詳細資訊，將於日後陸續揭曉。\n▲《家庭教師》5位聲優在「Jump Festa 2027」合體。（圖／翻攝自X）\n經典動漫回歸 明年舉辦首場Live活動\n《家庭教師HITMAN REBORN！》由天野明創作，2004年至2012年於《週刊少年Jump》連載，電視動畫則於2006年至2010年播出，講述平凡國中生澤田綱吉遇見嬰兒殺手里包恩後，被培育成黑手黨彭哥列家族第10代首領候選人的成長故事，台灣則是於2007年播出動畫版。如今除了全新動畫，官方也宣布將於2027年9月4日在東京舉辦作品首場座談暨Live活動，演出名單將另行公布。",
+      "url": "https://star.ettoday.net/news/3291887",
+      "published": "Sun, 20 Dec 2026 05:16:00 GMT",
       "extracted_ok": true,
       "translated": false,
-      "fetched_at": "2026-12-21 00:57"
+      "fetched_at": "2026-12-20 19:45"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vM2N2SXRhM1MtZ0VIQzlXQThhZXRCN3pObXVWOGxsUldkNU1pTzl0NmlmVC01dExUYmpLeGVmQjhXbll5YUdMR0dnWDRVUdIBTEFVX3lxTE1kb1ZNUW1EYm5SYlVjOVRCT2pLVGhOWlVhSUc2a0czTHdPLU0xYTBsYTJuY29mWkZVVWVVVUdaWDlPbFFxNWRrX0doWFk?oc=5",
@@ -2768,20 +2754,6 @@
       "fetched_at": "2026-12-19 21:56"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VTEYxR2YtMVJSdEVEM3I5bk9VRXpTOXhqdUwwcmx4S3U3VXFDZWJLZGxFbUM1Y1czM0JIME90a1BmM2QyZjBZa3U2dHdiUdIBTEFVX3lxTE1tOWJiaGV0eXhfYmpsaG5JX2hpdEFrR3poVmZYUmh4cGFYWkZiaVZMV3FQQUVOUjFaeEhSR1IxVGNQd3pNSjZhZkFPY2g?oc=5",
-      "source": "ETtoday 星光雲",
-      "category": "娛樂焦點",
-      "title": "短劇男神自嘲片酬大減「日薪300」！認了被AI打敗…片約雪崩剩1部 - ETtoday星光雲",
-      "original_title": "",
-      "summary": [],
-      "content": "記者陳芊秀／綜合報導\n大陸短劇男神曹天愷曾演紅爆款劇《引她入室》，近日在直播中自嘲是「過氣演員」，模擬片方詢價卻只開出人民幣300元（約台幣1482元）預算，當場轉向觀眾感嘆寧願在家演給粉絲看賺打賞，也不想熬夜20小時拍戲；他日前受訪更坦言真人短劇行業「被AI打敗」，片約大減，引發網友熱烈討論。\n▲短劇男神曹天愷直播自嘲片酬「日薪300」，引發粉絲關注。（圖／翻攝自微博）\n自嘲過氣卑微 喊話在家演賺打賞\n曹天愷在直播中感嘆過氣演員相當卑微，隨即一人分飾兩角，模擬接到片方詢問檔期，對方稱預算不高、僅開出「300」，他立刻問回「再往前兩句」，對方重問「有檔期嗎？」他秒回「沒有」。他無奈喊話：「我在家分分鐘把戲給自己演了，我演給你們看……你們看得開心的給我刷點（打賞），都比那邊掙得多，我還出去熬夜，熬20個小時，還要連軸不睡覺。」有網友轉發影片指出，他在紅果擁有43萬粉絲，卻傳出一天片酬僅300元。\n▲曹天愷擁有結實肌肉身材，常在直播健身，近日吐槽自己過氣，被問價碼對方開「300（指日薪）」。（圖／翻攝自微博）\n認被AI打敗 片約剩一兩部\n事實上，曹天愷日前出席電影活動接受陸媒《封面新聞》訪問時，才坦言：「我們這個行業被AI打敗了。」他表示如今AI劇成本低、產量又多，對真人短劇衝擊極大。過去巔峰時期他一個月能拍3部、一季約8到9部，現在一季卻僅剩「一部以內吧，一兩部吧」，雖然片酬也比以前稍微低一點，但有好作品仍會接拍。\n▲曹天愷回應陸媒時直指「被AI打敗了」，透露片約變少。（圖／翻攝自微博）\n陸網直呼心酸 也有人虧不如轉行\n影片曝光後掀起熱議，網友直呼心酸，留言「好慘啊，這樣不如找個班上了」、「300一天，9000一個月，要不是連軸熬20小時，這個班也上得」；也有人點出「40多萬果粉（紅果粉絲）在現在看來就是過氣演員了，現在很頭部的演員果粉都要200萬以上」。另有網友對金額存疑，笑稱「300一天我有點不信，多加個0吧」，更有人稱讚他身材不錯，敲碗轉行當私教（健身教練）賺更多。",
-      "url": "https://star.ettoday.net/news/3291565",
-      "published": "Sat, 19 Dec 2026 06:59:00 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-20 19:45"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81Q2V5anZUSlFrU2NyR0Y2X3VEVmJDUnJuNlVCUkdKa3BXNS1XcHR2MnVzQWY1ekNzZHA2cy1salJJNmpPMmRUZ2NHOXRMZ9IBTEFVX3lxTE1qdHktVHJSNFdhZG1TMzJCNkNla2szbHJ3U29sdmxlczlZaEtRbTVteEd5TDIyUlRuSTJJSk54YkIzcEpEZllQeHFVNmk?oc=5",
       "source": "ETtoday 星光雲",
       "category": "娛樂焦點",
@@ -2794,6 +2766,20 @@
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-21 00:57"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VTEYxR2YtMVJSdEVEM3I5bk9VRXpTOXhqdUwwcmx4S3U3VXFDZWJLZGxFbUM1Y1czM0JIME90a1BmM2QyZjBZa3U2dHdiUdIBTEFVX3lxTE1tOWJiaGV0eXhfYmpsaG5JX2hpdEFrR3poVmZYUmh4cGFYWkZiaVZMV3FQQUVOUjFaeEhSR1IxVGNQd3pNSjZhZkFPY2g?oc=5",
+      "source": "ETtoday 星光雲",
+      "category": "娛樂焦點",
+      "title": "短劇男神自嘲片酬大減「日薪300」！認了被AI打敗…片約雪崩剩1部 - ETtoday星光雲",
+      "original_title": "",
+      "summary": [],
+      "content": "記者陳芊秀／綜合報導\n大陸短劇男神曹天愷曾演紅爆款劇《引她入室》，近日在直播中自嘲是「過氣演員」，模擬片方詢價卻只開出人民幣300元（約台幣1482元）預算，當場轉向觀眾感嘆寧願在家演給粉絲看賺打賞，也不想熬夜20小時拍戲；他日前受訪更坦言真人短劇行業「被AI打敗」，片約大減，引發網友熱烈討論。\n▲短劇男神曹天愷直播自嘲片酬「日薪300」，引發粉絲關注。（圖／翻攝自微博）\n自嘲過氣卑微 喊話在家演賺打賞\n曹天愷在直播中感嘆過氣演員相當卑微，隨即一人分飾兩角，模擬接到片方詢問檔期，對方稱預算不高、僅開出「300」，他立刻問回「再往前兩句」，對方重問「有檔期嗎？」他秒回「沒有」。他無奈喊話：「我在家分分鐘把戲給自己演了，我演給你們看……你們看得開心的給我刷點（打賞），都比那邊掙得多，我還出去熬夜，熬20個小時，還要連軸不睡覺。」有網友轉發影片指出，他在紅果擁有43萬粉絲，卻傳出一天片酬僅300元。\n▲曹天愷擁有結實肌肉身材，常在直播健身，近日吐槽自己過氣，被問價碼對方開「300（指日薪）」。（圖／翻攝自微博）\n認被AI打敗 片約剩一兩部\n事實上，曹天愷日前出席電影活動接受陸媒《封面新聞》訪問時，才坦言：「我們這個行業被AI打敗了。」他表示如今AI劇成本低、產量又多，對真人短劇衝擊極大。過去巔峰時期他一個月能拍3部、一季約8到9部，現在一季卻僅剩「一部以內吧，一兩部吧」，雖然片酬也比以前稍微低一點，但有好作品仍會接拍。\n▲曹天愷回應陸媒時直指「被AI打敗了」，透露片約變少。（圖／翻攝自微博）\n陸網直呼心酸 也有人虧不如轉行\n影片曝光後掀起熱議，網友直呼心酸，留言「好慘啊，這樣不如找個班上了」、「300一天，9000一個月，要不是連軸熬20小時，這個班也上得」；也有人點出「40多萬果粉（紅果粉絲）在現在看來就是過氣演員了，現在很頭部的演員果粉都要200萬以上」。另有網友對金額存疑，笑稱「300一天我有點不信，多加個0吧」，更有人稱讚他身材不錯，敲碗轉行當私教（健身教練）賺更多。",
+      "url": "https://star.ettoday.net/news/3291565",
+      "published": "Sat, 19 Dec 2026 06:59:00 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-20 19:45"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GbUtoYk5HYkdTd29VX1NTZkM3UVpLZVQtUm9peS1mWDVfMHFTc0J5MXJSVEVUbHdJLVZVZDB4d0lIN3FOY0d4TUo3V295UdIBTEFVX3lxTFBvLVdGQ3lmTm1ESUdXdnlhNExFTzhoSG5meUdHZVY4WTNzY3daSDVlM1BGSXk3dW1UYkl2SnB4V3g5bFdUb2FzZEg5a1E?oc=5",
@@ -2810,6 +2796,20 @@
       "fetched_at": "2026-12-19 21:56"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5Sl9iTDZLWFpyZmNRLUNKa0tvdHg5dE5wNEdCZmNrS3NfeUJKM3h0NjdtaXMxNmcybzFxUzFKTWRxamo0NFF1RzZCbmRWQdIBTEFVX3lxTE1fTVgyb1JEOE8xTjF2XzVsNTQ5eHdDXzROVGcxb2NJUkVkeFFrSl84TGdUaTgyU2w4TGNlQmNPVmg1VTJKaDBwejJNT2c?oc=5",
+      "source": "ETtoday 星光雲",
+      "category": "娛樂焦點",
+      "title": "阿信突現身北流…親留「神秘驚喜」9000人目睹　怪獸寵粉暖舉曝光 - ETtoday星光雲",
+      "original_title": "",
+      "summary": [],
+      "content": "記者黃庠棻／台北報導\n由怪獸、石頭、瑪莎、冠佑、阿信，以及每一位奔赴現場的觀眾共同主演的全新演唱會電影《五月天5525大電影》雙部曲，第一部《五月天5525大電影：昨日重現》將於12月31日跨年正式上映。\n▲五月天怪獸、阿信夜訪5525電影樂園。（圖／相信音樂 提供）\nMAYDAYLAND也再次回歸，在臺北流行音樂中心文化館一樓打造了一座5525電影樂園，自12月11日開幕以來，展場天天湧現長龍、人氣爆棚；日前五月天怪獸與阿信夜訪MAYDAYLAND，除了留下珍貴的親筆簽名，怪獸還親自帶著聯名電吉他與聯名音箱現身，為展場添上滿滿驚喜。\n▲五月天怪獸、阿信夜訪5525電影樂園。（圖／相信音樂 提供）\nMAYDAYLAND不僅迎來人氣回歸的「因為你所以五公仔」，更有首次亮相的「因為你所以五球怪」，成為歌迷必拍亮點；此外，還特別為大電影將「終結孤單迴力軋車與我為5車隊」底座換上電影底片風格，並搭配與歌迷共同交織的演唱會劇照等，將所有細節一一細膩呈現。\n▲五月天怪獸、阿信夜訪5525電影樂園。（圖／相信音樂 提供）\n阿信在台北大巨蛋《五月天5525昨日重現》全球首輪巨大螢幕狂歡盛典前，特別前往MAYDAYLAND，當天直播創下9千多人陪逛MAYDAYLAND，阿信說自己最愛唱片區，因為那是大家認識五月天的起點。\n▲五月天怪獸、阿信夜訪5525電影樂園。（圖／相信音樂 提供）\n怪獸則是在結束台北大巨蛋《五月天5525昨日重現》全球首輪巨大螢幕狂歡盛典後，親自帶著電吉他與音箱前來佈置MAYDAYLAND。貼心的他表示，平時大家只能在舞台上遠遠看到這把吉他，希望透過這次展覽，讓歌迷能更近距離地一睹它的風采。\n▲五月天怪獸、阿信夜訪5525電影樂園。（圖／相信音樂 提供）\n怪獸也分享「剛結束狂歡盛典意猶未盡，但大家可以在跨年時看《五月天5525大電影：昨日重現》，有很多演唱會看不到的視角，在大銀幕上看到不同感覺。」\n▲五月天怪獸、阿信夜訪5525電影樂園。（圖／相信音樂 提供）\n《五月天 5525 大電影：昨日重現》全台合作影城預售開跑，預售限定好禮有五球怪透卡，預售場次為12/31－01/04 部分場次，實際預售時間及開放場次依各影城公告為準。\n▲五月天怪獸、阿信夜訪5525電影樂園。（圖／相信音樂 提供）",
+      "url": "https://star.ettoday.net/news/3291505",
+      "published": "Sat, 19 Dec 2026 04:36:00 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oUTNCTm04amhlSkFxN0poM2s4QVJYeWowa1A0UzFpdExFYU1peWtaZmxWWTQ1MFZqbm1IVjA5bUxZUWlpS2dRWG9CbGE0d1duOE1RYXBKMjIyd9IBX0FVX3lxTE51dnpxeVQwcjBoY3ZuZzVVX1FJX1luT1BTSWQ2QWxtRmlNRUp3SGx3QmlTZFl0RkVUOVlRVjJMRF8xdDV3TGJiSF9TQkhmaG9tblVjMkllWm5XTk5Eb3c0?oc=5",
       "source": "噓！星聞",
       "category": "娛樂焦點",
@@ -2819,20 +2819,6 @@
       "content": "「沙丘：第三部」傳在大陸遭撤檔！原因疑與「達賴喇嘛」相關 網崩潰\n好萊塢科幻史詩最終章「沙丘：第三部」全球票房氣勢如虹，但大陸市場卻在周末前夕驚傳急煞車。北京、上海與深圳等「京滬深」一線城市19、20日場次陸續喊卡，各大戲院同步啟動退票，讓「沙丘3點映取消」於近期直接衝上微博熱搜第一，不少影迷錯愕直呼看不懂。\n外界揣測「沙丘：第三部」撤檔風波恐與戲外訪談有關。據傳因服裝設計師賈桂琳魏斯特（Jacqueline West）先前接受「綜藝報」訪問時曾透露，替男主角「甜茶」提摩西夏勒梅操刀的保羅亞崔迪造型，發想來自「達賴喇嘛」，當時選擇棕色系是想賦予角色悲傷感，讓人物看來近似那樣的形象。\n而該消息在社群發酵後，只要有網友轉傳相關截圖，微博便迅速出現屏蔽或消音跡象，更點燃輿論兩極交火。有中國網友無奈吐槽審查尺度太緊繃、「到底是我瘋了，還是這世界瘋了」；也有人把砲火對準劇組，質疑宣傳與背景調查失靈，「想吃中國人的飯，先砸中國人的鍋」。\n截至目前，官方尚未就撤場原因給出明確說法，至於「沙丘：第三部」最終能否順利在大陸院線上映，仍畫下大問號。\n←上一篇\n專訪／王碩瀚騎古董車撞攝影機險出事 劇組事後崩潰發現：全沒了\n下一篇→",
       "url": "https://stars.udn.com/star/story/10090/9949987",
       "published": "Sat, 19 Dec 2026 03:00:26 GMT",
-      "extracted_ok": true,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:57"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWU0tJN3FIQXhZcndVcG80LUZabmN1UXZkd2FpTkItcDNyQlhfYkx4MFBQUXo0VEpBYTZjSmlnUlBrZmhrYnQweHJNUGJFVVgyMEhGVi1tQjF5QlFCa3Jv0gFfQVVfeXFMUFZTS0k3cUhBeFlyd1VwbzQtRlpuY3VRdmR3YWlOQi1wM3JCWF9iTHgwUFBRejRUSkFhNmNKaWdSUGtmaGtidDB4ck1QYkVVWDIwSEZWLW1CMXlCUUJrcm8?oc=5",
-      "source": "噓！星聞",
-      "category": "娛樂焦點",
-      "title": "被告白「跟你回家」 黃奇斌神回打槍 - 噓！星聞",
-      "original_title": "",
-      "summary": [],
-      "content": "曾獲金曲獎的黃奇斌昨晚單飛開唱，興奮喊唱到爽才回家，台下歌迷熱情回應「跟你回家」，讓他忍不住笑說：「我女兒等我回家洗澡耶！扛女兒很重，當然是爸爸來。」他談到內心激動萬分，怕會緊張到忘詞，因此準備手寫小抄，「很久一段時間沒唱那麼多歌給大家聽，未來希望寫更多歌」。\n除了帶來「咱到遮就為止」等個人作品，黃奇斌看著台下歌迷，用台語感性地說：「男兒有淚不輕彈，但眼淚和感謝我都已深深放在心裡。」他也獻唱茄子蛋的代表作「浪子回頭」、「浪流連」等，面對歌迷許願未來在有座位的場地演出，他笑說大家都跟著他一起長大了，「膝蓋承受的時間有限」。",
-      "url": "https://stars.udn.com/star/amp/story/10092/9952050",
-      "published": "Sun, 20 Dec 2026 14:57:51 GMT",
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-21 00:57"
@@ -2850,6 +2836,20 @@
       "extracted_ok": true,
       "translated": false,
       "fetched_at": "2026-12-20 13:58"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWU0tJN3FIQXhZcndVcG80LUZabmN1UXZkd2FpTkItcDNyQlhfYkx4MFBQUXo0VEpBYTZjSmlnUlBrZmhrYnQweHJNUGJFVVgyMEhGVi1tQjF5QlFCa3Jv0gFfQVVfeXFMUFZTS0k3cUhBeFlyd1VwbzQtRlpuY3VRdmR3YWlOQi1wM3JCWF9iTHgwUFBRejRUSkFhNmNKaWdSUGtmaGtidDB4ck1QYkVVWDIwSEZWLW1CMXlCUUJrcm8?oc=5",
+      "source": "噓！星聞",
+      "category": "娛樂焦點",
+      "title": "被告白「跟你回家」 黃奇斌神回打槍 - 噓！星聞",
+      "original_title": "",
+      "summary": [],
+      "content": "曾獲金曲獎的黃奇斌昨晚單飛開唱，興奮喊唱到爽才回家，台下歌迷熱情回應「跟你回家」，讓他忍不住笑說：「我女兒等我回家洗澡耶！扛女兒很重，當然是爸爸來。」他談到內心激動萬分，怕會緊張到忘詞，因此準備手寫小抄，「很久一段時間沒唱那麼多歌給大家聽，未來希望寫更多歌」。\n除了帶來「咱到遮就為止」等個人作品，黃奇斌看著台下歌迷，用台語感性地說：「男兒有淚不輕彈，但眼淚和感謝我都已深深放在心裡。」他也獻唱茄子蛋的代表作「浪子回頭」、「浪流連」等，面對歌迷許願未來在有座位的場地演出，他笑說大家都跟著他一起長大了，「膝蓋承受的時間有限」。",
+      "url": "https://stars.udn.com/star/amp/story/10092/9952050",
+      "published": "Sun, 20 Dec 2026 14:57:51 GMT",
+      "extracted_ok": true,
+      "translated": false,
+      "fetched_at": "2026-12-21 00:57"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80alZFV3hKaWkzUmdKZ3hvYmlreVllUDU4RlVrOUZ0UTQyckZuR09ORmNSMFM0X2JqRjJ2RUJNc2pwLUdIbndUYkNaaGRZcndONC03MGpKenJyMWdUTUIw0gFfQVVfeXFMTzRqVkVXeEppaTNSZ0pneG9iaWt5WWVQNThGVWs5RnRRNDJyRm5HT05GY1IwUzRfYmpGMnZFQk1zanAtR0hud1RiQ1poZFlyd040LTcwakp6cnIxZ1RNQjA?oc=5",
@@ -2961,21 +2961,7 @@
       "published": "Sun, 20 Dec 2026 13:11:21 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXBMTDFzQjZobUk5OGlROEo2U1E3bnVGVE5EZVZBU3RwZjRVc2c4LWVJSG5UTnQ0eUdvRTF0bXFLQ3pzUlEtSkRGNDF0ZzJaRUVvRDNwYk4ySG0yMDRXUXJUVnlmTm1vVE9lNTRjRG13bFZsVTg4QzlnYjg3WERJSjlFd281eEJNemtWRVp1NFR6UEFmakNlZWpWTWY?oc=5",
-      "source": "三立娛樂星聞",
-      "category": "娛樂焦點",
-      "title": "死刑 娛樂關鍵字 - 娛樂星聞",
-      "original_title": "",
-      "summary": [],
-      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://star.setn.com/tag/2211?utm_source=star.setn.com&utm_medium=topic&utm_campaign=tagid_2211",
-      "published": "Sun, 20 Dec 2026 10:33:36 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kZ2lxSzVoSnhOWkU5U1ZnTFM0dlhOSGdlUmhRaTJMa2Q2X0Zlcnhxano4TXprNEQxTklWajdYVVVZZTFnRG1oOQ?oc=5",
@@ -2989,7 +2975,7 @@
       "published": "Sun, 20 Dec 2026 08:32:29 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1eUd3MkZJQm80bDNVcEE2d3VrTEtXajJnb0hISkhhem5zWEZobXJYLW1wd1c2dVRReVZyUVpYbmxTZGVVdDZ3OQ?oc=5",
@@ -3003,35 +2989,35 @@
       "published": "Sun, 20 Dec 2026 08:32:46 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05X0lGMDdyOHk5R19hZ3EzSTVrbmlremNEMTB3TEoxOXFBYlFxaFZUX0s5QVR3NmNaNVlTNXdfZHR5TDF0YmdVT2tSZFQ?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QT1NVaEtZTnlsQmpMV29aQ3hIemJFaUhMLXpzTmZna041cnNwaXd6NjdyMjlhSUlDMlprc0dHcVhsSVdXS1NpbQ?oc=5",
       "source": "三立娛樂星聞",
       "category": "娛樂焦點",
-      "title": "洋流 娛樂關鍵字 - 娛樂星聞",
+      "title": "14.2 娛樂關鍵字 - 娛樂星聞",
       "original_title": "",
       "summary": [],
       "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://star.setn.com/tag/26771/?p=1",
-      "published": "Sun, 20 Dec 2026 07:02:49 GMT",
+      "url": "https://star.setn.com/tag/124386/",
+      "published": "Sun, 20 Dec 2026 07:02:14 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnZ2ZExTOHNROFplREs2UHEwcjQxcXV2anp5V0xjaHlEN285b3dsWEdqSGNDMDluTGkxOWV2dlNGVERjSFJjaHlISUo2YVY2b1JETFI2WDVRLVVmRzdBUGJjRlc2RWpRajFZaWZVZ1NXY1BDVzZvd29BaEFLZmF5SVZFNzJ2NUlSQXRTNzdrSHgweTlaWksxX1RnTFcxaFlwamQtVWl3?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UeVVfWmN5eFpxZHZuNjNMTmpnWjljb3lRTHlSMlEzaU1CVllqWUh0WlpnUXBTWkVuM0Y3QUdtVG80ajdOYk1QeUxmUlYzY0c4WVc1YnFZY3RONG9LX3J4VS1VSFBBeloxX1lrS2NDbEk?oc=5",
       "source": "三立娛樂星聞",
       "category": "娛樂焦點",
-      "title": "劉德文 娛樂關鍵字 - 娛樂星聞",
+      "title": "黃仁勳 娛樂關鍵字 - 娛樂星聞",
       "original_title": "",
       "summary": [],
       "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://star.setn.com/tag/121773?utm_source=star.setn.com&utm_medium=keyword&utm_campaign=personkeyword",
-      "published": "Sun, 20 Dec 2026 06:34:58 GMT",
+      "url": "https://star.setn.com/tag/145056?p=5&utm_campaign=personkeyword",
+      "published": "Sun, 20 Dec 2026 05:31:42 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54TlpBWll6ZDltUF9MMzJhRERMNzZvcE5fS2ZTb28zVkx4dGlzVFhvN2FqcEgwYWdYd1FrM3NFdklpTnNSWm9lUQ?oc=5",
@@ -3045,7 +3031,21 @@
       "published": "Sun, 20 Dec 2026 11:59:02 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04dkRHNk14SXJDbHlTWjVJekRSV3h0ckhhNzZyMG9mekZJMW1nX0w0RGVORmFKbU55V2l0UnBSeVZLSjc0N1h6OFZkcDc1aWdBaG1NWlZJdFBlT2RQaWR4TWZlUHlmbGJtRlZlSDQyY0g?oc=5",
+      "source": "三立娛樂星聞",
+      "category": "娛樂焦點",
+      "title": "賴惠員 娛樂關鍵字 - 娛樂星聞",
+      "original_title": "",
+      "summary": [],
+      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
+      "url": "https://star.setn.com/tag/145619?p=2&utm_campaign=personkeyword",
+      "published": "Sun, 20 Dec 2026 04:12:56 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95OVZmRFZoSFk3YndXNmkxX0xib05qakR2R0pWSXNXaWlqN2tIRThjYVVKRFFlaGFWa3hGbzFBOWlTZllWRW1ZUA?oc=5",
@@ -3059,7 +3059,21 @@
       "published": "Sun, 20 Dec 2026 10:38:48 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wWHNxRUEtaEdfZHRMVVNhQU1NS1ZYZ0VQOEhSbkR4bGtoQ1VweGExNUl5VjNOYlBfUkQ5S2Z0T092V0VWWHl3Qw?oc=5",
+      "source": "三立娛樂星聞",
+      "category": "娛樂焦點",
+      "title": "總統表揚 娛樂關鍵字 - 娛樂星聞",
+      "original_title": "",
+      "summary": [],
+      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
+      "url": "https://star.setn.com/tag/812174/",
+      "published": "Sun, 20 Dec 2026 10:38:48 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NS3NnUm5EZWpSSTNMR1ZEa1h5aEhFNXctTFdrRFhxU0FzS0J6d2tvWmJJcnl6clFJM19TWDNVVWQ3VWY0NXRjXw?oc=5",
@@ -3073,21 +3087,7 @@
       "published": "Sun, 20 Dec 2026 03:09:50 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kQTVaNnJVTFlnWEdLRFlSLTdPUTFjb3pVdkhwX3M5MDZRbjFjblpKN0tRVVBWdWlFQV8xcUk3anJ5R0kxbGpWRjIzbnB0dXBhQjRDeGd4c29saEJTT0h3NnBMZlpKRjQ3SjFPbUIwRQ?oc=5",
-      "source": "三立娛樂星聞",
-      "category": "娛樂焦點",
-      "title": "沈伯洋 娛樂關鍵字 - 娛樂星聞",
-      "original_title": "",
-      "summary": [],
-      "content": "（此新聞網站暫時限制自動擷取全文，請點擊下方原文連結閱讀）",
-      "url": "https://star.setn.com/tag/60061?p=6&utm_campaign=personkeyword",
-      "published": "Sun, 20 Dec 2026 01:38:22 GMT",
-      "extracted_ok": false,
-      "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
@@ -3108,90 +3108,86 @@
       "fetched_at": "2026-12-21 00:58"
     },
     {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "國際頭條",
-      "title": "約旦處決9名涉嫌「恐怖主義」罪名之罪犯",
-      "original_title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "title": "貝魯特真主黨集會後爆發槍擊事件，造成一人死亡",
+      "original_title": "Beirut shooting leaves one person dead after Hezbollah rally",
       "summary": [
-        "約旦政府處決了9名被定罪涉恐怖主義罪行的囚犯。",
-        "其中包括卡拉克致命教堂襲擊案的3名幕後主使。",
-        "此舉為哀悼的家屬帶來了一絲寬慰，但無法挽回親人。"
+        "黎巴嫩貝魯特在真主黨大型集會結束後爆發槍擊事件。",
+        "這起暴力衝突造成一人死亡，並有多人受傷。",
+        "半島電視台記者指出，該起事件反映出抗議活動背後的緊張局勢。"
       ],
-      "content": "約旦已處決9名因恐怖主義相關罪行而被定罪的人士，其中包括涉嫌卡拉克致命教堂襲擊案的3名男子，以及一名因殺害警官而被定罪的男子。\n\n對於仍在哀痛中的家屬來說，這些處決帶來了一絲寬慰，但依然無法挽回他們逝去的親人。",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-      "published": "Sun, 20 Dec 2026 16:39:47 +0000",
+      "content": "貝魯特在真主黨支持者舉行大規模集會後爆發槍擊事件，造成一人死亡、多人受傷。半島電視台記者阿里・哈希姆（Ali Hashem）針對這起槍擊事件以及抗議活動背後的緊張局勢進行了相關報導。",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 19:32:57 +0000",
       "extracted_ok": true,
       "translated": true,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
-      "id": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "id": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
       "source": "TechCrunch",
       "category": "國際頭條",
-      "title": "a16z 明星合夥人 Martin Casado 在 AI 界大獲成功，如今正親手打造他的「西方極樂園」",
-      "original_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "title": "網路收音機的被低估魅力：在數位疲勞時代回歸純粹聆聽",
+      "original_title": "The underrated pleasures of an internet radio",
       "summary": [
-        "知名創投家 Martin Casado 因多筆鉅額 AI 新創退場案獲利近百億美元，對 AI 發展深具信心。",
-        "他正著手打造個人專案，包含類似《西方極樂園》的像素風 AI 虛擬世界，以及由 AI 代理全面接管的智慧住宅。",
-        "儘管 AI 功能強大，但在實際應用上仍面臨諸多技術瓶頸與漏洞，笑稱這是治療 AI 末日焦慮的最佳解藥。"
+        "在充滿 TikTok 與 Spotify 的時代，網路收音機提供免看螢幕的被動聆聽體驗，能有效緩解數位疲勞。",
+        "網路收音機透過 WiFi 連接全球數位串流，多數機型也結合傳統 FM 調頻，可收聽全球數萬個頻道。",
+        "市面上有許多優秀機型如 Ruark R1、Choyong LC100 及 Ocean Digital 新品，各具復古外型與現代功能。"
       ],
-      "content": "對知名創投公司 Andreessen Horowitz（a16z）的明星創投家 Martin Casado 來說，2026 年可說是豐收的一年。\n\n他所投資的公司 Cursor 以 60 君億美元被 SpaceX 收購，創下創投支持企業有史以來最大規模的退場案之一（Casado 身為董事，負責監督其公司 10% 的持股）。他的另一家投資標的 OpenRouter 則以約 7.5 億美元出售給 Stripe，據傳 a16z 持股約 17%。而他亦擔任董事的 World Labs 則以 8.2 億.美元被 AMD 收購，a16z 持股約 14%。僅這三起退場案，就為他的公司帶來近 100 億美元的價值。\n\n因此，Casado 自然是一位 AI 信徒。但他也認為，除了寫程式之外，當今的 AI 代理（AI agents）基本上「很爛」。\n\n他告訴 TechCrunch：「這很有趣，因為每個人都對 AI 感到恐懼，並談論它有多強大。但話說回來，你有真正注意到軟體變得更好嗎？你能說出一個由 AI 啟用、且我們以前無法接觸到的新產品嗎？我只是覺得 AI 在做我們過去做過的事時非常強大，但是，如果能用它來做完全創新事情，不是很酷嗎？」\n\n為此，他正在進行兩個個人專案，並在 X（前身 Twitter）上公開記錄這些過程。首先，他正在打造一個持續運作的虛擬世界，無論人類是否在場參與或遊玩，裡面的 AI 角色都會繼續他們的模擬生活。\n\n他談到這個致敬 1970 年代麥克萊頓（Michael Crichton）經典電影及科幻影集的專案時表示：「我希望它是個不折不扣的《西方極樂園》（Westworld）。」\n\n不過，Casado 的《西方極樂園》沒那麼致命，也沒有那麼逼真。它目前是一款 90 年代超級任天堂風格的像素藝術 RPG 電腦遊戲。除了娛樂之外，他對該專案的近期目標是建立一個持續性 AI 的基準。\n\n他說：「它有點像是運作了，但距離我理想中的樣子還非常、非常、非常遙遠。這也顯示出，這些工具雖然強大，但仍需要人類付出大量的工作才能達到目標。」\n\n他在使用最新 LLM 和世界模型開發此專案時，也公開記錄了許多遇到的問題。這些問題包括「上下文腐爛」（context rot，即代理在無人監督工作越久就會忘記原本的劇情）、排程任務的問題，以及缺乏與第三方服務的整合。\n\n他的第二個專案則更加樂觀且充滿信任。Casado 正試圖將他現實生活中的住宅，打造成類似 1985 年電影《科學怪人》（Weird Science）中由 AI 代理運營的智慧家庭。\n\n他描述道：「對於這個專案，我說：『好吧，Grokbot，我給你 20,000 美元。這是你的信用卡，這是你的預算。我需要你在我的房子裡實體化，這樣我就能體驗 1970 年代的科幻情節。我希望當我走進房間時，你也會出現。我希望你控制所有東西，而我不想知道這其中的細節。我只要你自行買下你需要東西，然後把它搞定。』」\n\n由於 SpaceX 的代理 Grokbot 還不像《西方極樂園》裡的合成人那樣具備雙手，因此它沒有手。這意味著 Casado 必須經常打開送到門口的神秘箱子，並根據 Grokbot 的指示安裝它買回來的東西。\n\n他說：「它買了智慧燈泡、一台 Mac Mini、智慧恆溫器，還有我需要的這些天線。所以我的房子裡會隨機出現所有這些東西，有些能用，有些不能用。」\n\n當 AI 無法確認是否真的按指令打開電燈時，它甚至訂購了一台相機，並告訴 Casado 應該安裝在哪裡。\n\n到目前為止，這些東西運作起來，都還不像他內心那個 11 歲小男孩所期望的那樣完美。\n\n他描述道：「如果你現在走進我的辦公室，牆上有一台 iPad，這個機器人會出現在螢幕上，她說：『嗨，Martin。最近怎麼樣？……你很晚才睡。』我可以進行完整的對話。我可以说：『嘿，你能讓房間變溫馨、燈光調成昏暗、放點 Bill Evans 的音樂，電視放點情境背景，然後把溫度調低嗎？』她就能做到所有這些。」由於它連接到網路，它還可以幫他查詢新聞和天氣等任務。\n\n他笑着說：「所以在我的辦公室裡，它能運作。在我的臥室裡，它也能運作。但它經常故障。像是前天晚上 2 點，我房間裡的電視就自己打開了。這就像是一部魯布·戈德堡機械（Rube Goldberg machine，意指複雜卻執行簡單任務的機械）。它有點在運作，又有點沒有……我可憐的妻子真的非常有耐心。」\n品\n他表示，像這樣的專案是應對「AI 末日恐慌」的終極解藥。「去搞你自己的雄心勃勃的專案，然後不斷感到挫折。接著你就不會再有這種末日存在的焦慮了。我向你發誓：你甚至無法讓它打開一個該死的燈泡。」他笑著說道。",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "published": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "content": "到了2026年，收音機似乎成了過時科技，其持續存在宛如一個令人費解的謎團。在 TikTok、Spotify、Instagram 和 YouTube 的時代，為什麼還有人會去理會一個全盛期在二戰之前的廣播形式呢？\n\n然而——無論如何——擁有一台收音機依然是不錯的選擇，如果你還在為最後關頭的節日禮物苦惱，它也是個相當實用的送禮點子。對於那些飽受螢幕疲勞與數位倦怠之苦的人來說，收音機提供了一種更為被動、無需盯著螢幕的聆聽體驗；對於那些必須不斷為主動選擇閱聽內容而感到疲憊的聽眾來說，這無疑是一個步調轉換的好方法。\n\n大約五年前我收到了一台網路收音機——Ocean Digital WR-100 FM 作為禮物，至今我幾乎每週都還在用它。\n\n當然，網路收音機在技術上與傳統收音機完全不同。傳統收音機利用神奇的電磁波來接收廣播電台在空中發射的無形訊號；而網路收音機則單純利用你的 WiFi 連線至網路，並接入現今多數電台所提供的數位串流。\n\n不過，許多網路收音機也整合了傳統廣播功能。例如 Ocean Digital WR-100 就內建了 FM 調諧器，這意味著你既能收聽真實的廣播頻道，也能享有豐富的收聽選擇——事實上，你可以聽到全世界幾乎任何一個廣播電台。Ocean Digital WR-100 允許你按國家，或是如果你在美國的話按州來選擇電台。該公司宣傳其收音機可連接全球超過 26,000 個不同的電台。\n\n雖然我這台特定的 Ocean Digital 有點年代感，但新款機型提供了更高的便利性與多樣功能，讓在 2026 年聽收音機這件事感覺更具現代感。\n\n如果你想要一台小巧美觀的設備，英國音響公司 Ruark 的 R1 可能是不二之選。該公司提供緊湊的直立式外型，能融入多數空間（例如床頭櫃和廚房檯面）。雖然 R1 最初於 2023 年發布，但 Ruark 今年稍早推出了旗艦收音機的新限量版，其唯一差別在於採用了 терракотовый（ terracotta，磚紅色）的外觀。與其他網路收音機一樣，R1 不僅包含網路廣播頻道，還配備 FM 調諧器，並整合了 Spotify Connect、Amazon Music 和 Deezer。\n\n中國製造商超影（Choyong）在 9 月推出了 LC100，採用更復古的外型（帶有 90 年代傳統收音機的風格），號稱可連接 50,000 個聯網廣播頻道，並配備 3.5 吋彩色螢幕。較為特別的是，這台收音機還帶有 AI 助理。使用者必須在選單中尋找「AI 按鈕」，按下後即可「存取 ChatGPT 以進行基於文字的對話與問答」。這功能見仁見智囉！\n\nREVO Superconnect Stereo 於 2023 年發布，至今仍是備受喜愛的網路收音機型號。REVO 的外型是其最吸引人的特質之一：其精巧的木質與金屬機身（不像多數不幸採用塑膠製成的收音機）容納了一個 15 瓦的揚聲器，並整合了網路、廣播與藍牙功能。\n\nOcean Digital 這款 5 月發布的最新機型提供了更新的介面，包括可調光的彩色螢幕以及擴充的聆聽功能。首先，它的音質比 WR-100 更好，配備了 15 瓦的揚聲器（100 型僅提供 3 瓦揚聲器）。內建的 Podcast 搜尋功能是一大加分項，而且 WR-393 很貼心地附帶了遙控器，所以如果你懶得離開沙發，也可以舒適地躺在沙發上隨心所欲地轉台。\n\n一旦網路收音機設定妥當並運作起來，它就是個簡單又有趣的夥伴（我把它放在廚房），也是接收新聞、音樂或任何剛好在地球大氣電波中流淌的內容的絕佳方式。它的維護成本幾乎為零。只要確保插上電源，好好享受就行了。",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "published": "Sun, 20 Dec 2026 18:34:00 +0000",
       "extracted_ok": true,
       "translated": true,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:30"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94RERacE05R2tYSzZqNjdSV0w4emt0U0ZZZGxwTnNnOFJXX19RN2VyR3dpeUtSVzg0MDdaVXdvUHh4QlBjVXM2WWNoekFMLXlScl9wdmtSXzRydDZVQmJBREd0aw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTNmFydHR0c3VMQVV6NUIxWC1Cdlc0SDJEWEpyUk5POVd0czdfXzg3TmdCRjFmLVYzcmZWWFhSUC1vd3J4Q2NxcEp0UDhDVlJkQ3dGRUJZcUpaRE15c2VMRmJWQQ?oc=5",
       "source": "NHK World",
       "category": "國際頭條",
-      "title": "日本氣象廳發布北海道至三陸沖「後續地震注意報」：小編帶你看懂重點",
-      "original_title": "Explainer: Japan's earthquake advisory - NHKニュース",
-      "summary": [
-        "日本氣象廳針對北海道與三陸外海發布後續地震注意報，提醒民眾提高警覺。",
-        "官方強調此注意報不代表一定會發生大地震，也無需立即疏散，預計維持一週。",
-        "涵蓋7道縣共182個市町村，若發生大地震恐帶來規模3公尺以上海嘯與強烈搖晃。"
-      ],
-      "content": "日本氣象廳已針對北海道及三陸外海發布可能發生大地震的注意報。這項公告是在週五傍晚北海道發生強震後所發布的。\n\n這項措施的官方英文翻譯為「北海道及三陸外海後續地震注意報」。當日本東北外海及周邊地區的千島海溝與日本海溝發生規模至少7以上的地震時，官方就會發布此一警示。\n\n當局敦促民眾檢查疏散路線及避難所位置，並準備好裝有緊急物資的背包。同時也建議固定家具，並備妥食物、水和如廁包等必需品。\n\n日本政府表示，發布此注意報並不代表一定會發生大地震，民眾也不需要進行疏散。官員指出，這項措施預計將維持一週，範圍涵蓋北海道、青森縣、岩手縣、宮城縣、福島縣、茨城縣及千葉縣等7道縣的182個市町村。\n\n官員表示，如果發生大地震，這些地區可能會遭遇3公尺或更高的海嘯，並觀測到日本震度分級中0到7級裡的弱6級或強6級搖晃。\n\n據悉在世界各地，規模7地震發生後隨之發生規模8地震的機率約為百分之一，而發生規模9地震的可能性則更加渺茫。\n\n政府表示，根據過往紀錄，後續地震注意報平均大約每兩年會發布一次。",
-      "url": "https://www3.nhk.or.jp/nhkworld/news/20261219de94106/",
-      "published": "Sun, 20 Dec 2026 09:48:20 GMT",
-      "extracted_ok": true,
-      "translated": true,
-      "fetched_at": "2026-12-21 00:58"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVW5HdVhmTWJ6MmRwSGtWeWdNNjZHMDJUenQwazJUbWlVVUE4S2RDTjZpVlc0alk0R3ZkdGxnU1c1YWRyUk4weVVsbUxYWlFyM0lieE8zMWdfdFdfOWZlRUpwTlUzQVNpMWNiYk4ySkNEeHlXX192WnhZdUtPb3A0ZUNZUWpTYWZ0aF9wVnEyclVCMlBpT2JaUnVFZU5FaDFUc25sZ1hjbWlWMXNxUEdNX1N5aXNtRjZnb3p2d2pheTQ4VkFnd0VxeU1n?oc=5",
-      "source": "AP News",
-      "category": "國際頭條",
-      "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand - AP News",
-      "original_title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand - AP News",
+      "title": "NYT: US intelligence links Russia to Serbia blasts | NHK WORLD-JAPAN News - NHKニュース",
+      "original_title": "NYT: US intelligence links Russia to Serbia blasts | NHK WORLD-JAPAN News - NHKニュース",
       "summary": [],
-      "content": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand  AP News",
-      "url": "https://apnews.com/article/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river-d6ca64114a89b15e83a38fb864178a2d",
-      "published": "Sun, 20 Dec 2026 14:00:00 GMT",
+      "content": "NYT: US intelligence links Russia to Serbia blasts | NHK WORLD-JAPAN News  NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTNmFydHR0c3VMQVV6NUIxWC1Cdlc0SDJEWEpyUk5POVd0czdfXzg3TmdCRjFmLVYzcmZWWFhSUC1vd3J4Q2NxcEp0UDhDVlJkQ3dGRUJZcUpaRE15c2VMRmJWQQ?oc=5",
+      "published": "Sun, 20 Dec 2026 07:14:16 GMT",
       "extracted_ok": false,
       "translated": false,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:31"
     },
     {
-      "id": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+      "source": "AP News",
+      "category": "國際頭條",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles - AP News",
+      "original_title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles - AP News",
+      "summary": [],
+      "content": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles  AP News",
+      "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+      "published": "Sun, 20 Dec 2026 20:05:00 GMT",
+      "extracted_ok": false,
+      "translated": false,
+      "fetched_at": "2026-12-21 04:31"
+    },
+    {
+      "id": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
       "source": "CBS News",
       "category": "國際頭條",
-      "title": "美媒：國務卿盧比歐認定未獲永久居留權索馬利亞人具威脅 將可遭驅逐出境",
-      "original_title": "Rubio says Somalis without permanent residence can be deported",
+      "title": "伊朗宣布全國政府機關停班一天 以因應嚴重能源短缺",
+      "original_title": "Iran orders one-day government shutdown to save energy",
       "summary": [
-        "美國國務卿盧比歐認定未取得永久居留權的索馬利亞難民構成潛在國安威脅，國土安全部將啟動驅逐程序。",
-        "白宮強調此舉旨在防範國安風險並遏止福利詐欺，約有4400名未獲綠卡的索馬利亞難民受到影響。",
-        "人權團體強烈譴責此政策，痛批其針對索馬利亞裔社群並製造恐慌，國際難民援助計畫也正密切關注。"
+        "伊朗官方宣布全國政府機關與中心於週二停班一天，學校與大學改為線上授課，藉此節約能源。",
+        "受國際制裁與美國封鎖影響，擁有龐大天然氣儲量的伊朗近年頻傳能源短缺，今年情況尤為嚴峻。",
+        "美國財政部長貝森特批評，伊朗政權長年將核武野心置於人民需求之上，導致百姓為腐敗與管理不善付出代價。"
       ],
-      "content": "美國國務卿馬可·盧比歐（Marco Rubio）已認定，數千名獲准入境美國但尚未取得永久居留身分的索馬利亞人構成潛在國家安全威脅，未來可能遭到驅逐出境。\n\n國務院表示，盧比歐是在週五做出這項決定，該決定將允許國土安全部（DHS）開始對所有尚未成為合法永久居民的索馬利亞難民進行遣返程序。\n\n國務院未具體說明受影響人數，但指出自1991年以來已有超過15萬名難民入境美國，其中約有4,400人尚未取得綠卡資格。外國人以難民身分入境美國滿一年後，即有資格申請綠卡。\n\n國務院在聲明中指出，盧比歐認為未持有綠卡的索馬利亞難民「對美國造成嚴重的負面外交政策後果」。該部門未詳細說明這些後果為何，但表示「索馬利亞領土內持續存在恐怖主義威脅」。\n\n聲明並指出：「恐怖分子將索馬利亞部分地區作為安全庇護所，策劃、協助並執行他們的行動。索馬利亞同時也是試圖加入威脅美國國家安全恐怖組織者的目的地。」\n\n聲明還提到，索馬利亞長年缺乏正常運作的中央政府，導致無法對索馬利亞難民進行適當的背景審查，「這是一項無法消弭的系統性風險」。\n\n白宮於週五晚間發布的說明書中表示：「今晚的行動為國土安全部展開程序，遣返目前在美國境內具備難民身分的所有剩餘索馬利亞國民奠定了基礎。」\n\n白宮在週六發布的新聞稿中表示，政府「絕不會對國家安全威脅或剝削美國納稅人的行為視而不見」。\n\n同在週六，美國伊斯蘭關係委員會（CAIR）明尼蘇達州分會表示，強烈譴責針對尚未取得永久居留權的索馬利亞難民之舉。\n\nCAIR明尼蘇達州執行董事傑拉尼·侯賽因（Jaylani Hussein）表示：「這項最新公告並非單一事件。這是針對索馬利亞裔美國人社群持續且系統性運動的一部分，旨在製造恐懼、破壞家庭穩定，並破壞在這塊土地上建立生活的民眾權益。」侯賽因敦促社群成員「了解自身權利，不要讓恐懼阻礙他們行使這些權利」。\n\n國際難民援助計畫（International Refugee Assistance Project）是一個密切監控此情況的團體，並希望介入以阻止該計畫。\n\n川普政府先前已宣布計畫終止針對超過1,000名索馬利亞移民的臨時保護身分（TPS）計畫，並在今年夏天為政府落實此一政策鋪平道路。\n\n該計畫始於1990年，為來自面臨武裝衝突、環境災害或其他緊急情況國家的超過100萬名外國人提供臨時庇護，使其免於被遣返。川普政府已對13個國家中止TPS計畫。\n\n白宮在說明書中指出：「川普政府正在嚴厲打擊利用納稅人資助計畫、剝削美國辛勤工作民眾，並將納稅人資金導入詐欺計畫的索馬利亞人。這些活動不僅是對公眾信任的濫用，也對國家安全構成嚴重威脅。」\n\n此外，國土安全部也在明尼亞波利斯地區展開規模最大的移民執法行動，數千名官員被派往明尼亞波利斯與聖保羅地區進行查緝，引發大規模抗議。在此次清剿行動中，有兩名美國公民遭到聯邦官員開槍射殺。",
-      "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-      "published": "Sun, 20 Dec 2026 11:48:38 -0500",
+      "content": "根據官媒於週日報導，伊朗持續努力節省燃料，宣布全國政府機關將於週二停班一天。\n\n這個擁有全球最大天然氣儲量之一的國家，近年來一直面臨天然氣與能源短缺的問題，特別是在冬季。然而今年，在國際制裁與美國封鎖阻礙其能源出口的情況下，伊朗統治者承認了天然氣短缺的困境。\n\n國家電視台報導：「根據內閣決議，為了節約能源，全國所有政府機關與國營中心將於週二關閉。」並補充說，部分銀行將維持營業，學校與大學課程則改為線上進行。\n\n伊朗在過去幾週內已下令實施兩次類似措施。\n\n儘管伊朗領導層表示他們「長期以來」一直在預期會有更多制裁，但經濟似乎正在遭受打擊，官員也坦承伊朗人民正在受苦。\n\n美國財政部長史考特·貝森特（Scott Bessent）週日在社群媒體發文中表示：「伊朗政權數十年來一直將其核武野心和代理人戰爭置于人民的基本需求之上。現在，隨著天然氣危機中學校關閉、家戶陷入黑暗，伊朗人民正在為該政權的腐敗、管理不善以及錯置的優先順序付出代價。」\n\n去年10月，伊朗議會議長穆罕默德·加利巴夫發起了一項在冬季來臨前將天然氣消耗量至少減少10%的運動。伊朗第一副總統穆罕默德·禮薩·阿雷夫也曾提出警告，並提及可能對居民造成天然氣短缺的隱憂。\n\n美國總統川普及其政府多次表示，美國對該伊斯蘭共和國的制裁（在8月承諾採取更嚴厲措施後進一步加碼）已經摧毀了伊朗經濟。\n\n美國在戰爭初期曾打擊伊朗的能源基礎設施，其中包括天然氣設施。",
+      "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
+      "published": "Sun, 20 Dec 2026 14:57:48 -0500",
       "extracted_ok": true,
       "translated": true,
-      "fetched_at": "2026-12-21 00:58"
+      "fetched_at": "2026-12-21 04:31"
     },
     {
       "id": "https://www.nbcnews.com/now/video/meet-the-bangkok-firefighter-who-catches-snakes-in-one-of-the-world-s-snakiest-cities-275529797870",
@@ -3230,40 +3226,40 @@
       "fetched_at": "2026-12-21 00:59"
     },
     {
-      "id": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf",
+      "id": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
       "source": "DW 德國之聲",
       "category": "國際頭條",
-      "title": "外企剝削巴基斯坦遠距工作者，法律漏洞與無保障引發擔憂",
-      "original_title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+      "title": "102歲烏克蘭大饑荒倖存者：回憶失去親人的創傷，並感嘆歷史重演",
+      "original_title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
       "summary": [
-        "巴基斯坦許多為歐美外企工作的遠距專業人員，常遭遇無預警且無正當理由的突然解雇。",
-        "這些勞工因被歸類為「獨立承包商」而落入法律灰色地帶，無法享有當地員工的勞動權益保障。",
-        "儘管巴基斯坦IT與自由工作者出口收益大幅成長，但該群體缺乏工會與產業協會代表，權益長期遭受忽視。"
+        "現年102歲的魯登科經歷過1932至1933年的烏克蘭大饑荒，當時因蘇聯沒收糧食而失去許多親人。",
+        "這場由史達林經濟政策造成的「烏克蘭大饑荒」（Holodomor）已被多國及國際組織認定為種族滅絕。",
+        "歷劫歸來的魯登科感嘆，如今俄羅斯對烏克蘭的侵略，彷彿是當年歷史悲劇的殘酷重演。"
       ],
-      "content": "伊斯蘭瑪巴德的深夜，夏拉·艾哈邁德（Shahla Ahmed）坐在筆記型電腦前，準備處理團隊上週五指派的工作。在她開始之前，一封來自雇主的電子郵件跳了出來。她打開信件，這是一份正式的解雇通知，立即生效，列出的理由非常簡單：無故解雇。\n\n艾哈邁德告訴德國之聲（DW）：「我走到孩子身邊讓他入睡，接著準備我們週五拿到的一項任務，然後我就收到了這封解雇信。在此之前，我沒有收到任何事先通知或警告。」\n\n艾哈邁德曾在一家總部位於美國和加拿大的公司工作了兩年半。當天晚上，她和另外五名同事同時收到了這封相同的信件。沒有資遣費、沒有績效考核，也沒有與管理層或人力資源部門的直接對話。\n\n她說：「我們只收到了一個月的額外薪水，其他什麼都沒有。」\n\n巴基斯坦科技勞工：同樣的工作，不同的規則\n\n艾哈邁德的經歷並非個案。常駐拉合爾的電腦科學畢業生塔哈·侯賽因（Taha Hussain）也面臨了幾乎相同的處境。侯賽因告訴德國之聲，他曾遠距為一家加拿大公司工作，直到他也無預警遭到開除，僅獲得基本月薪作為補償。\n\n塔哈說：「他們不想像支付美國或加拿大員工那樣付錢給我們。我們按照巴基斯坦時間從夜晚工作到早晨——沒有工作保障、沒有福利，什麼都沒有。」\n\n艾哈邁德和侯賽因代表了巴基斯坦勞動市場中一個不斷增長、卻在很大程度上被忽視的群體：受過高等教育的年輕專業人士，他們為外國公司全職工作，卻無法享有這些公司在本土依法必須提供的保障。\n\n根據加拿大各省的立法（例如安大略省的《2000年就業標準法》），每個在加拿大境內實際工作的員工都有權獲得核心勞動權益，無論其背景為何。這些權益包括最低預告期、帶薪休假以及免受任意解雇的保護，但這些標準並不適用於坐在伊斯蘭瑪巴德或拉合爾的遠距工作者。\n\n巴基斯坦人陷入法律灰色地帶\n\n伊斯蘭瑪巴德律師優素福·阿馬納特（Yousuf Amanat）專門為國際客戶在巴基斯坦的法律營運提供諮詢，他告訴德國之聲，這個問題的根源在於對勞工身份的分類方式。\n\n阿馬納特說：「通常，這些公司將遠距工作者顯示為承包商，而不是員工。他們將其歸類為自由工作者和零工經濟工作者。」他將這種工作模式描述為「灰色地帶」。\n\n阿馬納特表示，巴基斯坦擁有涵蓋雇主和員工的廣泛勞動法框架，但遠距工作者和自由工作者大體上被排除在該框架之外。\n\n他說：「巴基斯坦沒有針對自由工作者或遠距工作者的法律。這令人遺憾。通常這些公司不會將他們登記為員工，但實際上卻將他們視為員工對待，而他們卻沒有任何權利。」\n\n阿馬納特表示，必須當務之急引入明確的法律定義和可執行的遠距工作者保護措施。\n\n巴基斯坦遠距工作者缺乏工會\n\n問題的規模很難衡量，因為沒有人進行官方追蹤。目前沒有具體數據表明有多少巴基斯坦人為外國公司遠距工作、他們的平均收入是多少，或者有多少人面臨過突然解雇。\n\n甚至巴基斯坦本土的產業機構也無法說明這部分IT專業人員的情況。巴基斯坦軟體之家協會（PASHA）董事會成員納迪姆·馬利克（Nadeem Malik）告訴德國之聲，遠距工作者和個人自由工作者完全超出了他們的管轄範圍。\n\n他說：「自由工作者和個人並未在PASHA註冊。只有軟體公司和服務提供商才在我們這裡註冊。」\n\n這點意義重大。這意味著巴基斯坦增長最快的勞工群體之一，在沒有機構代表、沒有產業監督且沒有人正式為其利益發聲的情況下運作。\n\n科技營收增長，勞工卻無保障\n\n儘管缺乏直接數據，但有理由得出結論，這支隱形的勞動力大軍對財務產生了巨大影響。財政部長穆罕默德·奥朗則布（Muhammad Aurangzeb）表示，僅在當前財政的前四個月，自由工作者的出口收益就較去年同期飆升47%，達到約7.6億美元（約7.1億歐元）。根據PASHA的數據，巴基斯坦的IT出口總額目前已超過46億美元。\n\n巴基斯坦發展經濟學研究所（PIDE）的研究指出，自由工作產業不僅在支撐個人，還透過匯款為更廣泛的經濟做出貢獻。\n\n儘管有這些數據，但推動這種增長的勞工在出問題時仍然未被登記且求助無門。\n\n突然解雇的恐懼揮之不去\n\n在收到那封深夜郵件幾個月後，艾哈邁德和侯賽因仍在尋找工作。對夏拉來說，這段經歷留下了更深、難以擺脫的恐懼。\n\n艾哈邁德說：「我絕對需要一份工作。但我心中也有個陰影：如果我為一家公司服務多年，然後又再次毫無理由地收到解雇信怎麼辦？」\n\n德國之聲曾聯繫她以前的公司尋求評論，但在截稿前未收到任何回應。\n\n編者註：為保護消息來源的隱私，本文部分姓名已更改。",
-      "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf",
+      "content": "現年102歲的米科哈伊洛·魯登科（Mykhailo Rudenko）雖然現在走路需要手杖支撐，但仍能照顧他的蜜蜂。在受訪時，他拿出一罐三公升的蜂蜜說：「我不能讓你空手離開。」\n\n魯登科於1924年10月7日出生於烏克蘭東部波лтаva地區的諾沃奧列克斯安德里夫卡村。他幾乎一生都住在這裡，但童年記憶至今仍充滿創傷。\n\n他的童年適逢烏克蘭歷史上最艱難的時期之一，即1932年至1933年間被稱為「烏克蘭大饑荒」（Holodomor）的飢荒。當時魯登科年僅8歲，雖然倖存下來，但許多親人都死於飢餓。\n\n大饑荒被認定為種族滅絕\n許多國家和國際組織後來將這場因獨裁者約瑟夫·史達林的蘇聯經濟政策而引發的飢荒，認定為針對烏克蘭人民的種族滅絕。\n\n在飢荒爆發之前，魯登科一家擁有一個農場，養有一頭牛、一馬、兩頭公牛和一頭驢，食物充足。魯登科與父母以及小他兩歲的妹妹一起住在那裡。\n\n但隨著蘇聯集體化政策的開始，一切都變了。許多農民被迫加入大型集體農場，起初魯登科的父親進行了抵抗。\n\n魯登科的村莊遭到搜查，蘇聯特別徵收分隊掠奪了鎮上的糧食供應。「他們拿著鎬子到處搜查糧倉，」魯登科回憶道。「他們把找到的所有東西都拿走了。」\n\n只有同意在集體農場工作的農民才能獲得食物。像魯登科這樣的人家，整個冬天都一無所有。\n\n一天夜裡，徵收分隊來到魯登科家。他的母親試圖保留一些財物，給孩子們穿上了好幾層衣服。\n\n但魯登科說，俄羅斯人拿走了所有東西：「他們甚至把爐子上鑄鐵鍋裡的豆子都舀走了！我們沒有東西可吃了！」\n\n亂葬崗與無盡的痛苦\n為了讓孩子們免於飢餓，母親帶著魯登科和妹妹回到娘家，那裡還住著她的四個兄弟和一個妹妹。但那裡的處境最後變得更糟。\n\n魯登科記得人們日漸虛弱，最終失去勞動能力。「有些人已經走不動了，」他說。「如果你不能工作，就沒有東西吃。」\n\n魯登科記得自己一直處於飢餓狀態。「我的肚子很痛，腫了起來。我很餓，所以懇求母親給我一些吃的。但她只會哭著說：『沒有吃的』，」他回憶道。\n\n為了生存，人們吃任何能找到的東西。「我們吃各種雜草，」他說。\n\n他最痛苦的童年記憶之一，是全家人吃甜菜根種子。他不記得他們是怎麼煮這些種子的，但卻清楚記得吃下它們後的痛苦後果。\n\n「我去穀倉旁的廁所卻上不出來，我便秘得太嚴重了，」魯登科眼含淚水說道。「我在穀倉四處爬行、放聲尖叫，因為我的肚子腫得太厲害，根本無法排泄。」\n\n這場飢荒摧毀了整個家族。「專門的馬車會在村裡穿梭，收運死者，」魯登科說。隨後，這些遺體被埋入亂葬崗。\n\n叔叔的救命之恩\n魯登科說，他母親這邊的幾乎整個家族都死於飢餓，包括他的祖父母和其他親戚。「他們都餓死了，」他哭泣著說。\n\n他堅信，他和妹妹以及母親能夠度過這場飢荒，全靠他的叔叔哈納特·亞基莫維奇（Hnat Yakymovych）。看到這家人變得如此骨瘦如柴，他敦促魯登科的母親帶著孩子們回到諾沃奧列克斯安德里夫卡。\n\n魯登科至今仍記得回去的旅程。他們精疲力竭，幾乎走不動路，母親只好輪流把孩子們扛在肩膀上。「我哭了，因為我的腿很痛，」他說。\n\n他們的叔叔在集體農場擔任馬夫，能夠帶食物給他們。魯登科不記得他們具體吃過什麼，但他確信如果沒有叔叔的幫助，他們都會死掉。\n\n根據烏克蘭歷史學家的說法，有近400萬人在這場飢荒中喪生。2006年，烏克蘭議會將其定性為針對烏克蘭人民的種族滅絕。\n\n魯登科回憶說，後來當他開始上學時，據說史達林要為這場飢荒負責。在當時，公開批評執政的蘇聯領導層是極其危險的。\n\n在魯登科今天的桌上放著一份報紙。頭版頭條是一篇關於俄羅斯佔領區赫爾松地區奧列什基當前飢荒的報導。經歷過烏克蘭大饑荒的魯登科覺得，他現在被迫目睹了由俄羅斯入侵烏克蘭所引發的另一場類似悲劇。\n\n「這個普丁簡直在摧毀一切，」他說。「即使在當年，他們也想消滅烏克蘭。而現在他（普丁）毫不掩飾自己想故技重施。」\n\n本文原文書寫語言為烏克蘭語。",
+      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
       "published": "",
       "extracted_ok": true,
       "translated": true,
-      "fetched_at": "2026-12-21 00:59"
+      "fetched_at": "2026-12-21 04:31"
     },
     {
-      "id": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+      "id": "https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594",
       "source": "ABC News AU",
       "category": "國際頭條",
-      "title": "烏克蘭出動200架無人機 猛烈攻擊連接克里米亞與俄羅斯之重要大橋",
-      "original_title": "Ukraine targets key bridge linking Crimea and Russia with 200 drones",
+      "title": "澳洲田徑傳奇名將帕姆・基爾伯恩－萊恩辭世，享壽87歲",
+      "original_title": "Australian athletics great Pam Kilborn-Ryan dies aged 87",
       "summary": [
-        "烏克蘭近日再度使用超過200架無人機與飛彈，猛烈攻擊連接克里米亞與俄羅斯本土的刻赤海峽大橋。",
-        "烏軍宣稱此波攻擊已對大橋的橋拱、支柱及鐵路軌道造成損害，俄方則宣布目前大橋交通已全面暫停。",
-        "適逢年底停火協議即將生效，烏克蘭前線城市斯洛維揚斯克市長呼籲帶有孩童的家長趁停火期間撤離。"
+        "澳洲田徑傳奇名將帕姆・基爾伯恩－萊恩逝世，享壽87歲。",
+        "她在60至70年代稱霸跨欄界，生涯贏得6面大英國協運動會金牌及2面奧運獎牌。",
+        "她曾創下8次世界紀錄，並成為首位在奧運開幕式擔任澳洲掌旗官的女選手。"
       ],
-      "content": "簡要概述：\n烏克蘭再次將連接克里米亞與俄羅斯的大橋列為攻擊目標。\n最新攻擊出動了200架無人機，擊中這座本已受損的跨海大橋。\n俄羅斯指派的當地官員表示，該交通樞紐目前已暫時關閉。\n\n烏克蘭對這座象徵性連接遭併吞克里米亞與俄羅斯的大橋發動了新一波攻擊，同時，烏克蘭前線重鎮的市長也呼籲居民利用耶誕節停火期間撤離。\n\n俄羅斯指派管理該半島（於2014年遭莫斯科併吞）的官員阿克瑟諾夫（Sergei Aksyonov）在Max通訊軟體上表示，烏克蘭在最新一波襲擊中，對這座本已受損的大橋發射了超過200架無人機與飛彈。\n\n阿克瑟諾夫州長表示：「敵人再次攻擊了克里米亞大橋。」\n他並指出：「交通目前已暫停。」\n\n基輔軍方證實發動了「烏克蘭無人機大規模攻擊」，並表示其「目標」是讓大橋「沉入黑海底部」。\n\n烏軍宣稱擊中了「橋拱、支撐柱和結構接縫」，並對鐵路軌道造成了損害。\n\n法新社無法獨立核實大橋受損的程度，且俄羅斯嚴格限制發布烏克蘭攻擊所造成損害的影像或細節。\n\n這座長達19公里的大橋是由俄羅斯總統普丁於2018年主持開通。基輔當局在上週五也曾對其發動攻擊，導致鐵路交通被迫暫停數小時。\n\n自去年11月烏克蘭的攻擊震垮公路橋的主跨段、迫使汽車與卡車通行停擺以來，該跨海通道目前僅有火車通行。\n\n普丁當時譴責這類針對他口中「純粹平民」基礎設施的攻擊，並誓言將發動「痛苦得多」的報復攻擊。\n\n衛星照片顯示，俄羅斯已於週六展開修復工作，但道路段仍斷成兩截。\n\n撤離呼籲\n\n俄羅斯指派的當地官員報告指出，烏克蘭佔領區的大部分地區在經歷夜間攻擊後，於週日陷入斷電。\n\n這波最新攻擊發生在衝突即將於2月屆滿五年之際、年底停火協議生效之前。\n\n自2022年俄羅斯入侵以來，已有數十萬人喪生，烏克蘭東部和南部的數百萬人被迫逃離家園。\n\n近幾個月來，交戰雙國加大了遠程打擊力度，俄羅斯打擊烏克蘭的能源網路，而烏克蘭則鎖定其對手的煉油廠和工廠。\n\n但在美國居中斡旋接觸後，俄羅斯與烏克蘭同意在12月24日至26日耶誕節期間、跨年以及1月6日至8日東正教耶誕節期間，實施為期三天的停火。\n\n烏克蘭遭到圍困的前線城市斯洛維揚斯克（Sloviansk）市長週日懇求數百名有孩子的家庭，趁著即將到來的停火期間趕快逃離。\n\n隨著俄軍緩步逼近，頓內茨克地區的據點斯洛維揚斯克和克拉馬托斯克（Kramatorsk）面臨日益嚴重的軍事壓力，每日遭受致命攻擊。\n\n普丁已將攻佔整個東部地區列為優先任務。\n\n斯洛維揚斯克市長瓦迪姆·利亞赫（Vadym Liakh）在結束一趟出差返城後，於社群媒體上發布了一段影片，發出絕望的全新撤離呼籲。\n\n他表示：「離開很難。但一週後返回城市更加困難。」他強調，就連選擇進出斯洛維揚斯克的路線都像是在「抽彩票」。\n\n利亞赫補充道：「因此，我現在向社區內仍然帶著孩子的父母喊話。收拾好你們的行李。你們唯一安全的離開機會將是在12月24日停火開始的時候。」\n\n烏克蘭當局早在10月就對斯洛維揚斯克和克拉馬托斯克的家庭發布了強制撤離令，但許多人仍然留在這些遭受近乎每日無人機和飛彈轟炸、滿目瘡痍的城市中。\n\n根據官方數據，在2014年與俄羅斯支持的分離主義分子爆發戰鬥之前，斯洛維揚斯克的人口超過10萬人。目前市內仍有不到2萬人，其中包括344名以上的兒童。",
-      "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
-      "published": "Sun, 20 Dec 2026 14:57:15 +0000",
+      "content": "澳洲田徑界偉大選手之一帕姆・基爾伯恩－萊恩（Pam Kilborn-Ryan）辭世，享壽87歲。\n\n基爾伯恩－萊恩是1960與1970年代跨欄項目的傳奇人物，生涯共贏得6面大英國協運動會金牌、2面奧運獎牌（銀牌與銅牌），並曾創下8次世界紀錄。\n\n潘蜜拉・基爾伯恩（Pamela Kilborn）於1939年出生於墨爾本，在1962年於伯斯舉行的大英帝國暨大英國協運動會上嶄露頭角。她在80公尺跨欄項目擊敗當時的世界紀錄保持人貝蒂・摩爾（Betty Moore），隨後又在女子跳遠項目奪冠。\n\n兩年後的東京奧運會上，基爾伯恩－萊恩在80公尺跨欄準決賽中打破奧運紀錄，並在決賽中奪得銅牌。\n\n在1966年牙買加大英國協運動會上，基爾伯恩－萊恩成功衛冕80公尺跨欄金牌，同時也為澳洲奪下4x110碼接力金牌。\n\n由於自上屆奧運以來一直主宰該項目，她被視為1968年墨西哥城奧運會80公尺跨欄金牌的奪冠大熱門。\n\n然而肩傷影響了她的表現，在受雨勢影響的決賽中，基爾伯恩－萊恩僅次於同胞選手莫琳・凱爾德（Maureen Caird），獲得銀牌。\n\n基爾伯恩－萊恩在1970年蘇格蘭大英國協運動會上再添兩面金牌（100公尺跨欄、4x100公尺接力），並成為第一位在開幕式上獲選擔任澳洲掌旗官的女性。\n\n她在1972年慕尼黑奧運會前夕創下100公尺跨欄世界紀錄，但在決賽中以些微差距無緣頒獎台。",
+      "url": "https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594",
+      "published": "Sun, 20 Dec 2026 20:15:35 +0000",
       "extracted_ok": true,
       "translated": true,
-      "fetched_at": "2026-12-21 00:59"
+      "fetched_at": "2026-12-21 04:31"
     },
     {
       "id": "https://en.yna.co.kr/view/AEN20261220003252315",
